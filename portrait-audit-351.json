@@ -4352,7 +4352,13 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://pwanda.tistory.com/m/1278",
+        "publisher_listing": "https://ridibooks.com/books/847005363",
+        "next": "2016년 챔프D 69호·코믹챔프 15호 잡지판 505화. 연재 소식 첨부 이미지 12개는 표지·목록·도서소개로 해당 장면 미확인. 리디 연재번호가 잡지와 다를 수 있어 장면으로 대조. 검마의 육체를 지배하는 시점과 자하마신 본래 모습 구분 필요."
+      }
     },
     {
       "id": "KR1201-07-02",
@@ -4382,7 +4388,13 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://pwanda.tistory.com/m/1278",
+        "publisher_listing": "https://ridibooks.com/books/847005363",
+        "next": "2016년 챔프D 69호·코믹챔프 15호 잡지판 505화. 연재 소식 첨부 이미지 12개는 표지·목록·도서소개로 해당 장면 미확인. 리디 연재번호가 잡지와 다를 수 있어 장면으로 대조. 검마가 물러나고 사음민이 한비광 앞을 막는 장면 확인 필요. 화룡전 8046687 공지는 게임판이며 이미지 재조회 503."
+      }
     },
     {
       "id": "KR1201-08-06",
