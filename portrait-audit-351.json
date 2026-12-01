@@ -4,10 +4,10 @@
   "method": "기존 저장소 main 트리 SHA와 명부 이름/기존 참조키 대조; 실제 이미지 육안·최종 승인·CDN HTTP 별도. unmatched는 사진 없음 확정 아님.",
   "counts": {
     "legacy": 73,
-    "unmatched": 127,
+    "unmatched": 126,
     "legacy_csv": 51,
     "registered_kr": 69,
-    "candidate": 31
+    "candidate": 32
   },
   "rows": [
     {
@@ -2524,10 +2524,21 @@
       "group": "자하드 왕국 초기 제외",
       "grade": "C+",
       "legacy_key": "개정234·260",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/통합311.webp",
+      "status": "candidate",
+      "source": "https://towerofgod.fandom.com/wiki/Tinker_Yolche",
+      "sha": "90498d657a064f0b7ced7f8fcce8527b4ac8e78b",
+      "source_image_url": "https://static.wikia.nocookie.net/towerofgod/images/e/e5/Tinker_yolche.png/revision/latest?cb=20191123115352",
+      "work": "신의 탑",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/%ED%86%B5%ED%95%A9311.webp",
+      "width": 267,
+      "height": 569,
+      "sha256": "0b5667b143a056f355e5e3a233b231845f9c567c3e4b275b5f72b31446ae0978",
+      "identity_match": true,
+      "solo": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": false
     },
     {
       "id": "통합312",
