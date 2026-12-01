@@ -4608,7 +4608,12 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://archive.maplestory.nexon.com/News/DevNote/13",
+        "next": "개발자 노트의 A.jpg(1134×1134)를 확인. 블랙헤븐 콘셉트 시안에 여러 인물·구도가 혼재하고 개별 인물명과 군단장 시기 표시가 없어 보류. B~D는 기계 시안, F는 펭귄. 다음은 군단장 시점의 개별 캐릭터 소개 원화 탐색."
+      }
     },
     {
       "id": "MS006",
@@ -4778,7 +4783,12 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://gi.maplestory.nexon.com/Guide/GameInformation/Boss/Dunkel",
+        "next": "친위대장 듄켈 전용 가이드 본문 이미지를 재시도 후 열어 확인. oidFile=5557534363576436400은 185×145 보상 아이콘 모음. 다음은 리멘 업데이트의 보스 등장 일러스트 탐색."
+      }
     }
   ]
 }
