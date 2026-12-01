@@ -4,10 +4,10 @@
   "method": "기존 저장소 main 트리 SHA와 명부 이름/기존 참조키 대조; 실제 이미지 육안·최종 승인·CDN HTTP 별도. unmatched는 사진 없음 확정 아님.",
   "counts": {
     "legacy": 73,
-    "unmatched": 63,
+    "unmatched": 61,
     "legacy_csv": 51,
     "registered_kr": 69,
-    "candidate": 90,
+    "candidate": 92,
     "final_exception": 5
   },
   "rows": [
@@ -4203,10 +4203,29 @@
       "name": "대마왕",
       "grade": "S",
       "group": "KR1201-06",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/KR1201-06-02.webp",
+      "status": "candidate",
+      "source": "https://www.kocca.kr/knowledge/publication/indu/__icsFiles/afieldfile/2012/12/06/C71RmQUXTPSz.pdf#page=7",
+      "sha": "449c423153a9c52de2e1b264ffd11b13389841ba",
+      "work": "마법천자문",
+      "edition": "2011 캐릭터 산업백서 317쪽 표 4-2-2, 1부 대마왕 세력 시점. 319쪽에 2011년 마법천자문 공식 홈페이지 출처 명시.",
+      "source_object": 33,
+      "crop": [
+        0,
+        0,
+        263,
+        249
+      ],
+      "width": 263,
+      "height": 249,
+      "bytes": 17594,
+      "sha256": "6aca63daad9f25f994611121032f2908a188e7e897092ec52dbbc914c219ee07",
+      "solo": true,
+      "identity_match": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@2977920f7da85af412667b9ac16a17fb71ee492a/new-independent-351/KR1201-06-02.webp"
     },
     {
       "id": "KR1201-06-04",
@@ -4263,10 +4282,29 @@
       "name": "혼세마왕",
       "grade": "A",
       "group": "KR1201-06",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/KR1201-06-11.webp",
+      "status": "candidate",
+      "source": "https://www.kocca.kr/knowledge/publication/indu/__icsFiles/afieldfile/2012/12/06/C71RmQUXTPSz.pdf#page=7",
+      "sha": "b8493be2a1bf5bed850562b6b204b55baa6ba84f",
+      "work": "마법천자문",
+      "edition": "2011 캐릭터 산업백서 317쪽 표 4-2-2, 1부 대마왕 세력 시점. 319쪽에 2011년 마법천자문 공식 홈페이지 출처 명시.",
+      "source_object": 34,
+      "crop": [
+        0,
+        0,
+        123,
+        150
+      ],
+      "width": 123,
+      "height": 150,
+      "bytes": 4632,
+      "sha256": "03e3c8b219852fd703b86fb34e6673ae5fcc621d2e66ce99046b01f3e9c54588",
+      "solo": true,
+      "identity_match": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/KR1201-06-11.webp"
     },
     {
       "id": "KR1201-06-14",
