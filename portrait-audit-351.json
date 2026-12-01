@@ -4,10 +4,10 @@
   "method": "기존 저장소 main 트리 SHA와 명부 이름/기존 참조키 대조; 실제 이미지 육안·최종 승인·CDN HTTP 별도. unmatched는 사진 없음 확정 아님.",
   "counts": {
     "legacy": 73,
-    "unmatched": 69,
+    "unmatched": 68,
     "legacy_csv": 51,
     "registered_kr": 69,
-    "candidate": 89
+    "candidate": 90
   },
   "rows": [
     {
@@ -2070,7 +2070,12 @@
       "status": "unmatched",
       "source": null,
       "sha": null,
-      "portrait_review_note": "3부 223화 자료는 이불에 몸을 가려 얼굴 식별이 어려움. 다른 컷 재탐색."
+      "portrait_review_note": "3부 223화 자료는 이불에 몸을 가려 얼굴 식별이 어려움. 다른 컷 재탐색.",
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://towerofgod.fandom.com/wiki/Eurasia_Blossom",
+        "next": "3부 218화와 226화 원작에서 블로섬 단독 식별 컷 확인 필요"
+      }
     },
     {
       "id": "통합262",
@@ -3918,10 +3923,23 @@
       "name": "바칼",
       "grade": "S+",
       "group": "KR1201-03",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/KR1201-03-02.webp",
+      "status": "candidate",
+      "source": "https://www.dfoneople.com/news/updates/3258/The-Machine-Revolution%3A-Total-War/Story/Monsters",
+      "sha": "c7f8b10a4c86b6c65396777e43c8a530494b8bd2",
+      "work": "던전앤파이터",
+      "source_image_url": "https://static.dfoneople.com/publish/bbs_data_st1_neople/images/pds/e4611d9b91/image.png",
+      "edition": "기계 혁명: 개전 공식 몬스터 소개, 왕좌에 앉은 폭룡왕 바칼",
+      "sha256": "48f138fe10803923869e8edb2e32c32a1c77c4d6d5ed8f810d03610f3401c4c5",
+      "bytes": 27404,
+      "width": 370,
+      "height": 564,
+      "solo": true,
+      "identity_match": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@664c2f48b261d6570ba09c5468c40965f6aea74e/new-independent-351/KR1201-03-02.webp"
     },
     {
       "id": "KR1201-03-03",
