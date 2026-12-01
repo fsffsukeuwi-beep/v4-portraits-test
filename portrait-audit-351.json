@@ -4,10 +4,10 @@
   "method": "기존 저장소 main 트리 SHA와 명부 이름/기존 참조키 대조; 실제 이미지 육안·최종 승인·CDN HTTP 별도. unmatched는 사진 없음 확정 아님.",
   "counts": {
     "legacy": 73,
-    "unmatched": 128,
+    "unmatched": 127,
     "legacy_csv": 51,
     "registered_kr": 69,
-    "candidate": 30
+    "candidate": 31
   },
   "rows": [
     {
@@ -313,10 +313,21 @@
       "group": "로 포 비아 가문",
       "grade": "A−",
       "legacy_key": "268",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "cdn/201.webp",
+      "status": "candidate",
+      "source": "https://towerofgod.fandom.com/wiki/Lo_Po_Bia_Pudidy",
+      "sha": "380d8263654a05b88ed82c19c732ab441839b247",
+      "work": "신의 탑",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/cdn/201.webp",
+      "width": 875,
+      "height": 1422,
+      "sha256": "34db095f1da4ad8f6287244b14e8d6a70e4d4e0d57ab994d88555f6359011586",
+      "identity_match": true,
+      "solo": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": true,
+      "reused_existing": true
     },
     {
       "id": "통합034",
