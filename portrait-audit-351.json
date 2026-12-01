@@ -4,10 +4,10 @@
   "method": "기존 저장소 main 트리 SHA와 명부 이름/기존 참조키 대조; 실제 이미지 육안·최종 승인·CDN HTTP 별도. unmatched는 사진 없음 확정 아님.",
   "counts": {
     "legacy": 73,
-    "unmatched": 126,
+    "unmatched": 125,
     "legacy_csv": 51,
     "registered_kr": 69,
-    "candidate": 32
+    "candidate": 33
   },
   "rows": [
     {
@@ -3725,10 +3725,29 @@
       "name": "검은 마법사",
       "grade": "SS+",
       "group": "메이플스토리",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/MS001.webp",
+      "status": "candidate",
+      "source": "https://archive.maplestory.nexon.com/MapleArt/WebToon/TheBlack/7",
+      "sha": "cbe42b469772567b3fc7dd34231aa42ea82ecac6",
+      "work": "메이플스토리",
+      "source_image_url": "https://ssl.nexon.com/s2/Game/Maplestory/Maple2013/image/data/webtoon/TheBlack/theblack_07_09.jpg",
+      "edition": "검은마법사 Origin 7화, 흰 마법사 변모 후",
+      "crop": [
+        0,
+        630,
+        600,
+        880
+      ],
+      "sha256": "e7bf15bda8d91fceaf7a2fe2348db8843b6d76194ea510dd09edc32a1bdcf058",
+      "bytes": 22430,
+      "width": 600,
+      "height": 880,
+      "identity_match": true,
+      "solo": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": false,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/MS001.webp"
     },
     {
       "id": "MS002",
