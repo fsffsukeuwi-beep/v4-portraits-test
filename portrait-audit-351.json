@@ -4,10 +4,11 @@
   "method": "기존 저장소 main 트리 SHA와 명부 이름/기존 참조키 대조; 실제 이미지 육안·최종 승인·CDN HTTP 별도. unmatched는 사진 없음 확정 아님.",
   "counts": {
     "legacy": 73,
-    "unmatched": 68,
+    "unmatched": 63,
     "legacy_csv": 51,
     "registered_kr": 69,
-    "candidate": 90
+    "candidate": 90,
+    "final_exception": 5
   },
   "rows": [
     {
@@ -1744,9 +1745,16 @@
       "grade": "D−",
       "legacy_key": "기존 팬메이드 등록",
       "path": null,
-      "status": "unmatched",
+      "status": "final_exception",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_exception": {
+        "reason": "fan_created_character",
+        "source": "https://www.roleplayerguild.com/topics/182806-the-tower-tower-of-god-rp/char#post-5168050",
+        "source_name": "Warou William Touru",
+        "evidence": "팬 역할극 NPC 설정표의 영문 이름을 기존 팬메이드 등록 행과 대조함.",
+        "verified_on": "2026-12-02"
+      }
     },
     {
       "id": "통합164",
@@ -1755,9 +1763,16 @@
       "grade": "D",
       "legacy_key": "기존 팬메이드 등록",
       "path": null,
-      "status": "unmatched",
+      "status": "final_exception",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_exception": {
+        "reason": "fan_created_character",
+        "source": "https://www.roleplayerguild.com/topics/182806-the-tower-tower-of-god-rp/char#post-5168050",
+        "source_name": "Marin Aaron Rerien",
+        "evidence": "팬 역할극 NPC 설정표의 영문 이름을 기존 팬메이드 등록 행과 대조함.",
+        "verified_on": "2026-12-02"
+      }
     },
     {
       "id": "통합165",
@@ -1766,9 +1781,16 @@
       "grade": "D+",
       "legacy_key": "기존 팬메이드 등록",
       "path": null,
-      "status": "unmatched",
+      "status": "final_exception",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_exception": {
+        "reason": "fan_created_character",
+        "source": "https://www.roleplayerguild.com/topics/182806-the-tower-tower-of-god-rp/char#post-5168050",
+        "source_name": "Denton Quenton Gruero",
+        "evidence": "팬 역할극 NPC 설정표의 영문 이름을 기존 팬메이드 등록 행과 대조함.",
+        "verified_on": "2026-12-02"
+      }
     },
     {
       "id": "통합166",
@@ -1777,9 +1799,16 @@
       "grade": "D+",
       "legacy_key": "기존 팬메이드 등록",
       "path": null,
-      "status": "unmatched",
+      "status": "final_exception",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_exception": {
+        "reason": "fan_created_character",
+        "source": "https://www.roleplayerguild.com/topics/182806-the-tower-tower-of-god-rp/char#post-5168050",
+        "source_name": "Queren Emily Weseren",
+        "evidence": "팬 역할극 NPC 설정표의 영문 이름을 기존 팬메이드 등록 행과 대조함.",
+        "verified_on": "2026-12-02"
+      }
     },
     {
       "id": "통합168",
@@ -1799,9 +1828,16 @@
       "grade": "D",
       "legacy_key": "기존 팬메이드 등록",
       "path": null,
-      "status": "unmatched",
+      "status": "final_exception",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_exception": {
+        "reason": "fan_created_character",
+        "source": "https://www.roleplayerguild.com/topics/182806-the-tower-tower-of-god-rp/char#post-5145089",
+        "source_name": "Lo Po Bia Teim Roe",
+        "evidence": "팬 역할극 참가자가 작성한 Teim의 인물 설정표. 같은 스레드의 Warou 설정에도 Teim이 언급되며 기존 등록부의 팬메이드 분류와 일치.",
+        "verified_on": "2026-12-02"
+      }
     },
     {
       "id": "통합192",
