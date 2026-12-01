@@ -3596,8 +3596,8 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/KR1201-02-02.webp"
+      "cdn_verified": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@02ba308070544d5bf3b606322680e36128fb86a6/new-independent-351/KR1201-02-02.webp"
     },
     {
       "id": "KR1201-02-03",
@@ -3619,8 +3619,8 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/KR1201-02-03.webp"
+      "cdn_verified": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@02ba308070544d5bf3b606322680e36128fb86a6/new-independent-351/KR1201-02-03.webp"
     },
     {
       "id": "KR1201-02-04",
@@ -3642,8 +3642,8 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/KR1201-02-04.webp"
+      "cdn_verified": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@02ba308070544d5bf3b606322680e36128fb86a6/new-independent-351/KR1201-02-04.webp"
     },
     {
       "id": "KR1201-02-06",
@@ -3665,8 +3665,8 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/KR1201-02-06.webp"
+      "cdn_verified": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@02ba308070544d5bf3b606322680e36128fb86a6/new-independent-351/KR1201-02-06.webp"
     },
     {
       "id": "KR1201-02-07",
@@ -3688,8 +3688,8 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/KR1201-02-07.webp"
+      "cdn_verified": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@02ba308070544d5bf3b606322680e36128fb86a6/new-independent-351/KR1201-02-07.webp"
     },
     {
       "id": "KR1201-02-08",
@@ -3711,8 +3711,8 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/KR1201-02-08.webp"
+      "cdn_verified": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@02ba308070544d5bf3b606322680e36128fb86a6/new-independent-351/KR1201-02-08.webp"
     },
     {
       "id": "KR1201-03-02",
