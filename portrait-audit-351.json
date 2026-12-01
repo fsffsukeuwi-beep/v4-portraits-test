@@ -4,10 +4,10 @@
   "method": "기존 저장소 main 트리 SHA와 명부 이름/기존 참조키 대조; 실제 이미지 육안·최종 승인·CDN HTTP 별도. unmatched는 사진 없음 확정 아님.",
   "counts": {
     "legacy": 73,
-    "unmatched": 117,
+    "unmatched": 110,
     "legacy_csv": 51,
     "registered_kr": 69,
-    "candidate": 41
+    "candidate": 48
   },
   "rows": [
     {
@@ -2043,7 +2043,8 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_review_note": "3부 223화 자료는 이불에 몸을 가려 얼굴 식별이 어려움. 다른 컷 재탐색."
     },
     {
       "id": "통합262",
@@ -2065,7 +2066,8 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_review_note": "칼라반 편 자료는 얼굴이 어둡고 가장자리에 다른 인물 일부가 보임. 대체 컷 재탐색."
     },
     {
       "id": "통합264",
@@ -2076,7 +2078,8 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_review_note": "Ari Han 조회가 Ari Shin으로 연결됨. 인물 및 채택 시점 재검증 필요."
     },
     {
       "id": "통합265",
@@ -2337,10 +2340,23 @@
       "group": "FUG 추가(개정260)",
       "grade": "A−",
       "legacy_key": "개정234·260",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/통합292.webp",
+      "status": "candidate",
+      "source": "https://towerofgod.fandom.com/wiki/Gado",
+      "sha": "30d27970fc2bb016adea415bcedb8d3b2c097183",
+      "work": "신의 탑",
+      "source_image_url": "https://static.wikia.nocookie.net/towerofgod/images/4/40/440_gado_face.png/revision/latest?cb=20200217173702",
+      "edition": "송곳니 쟁탈전, 440화",
+      "sha256": "e96f0fb0dfee94328de3de0c5ec67b7d562a1a40efbe6f6fe15e53710cb138fb",
+      "bytes": 234680,
+      "width": 1049,
+      "height": 1434,
+      "identity_match": true,
+      "solo": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": false,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/%ED%86%B5%ED%95%A9292.webp"
     },
     {
       "id": "통합293",
@@ -2348,10 +2364,23 @@
       "group": "FUG 추가(개정260)",
       "grade": "B−",
       "legacy_key": "개정234·260",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/통합293.webp",
+      "status": "candidate",
+      "source": "https://towerofgod.fandom.com/wiki/Canzon",
+      "sha": "b2aedebb2bb9643d22fa9a40b1754f4deea22734",
+      "work": "신의 탑",
+      "source_image_url": "https://static.wikia.nocookie.net/towerofgod/images/b/bd/CanzonS3.png/revision/latest?cb=20190506161909",
+      "edition": "3부 견족 시점",
+      "sha256": "f0c5d282c4adf63d009d9c342f3453a56e2e5648ab41f47250840cb66a4dcec1",
+      "bytes": 42080,
+      "width": 448,
+      "height": 682,
+      "identity_match": true,
+      "solo": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": false,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/%ED%86%B5%ED%95%A9293.webp"
     },
     {
       "id": "통합296",
@@ -2359,10 +2388,23 @@
       "group": "FUG 추가(개정260)",
       "grade": "B−",
       "legacy_key": "개정234·260",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/통합296.webp",
+      "status": "candidate",
+      "source": "https://towerofgod.fandom.com/wiki/Pedro",
+      "sha": "c831d6217557dd51c9ac3134ca6fe2cc0d5bcf13",
+      "work": "신의 탑",
+      "source_image_url": "https://static.wikia.nocookie.net/towerofgod/images/3/30/A0_-_Pedro.png/revision/latest?cb=20151012054052",
+      "edition": "지옥열차 목마 편",
+      "sha256": "3de77b9af9f66bafe3a671aa6a2b6fece9781c2c99eddc95d93746b6e9fc7496",
+      "bytes": 21766,
+      "width": 500,
+      "height": 500,
+      "identity_match": true,
+      "solo": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": false,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/%ED%86%B5%ED%95%A9296.webp"
     },
     {
       "id": "통합297",
@@ -2546,10 +2588,23 @@
       "group": "10가문 초기 제외",
       "grade": "D",
       "legacy_key": "개정234·260",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/통합312.webp",
+      "status": "candidate",
+      "source": "https://towerofgod.fandom.com/wiki/Lo_Po_Bia_Alphine",
+      "sha": "714ce5a9c2536e568fc3d3263e8630f1c756ae4e",
+      "work": "신의 탑",
+      "source_image_url": "https://static.wikia.nocookie.net/towerofgod/images/0/0f/210_alphine2.png/revision/latest?cb=20200207165849",
+      "edition": "네임헌트 정거장 편",
+      "sha256": "41f2b94da45047b83dc1d4c3595bc9fce77a8c09f9c2c07396e42746ac81b4a2",
+      "bytes": 187932,
+      "width": 1034,
+      "height": 1325,
+      "identity_match": true,
+      "solo": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": false,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/%ED%86%B5%ED%95%A9312.webp"
     },
     {
       "id": "통합313",
@@ -2568,10 +2623,23 @@
       "group": "10가문 초기 제외",
       "grade": "B+",
       "legacy_key": "개정234·260",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/통합314.webp",
+      "status": "candidate",
+      "source": "https://towerofgod.fandom.com/wiki/Lo_Po_Bia_Goruro",
+      "sha": "844c8dbca9d5988f9869188dc722484b8318c917",
+      "work": "신의 탑",
+      "source_image_url": "https://static.wikia.nocookie.net/towerofgod/images/d/dd/566_goruro1.png/revision/latest?cb=20230705160945",
+      "edition": "566화",
+      "sha256": "bc0458cce740bb4c93297a61c97a6d13b6295019daf30bde97b6233e21b01ec4",
+      "bytes": 98712,
+      "width": 581,
+      "height": 811,
+      "identity_match": true,
+      "solo": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": false,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/%ED%86%B5%ED%95%A9314.webp"
     },
     {
       "id": "통합315",
@@ -2615,7 +2683,8 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_review_note": "516화 기존 이미지에는 마이어와 캔디디가 함께 등장. 단독 컷 재탐색."
     },
     {
       "id": "통합320",
@@ -2678,10 +2747,23 @@
       "group": "10가문 초기 제외",
       "grade": "C+",
       "legacy_key": "개정234·260",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/통합325.webp",
+      "status": "candidate",
+      "source": "https://towerofgod.fandom.com/wiki/Po_Bidau_Bellerir",
+      "sha": "7da913f740a6976de89973c6a8bcc87f6cc4e181",
+      "work": "신의 탑",
+      "source_image_url": "https://static.wikia.nocookie.net/towerofgod/images/a/a5/548_bellerir2.png/revision/latest?cb=20230225130055",
+      "edition": "548화",
+      "sha256": "72700a4a3dc7ba71461985dc3c982202c6af8ba126badd2c2676df14354db63b",
+      "bytes": 173074,
+      "width": 693,
+      "height": 1020,
+      "identity_match": true,
+      "solo": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": false,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/%ED%86%B5%ED%95%A9325.webp"
     },
     {
       "id": "통합326",
@@ -2964,10 +3046,23 @@
       "group": "FUG 및 협력 초기 제외",
       "grade": "D",
       "legacy_key": "개정234·260",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/통합354.webp",
+      "status": "candidate",
+      "source": "https://towerofgod.fandom.com/wiki/Ron_Mei",
+      "sha": "610455e78238544f17dc01ec8a81ba88dc3baec1",
+      "work": "신의 탑",
+      "source_image_url": "https://static.wikia.nocookie.net/towerofgod/images/f/fd/Ron_Mei-Deng_Deng_%28arc%29.png/revision/latest?cb=20200614095431",
+      "edition": "덩덩 편",
+      "sha256": "43b06c7dfce28267b8483b3270ea682cb42fb750d85d93dcc714f5409fc1dce6",
+      "bytes": 26198,
+      "width": 193,
+      "height": 435,
+      "identity_match": true,
+      "solo": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": false,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/%ED%86%B5%ED%95%A9354.webp"
     },
     {
       "id": "통합355",
