@@ -2111,7 +2111,12 @@
       "status": "unmatched",
       "source": null,
       "sha": null,
-      "portrait_review_note": "Ari Han 조회가 Ari Shin으로 연결됨. 인물 및 채택 시점 재검증 필요."
+      "portrait_review_note": "Ari Han 조회가 Ari Shin으로 연결됨. 인물 및 채택 시점 재검증 필요.",
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/ep-68-head-of-the-ari-family/viewer?title_no=8136&episode_no=68",
+        "next": "68화 원본 첫 12개 이미지 확인. 도입부에 쿤 에드안 언급. 회차 제목만으로 아리 한의 단독 컷 채택 불가. 후반 인명 표기 및 아리 신과의 동일성에 대한 공식 근거 필요."
+      }
     },
     {
       "id": "통합265",
@@ -3949,7 +3954,12 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://www.dnf-universe.com/story/wJod6q73Z3Er",
+        "next": "Elven Guards 공식 이벤트의 e6c1f36414/19.png는 276×92 미니게임 도트 캐릭터. 레이드 시점 2D 일러스트로 채택 보류. DFU 혼돈의 오즈마 서고의 정적 HTML은 공통 OG 이미지만 제공. 다음에는 레이드 몬스터 카드 원화 확인."
+      }
     },
     {
       "id": "KR1201-04-01",
@@ -4535,7 +4545,12 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://gi.maplestory.nexon.com/Guide/Character/Demon",
+        "next": "공식 직업 소개는 레지스탕스 합류 이후 데몬. 군단장 당시 채택 가능 컷은 과거 회상·넥슨 군단장 소개에서 확인 필요."
+      }
     },
     {
       "id": "MS008",
