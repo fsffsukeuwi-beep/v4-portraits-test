@@ -3599,7 +3599,13 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://dark.namu.moe/w/%ED%94%84%EB%A6%AC%EC%8A%A4%ED%8A%B8(%EA%B0%93%20%EC%98%A4%EB%B8%8C%20%ED%95%98%EC%9D%B4%EC%8A%A4%EC%BF%A8)",
+        "reference_image": "https://file.namu.moe/file/32e6fb6c925f2d9cec1a26d730c5f4def62eef67ee69ba8af4bf04c60569ed78870640f7f4604fcfaa5690c98fe28732",
+        "next": "말치크 한국어 이름이 확인되는 지원군 자료. 창식이의 브레스 전후 원본에서 인물 표기와 단독 컷 대조 필요. 참고 이미지 HTTP 503 재시도 실패. 원작 243화 전후를 탐색할 것."
+      }
     },
     {
       "id": "통합368",
@@ -3610,7 +3616,13 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://dark.namu.moe/w/%ED%94%84%EB%A6%AC%EC%8A%A4%ED%8A%B8(%EA%B0%93%20%EC%98%A4%EB%B8%8C%20%ED%95%98%EC%9D%B4%EC%8A%A4%EC%BF%A8)",
+        "reference_image": "https://file.namu.moe/file/32e6fb6c925f2d9cec1a26d730c5f4de11a3bfc0991fb9bb2af493e5d930ff2e240087a525940b293f4f5b86c872b924",
+        "next": "Alfonso와 Alphonse(알폰스)가 별도 항목. 알폰스 초상 배제. 대회장 습격 당시 지원군, 집행위원 B와 맞붙는 컷 대조 필요. 참고 이미지 HTTP 503 재시도 실패. 원작 243화 전후를 탐색할 것."
+      }
     },
     {
       "id": "통합369",
@@ -3621,7 +3633,13 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://dark.namu.moe/w/%ED%94%84%EB%A6%AC%EC%8A%A4%ED%8A%B8(%EA%B0%93%20%EC%98%A4%EB%B8%8C%20%ED%95%98%EC%9D%B4%EC%8A%A4%EC%BF%A8)",
+        "reference_image": "https://file.namu.moe/file/32e6fb6c925f2d9cec1a26d730c5f4de09b3634789d7b10b20d37bf5518602bd3e0159c0ca58be82f0daf198f19abf69",
+        "next": "리벨룽(Nibelung)과 니벨룽겐이 별도 항목. 기존 SC-GOH-015는 배제. 지원군 중 집행위원 Q의 조커낫과 대면하는 컷 대조 필요. 참고 이미지 HTTP 503 재시도 실패. 원작 243화 전후를 탐색할 것."
+      }
     },
     {
       "id": "통합370",
