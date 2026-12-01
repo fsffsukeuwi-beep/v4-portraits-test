@@ -3775,8 +3775,8 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/MS002.webp"
+      "cdn_verified": true,
+      "cdn_url": "https://fastly.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@3adf92c824097f4d8480b7535b1f94d29322cb20/new-independent-351/MS002.webp"
     },
     {
       "id": "MS003",
@@ -3804,7 +3804,7 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
+      "cdn_verified": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/MS003.webp"
     },
     {
@@ -3833,7 +3833,7 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
+      "cdn_verified": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/MS004.webp"
     },
     {
@@ -3872,7 +3872,7 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
+      "cdn_verified": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/MS006.webp"
     },
     {
@@ -3911,7 +3911,7 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
+      "cdn_verified": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/MS008.webp"
     },
     {
@@ -3940,7 +3940,7 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
+      "cdn_verified": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/MS010.webp"
     },
     {
@@ -3969,7 +3969,7 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
+      "cdn_verified": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/MS011.webp"
     },
     {
@@ -3998,7 +3998,7 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
+      "cdn_verified": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/MS012.webp"
     },
     {
