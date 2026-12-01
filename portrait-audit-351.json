@@ -3746,7 +3746,7 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false,
+      "cdn_verified": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-independent-351/MS001.webp"
     },
     {
