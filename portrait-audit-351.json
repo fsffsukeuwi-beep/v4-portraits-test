@@ -2538,7 +2538,7 @@
       "solo": true,
       "edition_eligible": true,
       "approval_status": "pending",
-      "cdn_verified": false
+      "cdn_verified": true
     },
     {
       "id": "통합312",
