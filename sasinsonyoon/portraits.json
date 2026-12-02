@@ -1,0 +1,20 @@
+[
+  {
+    "character": "한채연",
+    "path": "sasinsonyoon/han_chaeyeon.jpg",
+    "sha": "7837a1c606a3ea4378c53870eddd7e69a3bdb4da",
+    "approved": true
+  },
+  {
+    "character": "이경호",
+    "path": "sasinsonyoon/lee_gyeongho.jpg",
+    "sha": "cd3e2e8c32db0afb0c1b124453d736b5771ff12b",
+    "approved": true
+  },
+  {
+    "character": "시이라 J. 쥬엔",
+    "path": "sasinsonyoon/siira.jpg",
+    "sha": "8f898d6d214fe1d2a28f3d95ffaa47b31f91c664",
+    "approved": true
+  }
+]
