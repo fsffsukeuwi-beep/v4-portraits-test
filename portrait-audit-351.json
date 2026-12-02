@@ -4,10 +4,10 @@
   "method": "기존 저장소 main 트리 SHA와 명부 이름/기존 참조키 대조; 실제 이미지 육안·최종 승인·CDN HTTP 별도. unmatched는 사진 없음 확정 아님.",
   "counts": {
     "legacy": 73,
-    "unmatched": 59,
+    "unmatched": 58,
     "legacy_csv": 51,
     "registered_kr": 69,
-    "candidate": 94,
+    "candidate": 95,
     "final_exception": 5
   },
   "rows": [
@@ -4424,7 +4424,12 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://elwiki.net/w/File:HQ_UI_KARIS.png",
+        "next": "평상시 외형 참고 후보 HQ_UI_KARIS.png의 파일 페이지 접근 403. 사막 지역 NPC 대화 또는 공식 업데이트에서 원화와 시점 확인 필요."
+      }
     },
     {
       "id": "KR1201-10-02",
@@ -4465,15 +4470,34 @@
       "name": "가야",
       "grade": "S−",
       "group": "KR1201-10",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null,
+      "path": "new-independent-351/KR1201-10-03.webp",
+      "status": "candidate",
+      "source": "https://www.webtoons.com/en/sf/denma/chapter-2-2-ae-11/viewer?episode_no=519&title_no=921",
+      "sha": "35f8c070eb5b15b125b178f0c7d394171dde97c9",
       "portrait_research": {
-        "status": "retry",
-        "lead": "https://m.namu.moe/w/가야(덴마)",
-        "next": "콴의 냉장고 A.E. 11화의 원작 단독 컷에서 가야와 가이린 식별 필요."
-      }
+        "status": "verified",
+        "lead": "https://www.webtoons.com/en/sf/denma/chapter-2-2-ae-11/viewer?episode_no=519&title_no=921"
+      },
+      "work": "덴마",
+      "source_image_url": "https://webtoon-phinf.pstatic.net/20181206_228/1544078888981jjxN7_JPEG/15440788889609215192.jpg?type=q90",
+      "edition": "콴의 냉장고 A.E. 11화. 롯과 페드릭의 대립을 연락받은 가야가 싸움을 말리라고 하는 장면",
+      "source_panel": 5,
+      "crop": [
+        247,
+        352,
+        199,
+        314
+      ],
+      "width": 199,
+      "height": 314,
+      "bytes": 22506,
+      "sha256": "3a1610e6520c767386fb75a7547c298b8041929834668a3978b9120cb46122bb",
+      "cdn_verified": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d562bbde0e117cd0ac3af190c64d4713de5b7335/new-independent-351/KR1201-10-03.webp",
+      "approval_status": "pending",
+      "solo": true,
+      "identity_match": true,
+      "edition_eligible": true
     },
     {
       "id": "KR1201-10-04",
