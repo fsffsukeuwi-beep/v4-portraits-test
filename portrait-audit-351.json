@@ -4,10 +4,10 @@
   "method": "기존 저장소 main 트리 SHA와 명부 이름/기존 참조키 대조; 실제 이미지 육안·최종 승인·CDN HTTP 별도. unmatched는 사진 없음 확정 아님.",
   "counts": {
     "legacy": 73,
-    "unmatched": 60,
+    "unmatched": 59,
     "legacy_csv": 51,
     "registered_kr": 69,
-    "candidate": 93,
+    "candidate": 94,
     "final_exception": 5
   },
   "rows": [
@@ -4431,15 +4431,34 @@
       "name": "롯",
       "grade": "A+",
       "group": "KR1201-10",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null,
+      "path": "new-independent-351/KR1201-10-02.webp",
+      "status": "candidate",
+      "source": "https://www.webtoons.com/en/sf/denma/chapter-2-2-kuans-fridge-62/viewer?episode_no=594&title_no=921",
+      "sha": "2f16830b44e1d0f46871f549739fe3d971e81157",
       "portrait_research": {
-        "status": "retry",
-        "lead": "https://www.webtoons.com/en/sf/denma/chapter-2-2-kuans-fridge-61/viewer?episode_no=593&title_no=921",
-        "next": "61화 말미 롯 등장 컷은 얼굴 일부만 보임. 바로 다음 62화에서 수건 차림으로 백경대 OB를 마주한 단독 컷 확인."
-      }
+        "status": "verified",
+        "lead": "https://www.webtoons.com/en/sf/denma/chapter-2-2-kuans-fridge-62/viewer?episode_no=594&title_no=921"
+      },
+      "work": "덴마",
+      "source_image_url": "https://webtoon-phinf.pstatic.net/20190313_73/1552455950160SAAsj_JPEG/15524559501389215942.jpg?type=q90",
+      "edition": "콴의 냉장고 62화, 백경대 OB가 롯을 알아보는 장면",
+      "source_panel": 3,
+      "crop": [
+        240,
+        479,
+        224,
+        350
+      ],
+      "width": 224,
+      "height": 350,
+      "bytes": 15808,
+      "sha256": "b5584735deb46f0da12fae63c3c71a98b5b6f64e2187ccbf3a90604878d52aed",
+      "cdn_verified": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@ab9c49c8cd56374741409a8dacd4856785b097e0/new-independent-351/KR1201-10-02.webp",
+      "approval_status": "pending",
+      "solo": true,
+      "identity_match": true,
+      "edition_eligible": true
     },
     {
       "id": "KR1201-10-03",
@@ -4449,7 +4468,12 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://m.namu.moe/w/가야(덴마)",
+        "next": "콴의 냉장고 A.E. 11화의 원작 단독 컷에서 가야와 가이린 식별 필요."
+      }
     },
     {
       "id": "KR1201-10-04",
