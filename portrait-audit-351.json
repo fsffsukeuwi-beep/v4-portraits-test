@@ -4,10 +4,10 @@
   "method": "기존 저장소 main 트리 SHA와 명부 이름/기존 참조키 대조; 실제 이미지 육안·최종 승인·CDN HTTP 별도. unmatched는 사진 없음 확정 아님.",
   "counts": {
     "legacy": 73,
-    "unmatched": 61,
+    "unmatched": 60,
     "legacy_csv": 51,
     "registered_kr": 69,
-    "candidate": 92,
+    "candidate": 93,
     "final_exception": 5
   },
   "rows": [
@@ -4434,7 +4434,12 @@
       "path": null,
       "status": "unmatched",
       "source": null,
-      "sha": null
+      "sha": null,
+      "portrait_research": {
+        "status": "retry",
+        "lead": "https://www.webtoons.com/en/sf/denma/chapter-2-2-kuans-fridge-61/viewer?episode_no=593&title_no=921",
+        "next": "61화 말미 롯 등장 컷은 얼굴 일부만 보임. 바로 다음 62화에서 수건 차림으로 백경대 OB를 마주한 단독 컷 확인."
+      }
     },
     {
       "id": "KR1201-10-03",
@@ -4451,10 +4456,30 @@
       "name": "페드릭",
       "grade": "A+",
       "group": "KR1201-10",
-      "path": null,
-      "status": "unmatched",
-      "source": null,
-      "sha": null
+      "path": "new-independent-351/KR1201-10-04.webp",
+      "status": "candidate",
+      "source": "https://www.webtoons.com/en/sf/denma/chapter-2-2-kuans-fridge-61/viewer?episode_no=593&title_no=921",
+      "sha": "7890bec69f561e1dfcaea9960c01f910d6b635cc",
+      "work": "덴마",
+      "source_image_url": "https://webtoon-phinf.pstatic.net/20190313_181/15524559026941vjET_JPEG/15524559026769215933.jpg?type=q90",
+      "edition": "콴의 냉장고 61화, 백경대 OB 세 명과 대치하는 페드릭",
+      "source_panel": 23,
+      "crop": [
+        256,
+        146,
+        185,
+        236
+      ],
+      "cdn_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@f672ca0d8b8d9fbc1b972fe98c5d9cb4f23ffc8f/new-independent-351/KR1201-10-04.webp",
+      "width": 185,
+      "height": 236,
+      "bytes": 10930,
+      "sha256": "b895194af374554cf768d02a2beba33bb9c4abeef58a10ee17c3f605c3c26803",
+      "solo": true,
+      "identity_match": true,
+      "edition_eligible": true,
+      "approval_status": "pending",
+      "cdn_verified": true
     },
     {
       "id": "KR1201-10-07",
