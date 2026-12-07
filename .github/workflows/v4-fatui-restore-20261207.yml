@@ -1,0 +1,30 @@
+name: Restore approved Fatui portrait
+on:
+  push:
+    branches: [fatui-recover-20261207]
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reassemble exact approved image
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import os, urllib.request, json, base64, zlib, hashlib
+          base="https://api.github.com/repos/"+os.environ["REPO"]
+          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json","User-Agent":"V4-portrait-recovery"}
+          def req(path, data=None):
+              return json.load(urllib.request.urlopen(urllib.request.Request(base+path, data=None if data is None else json.dumps(data).encode(), headers=headers, method="GET" if data is None else "POST"), timeout=45))
+          parts=["7387389f37bacb799f231879f2fd4b54a5a12212","cefd4edd5e4e09e36dfbce5d3764347d37519e54","5f8d0bc176db52d48e4c293a6268ae8dae1dd541","efe5e925412e130c22fadab0858b21b23cf12e8d"]
+          raw=zlib.decompress(b"".join(base64.b64decode(req("/git/blobs/"+p)["content"]) for p in parts),-15)
+          expected="71e88a845a7c9616ff78ea61e4af709d6bd7d4a2"
+          assert len(raw)==3680428
+          assert hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==expected
+          blob=req("/git/blobs",{"content":base64.b64encode(raw).decode(),"encoding":"base64"})
+          assert blob["sha"]==expected
+          print("Verified exact image blob",blob["sha"])
+          PY
