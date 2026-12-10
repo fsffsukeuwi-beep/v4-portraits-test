@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "tree_commit": "c60c0c9c3afaab1fdae6ea89b7e5307efceb5dd3",
+  "tree_commit": "26bc39449f79dae328f529b299dc9bb4225d46cb",
   "scope": "Unified lookup over existing public repository records and blob paths. Not an active roster or automatic portrait approval.",
   "rules": [
     "Use exact name plus work/group and current canon. Do not assume numeric ID equals CDN path. Preserve source status and variants. Multiple matches require disambiguation.",
     "Explicit replacements and current documented approvals override older rows; candidate, unmatched, superseded and exception rows do not authorize use. A missing registry entry is not proof of a missing image.",
     "present means path exists in the audited main tree; it does not mean HTTP/CDN or Android rendering or image identity was freshly verified.",
     "Use existing recorded URL where applicable, otherwise construct from verified path only following approved display method. Main branch may exceed CDN package limit; do not claim live render. Other paths are inventory only.",
-    "Path aliases use identical Git blobs, not new approvals; alternative and historical paths cannot replace current approved originals. Separate branches and US delivery-branch audit are indexed separately. Never infer identity from a matching name alone, especially across works. No live CDN HTTP check was possible in this turn."
+    "Path aliases use identical Git blobs, not new approvals; alternative and historical paths cannot replace current approved originals. Separate branches and US delivery-branch audit are indexed separately. Never infer identity from a matching name alone, especially across works. Live CDN checks apply to the individual portraits verified."
   ],
   "columns": [
     "source",
@@ -21,13 +21,13 @@
     "recorded_url"
   ],
   "stats": {
-    "records": 1105,
-    "present": 1037,
+    "records": 1113,
+    "present": 1045,
     "unlinked": 68,
     "not_on_main": 0,
     "hash_conflict": 0,
-    "image_files": 1042,
-    "distinct_indexed_paths": 799,
+    "image_files": 1050,
+    "distinct_indexed_paths": 807,
     "other_image_paths": 0,
     "aliases": 243,
     "classified_alternatives": 32,
@@ -6048,9 +6048,9 @@
       "KR1201-04",
       "new-independent-351/KR1201-04-01.webp",
       "d7a3b7469f719a0cbd858552d8872672c1754ab1",
-      "candidate",
+      "canon_approved_ensemble_form",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@504cb7ee10f835992b6f7696f81ed033841054c8/new-independent-351/KR1201-04-01.webp"
     ],
     [
       "portrait-audit-351.json",
@@ -6059,9 +6059,9 @@
       "KR1201-04",
       "new-independent-351/KR1201-04-02.webp",
       "77536ecc557506d94ed9661a3626b1f3aae6536b",
-      "candidate",
+      "canon_approved_ensemble_form",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@504cb7ee10f835992b6f7696f81ed033841054c8/new-independent-351/KR1201-04-02.webp"
     ],
     [
       "portrait-audit-351.json",
@@ -6070,9 +6070,9 @@
       "KR1201-04",
       "new-independent-351/KR1201-04-03.webp",
       "70c5a99c56f0fa582e5aeafe90d7a15023720926",
-      "candidate",
+      "canon_approved_ensemble_form",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@504cb7ee10f835992b6f7696f81ed033841054c8/new-independent-351/KR1201-04-03.webp"
     ],
     [
       "portrait-audit-351.json",
@@ -6081,9 +6081,9 @@
       "KR1201-04",
       "new-independent-351/KR1201-04-04.webp",
       "8f053a9ec66c44f15d7b4282bc149454aa49f7b8",
-      "candidate",
+      "canon_approved_ensemble_form",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@504cb7ee10f835992b6f7696f81ed033841054c8/new-independent-351/KR1201-04-04.webp"
     ],
     [
       "portrait-audit-351.json",
@@ -6092,9 +6092,9 @@
       "KR1201-04",
       "new-independent-351/KR1201-04-06.webp",
       "1a7dfc7f8a6fd810e0bdd3f32f9df78e247b24ea",
-      "candidate",
+      "canon_approved_ensemble_form",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@504cb7ee10f835992b6f7696f81ed033841054c8/new-independent-351/KR1201-04-06.webp"
     ],
     [
       "portrait-audit-351.json",
@@ -6103,9 +6103,9 @@
       "KR1201-04",
       "new-independent-351/KR1201-04-08.webp",
       "0b9178964995730a11b9a4a505d6eac71c0831f2",
-      "candidate",
+      "canon_approved_ensemble_form",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@504cb7ee10f835992b6f7696f81ed033841054c8/new-independent-351/KR1201-04-08.webp"
     ],
     [
       "portrait-audit-351.json",
@@ -6114,9 +6114,9 @@
       "KR1201-04",
       "new-independent-351/KR1201-04-09.webp",
       "1ba274d63fcc86652b569980e9e5e4ba4f747bcb",
-      "candidate",
+      "canon_approved_ensemble_form",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@504cb7ee10f835992b6f7696f81ed033841054c8/new-independent-351/KR1201-04-09.webp"
     ],
     [
       "portrait-audit-351.json",
@@ -12164,9 +12164,9 @@
       "KR1201-04",
       "new-independent-351/KR1201-04-05.webp",
       "32e599916941b50daf534cca7338d912bfaadccb",
-      "user_supplied_human_form_not_current_distortion",
+      "canon_approved_user_image_human_form",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@c60c0c9c3afaab1fdae6ea89b7e5307efceb5dd3/new-independent-351/KR1201-04-05.webp"
     ],
     [
       "2026-12-10 user upload",
@@ -12175,9 +12175,9 @@
       "KR1201-04",
       "new-independent-351/KR1201-04-07.webp",
       "ed5e120e4048e5d5bb76de3c40e2222d0f2eb1aa",
-      "user_supplied_ensemble_form_candidate",
+      "canon_approved_user_image_ensemble_form",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@c60c0c9c3afaab1fdae6ea89b7e5307efceb5dd3/new-independent-351/KR1201-04-07.webp"
     ],
     [
       "2026-12-10 user upload",
@@ -12186,9 +12186,97 @@
       "KR1201-04",
       "new-independent-351/KR1201-04-10.webp",
       "4c487ad736c2cfb44aed160460e0ee4a066dfb78",
-      "user_supplied_ensemble_form_candidate",
+      "canon_approved_user_image_ensemble_form",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@c60c0c9c3afaab1fdae6ea89b7e5307efceb5dd3/new-independent-351/KR1201-04-10.webp"
+    ],
+    [
+      "new-20261211-project-moon/manifest.json",
+      "PM261211-01",
+      "점순이",
+      "잔향악단",
+      "new-20261211-project-moon/PM261211-01.png",
+      "b75fe928e0536c291b69431461b62daf986192bf",
+      "canon_approved_original_art",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@26bc39449f79dae328f529b299dc9bb4225d46cb/new-20261211-project-moon/PM261211-01.png"
+    ],
+    [
+      "new-20261211-project-moon/manifest.json",
+      "PM261211-02",
+      "칼리스토",
+      "잔향악단",
+      "new-20261211-project-moon/PM261211-02.png",
+      "4a5bc1389f0aea441d717a62d93888a73d4700e2",
+      "canon_approved_original_art",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@26bc39449f79dae328f529b299dc9bb4225d46cb/new-20261211-project-moon/PM261211-02.png"
+    ],
+    [
+      "new-20261211-project-moon/manifest.json",
+      "PM261211-03",
+      "헤르만",
+      "신구인회",
+      "new-20261211-project-moon/PM261211-03.png",
+      "a6f7490bccc0b75b143abac3315ed92f6f1f89bb",
+      "canon_approved_original_art",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@26bc39449f79dae328f529b299dc9bb4225d46cb/new-20261211-project-moon/PM261211-03.png"
+    ],
+    [
+      "new-20261211-project-moon/manifest.json",
+      "PM261211-04",
+      "에이해브",
+      "신구인회",
+      "new-20261211-project-moon/PM261211-04.png",
+      "b734e106faf648ff45843b2cfc3d689e172a3164",
+      "canon_approved_original_art",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@26bc39449f79dae328f529b299dc9bb4225d46cb/new-20261211-project-moon/PM261211-04.png"
+    ],
+    [
+      "new-20261211-project-moon/manifest.json",
+      "PM261211-05",
+      "구보",
+      "신구인회",
+      "new-20261211-project-moon/PM261211-05.png",
+      "31f95f774c9a945912b634aae327536635496241",
+      "canon_approved_original_art",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@26bc39449f79dae328f529b299dc9bb4225d46cb/new-20261211-project-moon/PM261211-05.png"
+    ],
+    [
+      "new-20261211-project-moon/manifest.json",
+      "PM261211-06",
+      "아세아",
+      "신구인회",
+      "new-20261211-project-moon/PM261211-06.png",
+      "959e5c0b11ef8ca50232be5656a4246d05993268",
+      "canon_approved_original_art",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@26bc39449f79dae328f529b299dc9bb4225d46cb/new-20261211-project-moon/PM261211-06.png"
+    ],
+    [
+      "new-20261211-project-moon/manifest.json",
+      "PM261211-07",
+      "가환",
+      "신구인회",
+      "new-20261211-project-moon/PM261211-07.png",
+      "0dd7518cc58d4a730ef56d02ed3a4d7ac9c45eee",
+      "canon_approved_original_art",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@26bc39449f79dae328f529b299dc9bb4225d46cb/new-20261211-project-moon/PM261211-07.png"
+    ],
+    [
+      "new-20261211-project-moon/manifest.json",
+      "PM261211-08",
+      "넬리",
+      "신구인회",
+      "new-20261211-project-moon/PM261211-08.png",
+      "84215cd064391bfb14ee58b2be094e46cd3c1114",
+      "canon_approved_original_art",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@26bc39449f79dae328f529b299dc9bb4225d46cb/new-20261211-project-moon/PM261211-08.png"
     ]
   ],
   "other_image_paths": [],
