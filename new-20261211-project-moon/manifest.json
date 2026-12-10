@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "coverage": "Eleven newly verified V4 portraits for the Reverberation Ensemble and its independent ally, the New League of Nine Littérateurs.",
+  "portraits": [
+    {
+      "id": "KR1201-04-05",
+      "name": "필립",
+      "group": "잔향악단",
+      "variant": "라이브러리 오브 루이나 인간형",
+      "path": "new-independent-351/KR1201-04-05.webp",
+      "git_blob_sha": "32e599916941b50daf534cca7338d912bfaadccb",
+      "verified_ref": "c60c0c9c3afaab1fdae6ea89b7e5307efceb5dd3",
+      "source_page": "https://libraryofruina.wiki.gg/wiki/File:PhilipFullBody.png",
+      "origin": "User-provided standalone image; matched to the game art at source_page."
+    },
+    {
+      "id": "KR1201-04-07",
+      "name": "에일린",
+      "group": "잔향악단",
+      "variant": "라이브러리 오브 루이나 잔향악단 복장",
+      "path": "new-independent-351/KR1201-04-07.webp",
+      "git_blob_sha": "ed5e120e4048e5d5bb76de3c40e2222d0f2eb1aa",
+      "verified_ref": "c60c0c9c3afaab1fdae6ea89b7e5307efceb5dd3",
+      "source_page": "https://libraryofruina.wiki.gg/wiki/File:EileenDialogue.png",
+      "origin": "User-provided standalone image; matched to the game art at source_page."
+    },
+    {
+      "id": "KR1201-04-10",
+      "name": "브레멘",
+      "group": "잔향악단",
+      "variant": "라이브러리 오브 루이나 잔향악단 융합체",
+      "path": "new-independent-351/KR1201-04-10.webp",
+      "git_blob_sha": "4c487ad736c2cfb44aed160460e0ee4a066dfb78",
+      "verified_ref": "c60c0c9c3afaab1fdae6ea89b7e5307efceb5dd3",
+      "source_page": "https://libraryofruina.wiki.gg/wiki/File:BremenFullBody.png",
+      "origin": "User-provided standalone image; matched to the game art at source_page."
+    },
+    {
+      "id": "PM261211-01",
+      "name": "점순이",
+      "variant": "리바이어던 19장 뒤틀림 단독 삽화",
+      "dimensions": [
+        1200,
+        629
+      ],
+      "source_page": "https://limbuscompany.wiki.gg/wiki/File:Book19_Art_2.png",
+      "source_original": "https://limbuscompany.wiki.gg/images/Book19_Art_2.png?6c81e5&format=original",
+      "sha256": "a2a86c0a454fba8f23d2073b5394a1d0d6600c02ea38c1191f210cef18a16bea",
+      "bytes": 814615,
+      "git_blob_sha": "b75fe928e0536c291b69431461b62daf986192bf",
+      "group": "잔향악단",
+      "path": "new-20261211-project-moon/PM261211-01.png",
+      "origin": "Full-resolution game or publication artwork preserved as downloaded."
+    },
+    {
+      "id": "PM261211-02",
+      "name": "칼리스토",
+      "variant": "림버스 컴퍼니 제9장",
+      "dimensions": [
+        1341,
+        1714
+      ],
+      "source_page": "https://limbuscompany.wiki.gg/wiki/File:Callisto_StandingSprite.png",
+      "source_original": "https://limbuscompany.wiki.gg/images/Callisto_StandingSprite.png?e77e0e&format=original",
+      "sha256": "f1149ee5fbe58465a452ec1363d99a053de3d513a18c8782a9b4ff6ea3dcef34",
+      "bytes": 1126783,
+      "git_blob_sha": "4a5bc1389f0aea441d717a62d93888a73d4700e2",
+      "group": "잔향악단",
+      "path": "new-20261211-project-moon/PM261211-02.png",
+      "origin": "Full-resolution game or publication artwork preserved as downloaded."
+    },
+    {
+      "id": "PM261211-03",
+      "name": "헤르만",
+      "variant": "N사 신구인회",
+      "dimensions": [
+        512,
+        1386
+      ],
+      "source_page": "https://limbuscompany.wiki.gg/wiki/File:Hermann_StandingSprite.png",
+      "source_original": "https://limbuscompany.wiki.gg/images/Hermann_StandingSprite.png?398a93&format=original",
+      "sha256": "7714aa8b691a5de52d4d16f815a468220c458bf1706872655f9529b9a9697a7a",
+      "bytes": 417468,
+      "git_blob_sha": "a6f7490bccc0b75b143abac3315ed92f6f1f89bb",
+      "group": "신구인회",
+      "path": "new-20261211-project-moon/PM261211-03.png",
+      "origin": "Full-resolution game or publication artwork preserved as downloaded."
+    },
+    {
+      "id": "PM261211-04",
+      "name": "에이해브",
+      "variant": "개화 E.G.O 가스하푼",
+      "dimensions": [
+        989,
+        1970
+      ],
+      "source_page": "https://limbuscompany.wiki.gg/wiki/File:Ahab_GasHarpoon_StandingSprite.png",
+      "source_original": "https://limbuscompany.wiki.gg/images/Ahab_GasHarpoon_StandingSprite.png?f47882&format=original",
+      "sha256": "0f7531792918d02d3d0a498f27e6f1993b9f4d005b286c8691846617aef6efee",
+      "bytes": 1476452,
+      "git_blob_sha": "b734e106faf648ff45843b2cfc3d689e172a3164",
+      "group": "신구인회",
+      "path": "new-20261211-project-moon/PM261211-04.png",
+      "origin": "Full-resolution game or publication artwork preserved as downloaded."
+    },
+    {
+      "id": "PM261211-05",
+      "name": "구보",
+      "variant": "N사 E.G.O",
+      "dimensions": [
+        645,
+        1583
+      ],
+      "source_page": "https://limbuscompany.wiki.gg/wiki/File:Gubo_N_Corp._E.G.O_StandingSprite.png",
+      "source_original": "https://limbuscompany.wiki.gg/images/Gubo_N_Corp._E.G.O_StandingSprite.png?d4d1da&format=original",
+      "sha256": "073266687608f0602650246983e4dbc3791c6aedd292d886269277132b9e9ba5",
+      "bytes": 711531,
+      "git_blob_sha": "31f95f774c9a945912b634aae327536635496241",
+      "group": "신구인회",
+      "path": "new-20261211-project-moon/PM261211-05.png",
+      "origin": "Full-resolution game or publication artwork preserved as downloaded."
+    },
+    {
+      "id": "PM261211-06",
+      "name": "아세아",
+      "variant": "림버스 컴퍼니",
+      "dimensions": [
+        454,
+        1402
+      ],
+      "source_page": "https://limbuscompany.wiki.gg/wiki/File:Aseah_StandingSprite.png",
+      "source_original": "https://limbuscompany.wiki.gg/images/Aseah_StandingSprite.png?51cac5&format=original",
+      "sha256": "9fd42c8feb85f721518a355a5549d8e33e885155d35b61d9d551d7c4059f7cf8",
+      "bytes": 312921,
+      "git_blob_sha": "959e5c0b11ef8ca50232be5656a4246d05993268",
+      "group": "신구인회",
+      "path": "new-20261211-project-moon/PM261211-06.png",
+      "origin": "Full-resolution game or publication artwork preserved as downloaded."
+    },
+    {
+      "id": "PM261211-07",
+      "name": "가환",
+      "variant": "N사 E.G.O",
+      "dimensions": [
+        851,
+        1587
+      ],
+      "source_page": "https://limbuscompany.wiki.gg/wiki/File:Jia_Huan_N_Corp._E.G.O_StandingSprite.png",
+      "source_original": "https://limbuscompany.wiki.gg/images/Jia_Huan_N_Corp._E.G.O_StandingSprite.png?29e737&format=original",
+      "sha256": "4ccd767dca54959813ece9e619c0aecddd160aaa2a9898b80cb54dd7162a909b",
+      "bytes": 750204,
+      "git_blob_sha": "0dd7518cc58d4a730ef56d02ed3a4d7ac9c45eee",
+      "group": "신구인회",
+      "path": "new-20261211-project-moon/PM261211-07.png",
+      "origin": "Full-resolution game or publication artwork preserved as downloaded."
+    },
+    {
+      "id": "PM261211-08",
+      "name": "넬리",
+      "variant": "신구인회",
+      "dimensions": [
+        590,
+        1253
+      ],
+      "source_page": "https://limbuscompany.wiki.gg/wiki/File:Nelly_League_StandingSprite.png",
+      "source_original": "https://limbuscompany.wiki.gg/images/Nelly_League_StandingSprite.png?7713bc&format=original",
+      "sha256": "faa9860760dd9df986ccf0ba331e64ecbc01fca492bfb655b20feb4678514e15",
+      "bytes": 432706,
+      "git_blob_sha": "84215cd064391bfb14ee58b2be094e46cd3c1114",
+      "group": "신구인회",
+      "path": "new-20261211-project-moon/PM261211-08.png",
+      "origin": "Full-resolution game or publication artwork preserved as downloaded."
+    }
+  ]
+}
