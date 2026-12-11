@@ -1,0 +1,64 @@
+{
+  "approved": "2026-12-11",
+  "source": "user-uploaded exact bytes",
+  "portraits": [
+    {
+      "name": "안타레스",
+      "path": "new-149/assets/imported/111_0a15c973b6.jpg",
+      "status": "existing"
+    },
+    {
+      "name": "레기아",
+      "path": "new-149/assets/wiki/112_a6e05e1d8e.webp",
+      "status": "existing"
+    },
+    {
+      "name": "요그문트",
+      "path": "monarchs-6/yogumunt.webp",
+      "sha": "c02729daa751749e7b31a267545970ecd539ca55",
+      "sha256": "1ae7ab80c099255b818b6c86978720f7d524c7a2c969331e902d1c66c4a964fb",
+      "bytes": 88360,
+      "width": 1164,
+      "height": 1536,
+      "approval_status": "approved",
+      "source": "user upload",
+      "format": "webp"
+    },
+    {
+      "name": "라칸",
+      "path": "monarchs-6/rakan.webp",
+      "sha": "d1a4e52256d3cb1be7932443673f47aae574e333",
+      "sha256": "a7aef6ee009679dd2ec701d16b88e96766473222a8b8e897fbac2c201a11c607",
+      "bytes": 57178,
+      "width": 1536,
+      "height": 1037,
+      "approval_status": "approved",
+      "source": "user upload",
+      "format": "webp"
+    },
+    {
+      "name": "실라드",
+      "path": "monarchs-6/sillad.webp",
+      "sha": "4e3ac511c985d14883dbe47c200810a520434b9b",
+      "sha256": "08419ba22a23e5bed8a1d33ca169f9aec345eeb96e37418db64484a65915ecb3",
+      "bytes": 68914,
+      "width": 1536,
+      "height": 1037,
+      "approval_status": "approved",
+      "source": "user upload",
+      "format": "webp"
+    },
+    {
+      "name": "퀘레샤",
+      "path": "monarchs-6/querehsha.webp",
+      "sha": "58fab18e1191ae2deef04200bc664e22af09f9fc",
+      "sha256": "468a3740fbce77c6639b7a77c8814ec81c4d5ac449e671089dbd04badc57e4aa",
+      "bytes": 72746,
+      "width": 1536,
+      "height": 1536,
+      "approval_status": "approved",
+      "source": "user upload",
+      "format": "webp"
+    }
+  ]
+}
