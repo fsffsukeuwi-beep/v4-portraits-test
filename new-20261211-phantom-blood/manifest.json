@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "source": "user supplied images, exact WebP bytes",
+  "people": [
+    {
+      "id": "PB-JONATHAN",
+      "name": "죠나단 죠스타",
+      "group": "죠스타 가문",
+      "sha": "2c0107ea0197a461f5014b6fd530c544e1b75888",
+      "sha256": "220266e2dc908bf4601ef16d44684bea026bce0dc38f189b3f960a038ab03aa5",
+      "bytes": 36564,
+      "width": 600,
+      "height": 876,
+      "path": "new-20261211-phantom-blood/PB-JONATHAN.webp",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261211-phantom-blood/PB-JONATHAN.webp",
+      "status": "user_supplied_approved_original_bytes"
+    },
+    {
+      "id": "PB-SPEEDWAGON",
+      "name": "로버트 E. O. 스피드왜건",
+      "group": "스피드왜건 재단",
+      "sha": "82099e4c95087c1325f856f311096594e3e05c83",
+      "sha256": "4188374f88f6af1fcad66133207b7f3f60cd33b50a718727e721230125f10694",
+      "bytes": 19426,
+      "width": 853,
+      "height": 480,
+      "path": "new-20261211-phantom-blood/PB-SPEEDWAGON.webp",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261211-phantom-blood/PB-SPEEDWAGON.webp",
+      "status": "user_supplied_approved_original_bytes"
+    }
+  ]
+}
