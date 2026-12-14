@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "id": "D096",
+      "name": "옷코츠 유타",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk/D096.webp",
+      "git_blob_sha": "0fa7c640df7a0cb53217095bc631a4ce47bd576c",
+      "status": "user_supplied_original_as_is",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/D096.webp"
+    },
+    {
+      "id": "candidate-nitta",
+      "name": "닛타 아카리",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk/candidate-nitta.webp",
+      "git_blob_sha": "688e948cbe4ee92547bef354732e085d92cec679",
+      "status": "candidate_not_in_active_roster_do_not_use",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/candidate-nitta.webp"
+    },
+    {
+      "id": "candidate-ijichi",
+      "name": "이지치 키요타카",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk/candidate-ijichi.webp",
+      "git_blob_sha": "b231609df1dba39f89ab13d620078c3a51a4fbd5",
+      "status": "candidate_not_in_active_roster_do_not_use",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/candidate-ijichi.webp"
+    },
+    {
+      "id": "JJK261215-03",
+      "name": "쿠사카베 아츠야",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk/JJK261215-03.webp",
+      "git_blob_sha": "14ad317e3ecc730ba6c98b41c75411cf2bd68f29",
+      "status": "user_supplied_original_as_is",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-03.webp"
+    },
+    {
+      "id": "JJK261215-02",
+      "name": "이에이리 쇼코",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk/JJK261215-02.webp",
+      "git_blob_sha": "67264bb8b7757c1ca3e66bae705048dfac9a6bce",
+      "status": "user_supplied_original_as_is",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-02.webp"
+    },
+    {
+      "id": "JJK261215-01",
+      "name": "야가 마사미치",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk/JJK261215-01.webp",
+      "git_blob_sha": "1374c767031403d2863bc6b4b1b8a01617370a01",
+      "status": "user_supplied_original_as_is",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-01.webp"
+    },
+    {
+      "id": "JJK261215-06",
+      "name": "판다",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk/JJK261215-06.webp",
+      "git_blob_sha": "795971d2cde84220e59b00ae2e1a361d5ef5d6a6",
+      "status": "user_supplied_original_as_is",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-06.webp"
+    },
+    {
+      "id": "JJK261215-05",
+      "name": "이누마키 토게",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk/JJK261215-05.webp",
+      "git_blob_sha": "a69973a9782e649c25a6655931d03e5d3cb9449f",
+      "status": "user_supplied_original_as_is",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-05.webp"
+    },
+    {
+      "id": "JJK261215-04",
+      "name": "젠인 마키",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk/JJK261215-04.webp",
+      "git_blob_sha": "bcfb6bf3a037830cfc77daecf5920c9ade67427e",
+      "status": "user_supplied_original_as_is",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-04.webp"
+    }
+  ],
+  "note": "Original WebP bytes unchanged. D096 user-supplied variant, prior portrait preserved. Candidate identifiers are not canon character IDs. CDN rendering not verified."
+}

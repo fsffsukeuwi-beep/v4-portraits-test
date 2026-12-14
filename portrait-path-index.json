@@ -24,13 +24,13 @@
     "recorded_url"
   ],
   "stats": {
-    "records": 1126,
-    "present": 1058,
+    "records": 1135,
+    "present": 1067,
     "unlinked": 68,
     "not_on_main": 0,
     "hash_conflict": 0,
-    "image_files": 1063,
-    "distinct_indexed_paths": 820,
+    "image_files": 1072,
+    "distinct_indexed_paths": 829,
     "other_image_paths": 0,
     "aliases": 243,
     "classified_alternatives": 32,
@@ -12423,6 +12423,105 @@
       "user_supplied_original_as_is",
       "present",
       "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-csm/CSM261215-02.png"
+    ],
+    [
+      "new-20261215-jjk/manifest.json",
+      "D096",
+      "옷코츠 유타",
+      "주술계 / 주술회전",
+      "new-20261215-jjk/D096.webp",
+      "0fa7c640df7a0cb53217095bc631a4ce47bd576c",
+      "user_supplied_original_as_is",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/D096.webp"
+    ],
+    [
+      "new-20261215-jjk/manifest.json",
+      "candidate-nitta",
+      "닛타 아카리",
+      "주술계 / 주술회전",
+      "new-20261215-jjk/candidate-nitta.webp",
+      "688e948cbe4ee92547bef354732e085d92cec679",
+      "candidate_not_in_active_roster_do_not_use",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/candidate-nitta.webp"
+    ],
+    [
+      "new-20261215-jjk/manifest.json",
+      "candidate-ijichi",
+      "이지치 키요타카",
+      "주술계 / 주술회전",
+      "new-20261215-jjk/candidate-ijichi.webp",
+      "b231609df1dba39f89ab13d620078c3a51a4fbd5",
+      "candidate_not_in_active_roster_do_not_use",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/candidate-ijichi.webp"
+    ],
+    [
+      "new-20261215-jjk/manifest.json",
+      "JJK261215-03",
+      "쿠사카베 아츠야",
+      "주술계 / 주술회전",
+      "new-20261215-jjk/JJK261215-03.webp",
+      "14ad317e3ecc730ba6c98b41c75411cf2bd68f29",
+      "user_supplied_original_as_is",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-03.webp"
+    ],
+    [
+      "new-20261215-jjk/manifest.json",
+      "JJK261215-02",
+      "이에이리 쇼코",
+      "주술계 / 주술회전",
+      "new-20261215-jjk/JJK261215-02.webp",
+      "67264bb8b7757c1ca3e66bae705048dfac9a6bce",
+      "user_supplied_original_as_is",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-02.webp"
+    ],
+    [
+      "new-20261215-jjk/manifest.json",
+      "JJK261215-01",
+      "야가 마사미치",
+      "주술계 / 주술회전",
+      "new-20261215-jjk/JJK261215-01.webp",
+      "1374c767031403d2863bc6b4b1b8a01617370a01",
+      "user_supplied_original_as_is",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-01.webp"
+    ],
+    [
+      "new-20261215-jjk/manifest.json",
+      "JJK261215-06",
+      "판다",
+      "주술계 / 주술회전",
+      "new-20261215-jjk/JJK261215-06.webp",
+      "795971d2cde84220e59b00ae2e1a361d5ef5d6a6",
+      "user_supplied_original_as_is",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-06.webp"
+    ],
+    [
+      "new-20261215-jjk/manifest.json",
+      "JJK261215-05",
+      "이누마키 토게",
+      "주술계 / 주술회전",
+      "new-20261215-jjk/JJK261215-05.webp",
+      "a69973a9782e649c25a6655931d03e5d3cb9449f",
+      "user_supplied_original_as_is",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-05.webp"
+    ],
+    [
+      "new-20261215-jjk/manifest.json",
+      "JJK261215-04",
+      "젠인 마키",
+      "주술계 / 주술회전",
+      "new-20261215-jjk/JJK261215-04.webp",
+      "bcfb6bf3a037830cfc77daecf5920c9ade67427e",
+      "user_supplied_original_as_is",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-04.webp"
     ]
   ],
   "other_image_paths": [],
