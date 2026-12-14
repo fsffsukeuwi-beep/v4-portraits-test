@@ -4,18 +4,22 @@ on:
     inputs:
       limit:
         description: 'Maximum images (0 = all)'
-        default: '3'
+        default: '12'
         required: true
       only:
         description: 'Exact paths, comma separated; clear for all indexed paths'
-        default: 'cdn/048.png,cdn/049.png,cdn/029.png'
+        default: 'cdn/029.png,cdn/048.png,cdn/049.png,cdn/076.png,cdn/084.jpg,cdn/093.png,cdn/144.webp,cdn/003.png,cdn/006.png,cdn/012.png,cdn/080.png,cdn/146.png'
+        required: false
+      offset:
+        description: 'Skip this many matching paths for batch runs'
+        default: '0'
         required: false
 permissions:
   contents: read
 jobs:
   crop:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,11 +27,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -m pip install 'Pillow>=10,<13' 'numpy>=1.26,<3' 'opencv-python-headless>=4.8,<5'
+      - run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'Pillow>=10,<13' 'transformers==4.55.4' safetensors
       - name: Crop indexed originals (review only)
         env:
           LIMIT: ${{ inputs.limit }}
           ONLY: ${{ inputs.only }}
+          OFFSET: ${{ inputs.offset }}
         run: |
           python - <<'PY'
           import os, json, hashlib, csv, html, base64, io, urllib.request
@@ -35,17 +42,34 @@ jobs:
           from concurrent.futures import ThreadPoolExecutor
           import threading
           from PIL import Image, ImageOps
-          import cv2, numpy as np
+          import torch
+          from transformers import Owlv2Processor, Owlv2ForObjectDetection
           root=Path.cwd().resolve()
           out=Path(os.environ['RUNNER_TEMP'])/'portrait-output'
           out.mkdir()
-          detector=out.parent/'animeface.xml'
-          url='https://raw.githubusercontent.com/nagadomi/lbpcascade_animeface/master/lbpcascade_animeface.xml'
-          urllib.request.urlretrieve(url, detector)
-          if cv2.CascadeClassifier(str(detector)).empty():
-              raise RuntimeError('Anime detector unavailable or invalid')
-          cv2.setNumThreads(1)
-          tls=threading.local()
+          torch.set_num_threads(min(4,os.cpu_count() or 1))
+          model_id='google/owlv2-base-patch16-ensemble'
+          processor=Owlv2Processor.from_pretrained(model_id)
+          model=Owlv2ForObjectDetection.from_pretrained(model_id,use_safetensors=True).eval()
+          labels=['head of an illustrated character','face of an anime character','helmet or mask on a character','head of an animal or bird','robot or monster head','entire creature or object']
+          def detect(im):
+              bg=Image.new('RGBA',im.size,(230,230,230,255)); bg.alpha_composite(im)
+              image=bg.convert('RGB')
+              inputs=processor(text=[labels],images=image,return_tensors='pt')
+              with torch.inference_mode(): pred=model(**inputs)
+              hits=processor.post_process_object_detection(outputs=pred,target_sizes=torch.tensor([[im.height,im.width]]),threshold=0.12)[0]
+              found=[]
+              for score,box,label in zip(hits['scores'],hits['boxes'],hits['labels']):
+                  x1,y1,x2,y2=[float(v) for v in box]
+                  x1=max(0,x1); y1=max(0,y1); x2=min(im.width,x2); y2=min(im.height,y2)
+                  w=x2-x1; h=y2-y1
+                  if w<12 or h<12: continue
+                  found.append((float(score),int(label),(x1,y1,x2,y2)))
+              return sorted(found,reverse=True)
+          def overlap(a,b):
+              x=max(0,min(a[2],b[2])-max(a[0],b[0])); y=max(0,min(a[3],b[3])-max(a[1],b[1]))
+              aa=(a[2]-a[0])*(a[3]-a[1]); bb=(b[2]-b[0])*(b[3]-b[1])
+              return x*y/max(1,min(aa,bb))
           data=json.loads((root/'portrait-path-index.json').read_text(encoding='utf-8-sig'))
           wanted={p.strip() for p in os.environ.get('ONLY','').split(',') if p.strip()}
           limit=int(os.environ.get('LIMIT','3'))
@@ -63,6 +87,9 @@ jobs:
               j['records'].append({k:r.get(k,'') for k in ('name','id','group','source_status')})
           if wanted-set(jobs): raise ValueError('Unmatched paths: '+str(wanted-set(jobs)))
           jobs=list(jobs.values())
+          offset=int(os.environ.get('OFFSET','0'))
+          if offset<0: raise ValueError('Negative offset')
+          jobs=jobs[offset:]
           if limit: jobs=jobs[:limit]
           if not jobs: raise ValueError('No matching images')
           def thumb(im):
@@ -78,44 +105,51 @@ jobs:
                   r['source_sha256']=hashlib.sha256(p.read_bytes()).hexdigest()
                   with Image.open(p) as src: im=ImageOps.exif_transpose(src).convert('RGBA')
                   original=thumb(im)
-                  if not hasattr(tls,'model'): tls.model=cv2.CascadeClassifier(str(detector))
-                  scale=min(1,1200/max(im.size))
-                  small=im.resize(tuple(max(1,round(v*scale)) for v in im.size))
-                  bg=Image.new('RGBA',small.size,(220,220,220,255)); bg.alpha_composite(small)
-                  gray=cv2.equalizeHist(cv2.cvtColor(np.asarray(bg.convert('RGB')),cv2.COLOR_RGB2GRAY))
-                  boxes=tls.model.detectMultiScale(gray,scaleFactor=1.1,minNeighbors=4,minSize=(18,18))
-                  if len(boxes)==0:
-                      r['status']='no_face'
+                  hits=detect(im)
+                  heads=[v for v in hits if v[1]<5 and v[0]>=0.18]
+                  whole=[v for v in hits if v[1]==5 and v[0]>=0.20]
+                  r['detections']=[{'label':labels[i],'score':round(q,4),'box':[round(v) for v in box]} for q,i,box in hits[:12]]
+                  r['source_size']=list(im.size)
+                  if not heads:
+                      r['status']='retain_original_whole_form' if whole else 'retain_original_uncertain'
                   else:
-                      x,y,w,h=map(lambda v:round(v/scale),max(boxes,key=lambda b:int(b[2])*int(b[3])))
-                      ch=max(w*2.05*580/480,h*2.30); cw=ch*480/580
-                      cx=x+w/2; cy=y+h*.67
-                      rect=tuple(round(v) for v in (cx-cw/2,cy-ch/2,cx+cw/2,cy+ch/2))
-                      new=im.crop(rect).resize((480,580),Image.Resampling.LANCZOS)
-                      dest='candidates/'+job['path']+'.png'
-                      target=out/dest; target.parent.mkdir(parents=True,exist_ok=True)
-                      new.save(target)
-                      candidate=thumb(new)
-                      r.update(status='multiple_faces' if len(boxes)>1 else 'crop_candidate',output=dest,face=[x,y,w,h],crop=list(rect),source_size=list(im.size))
+                      score,label,box=heads[0]
+                      ambiguous=any(q>=max(0.18,score*0.8) and overlap(box,b2)<0.25 for q,i,b2 in heads[1:])
+                      x1,y1,x2,y2=box
+                      w=x2-x1; h=y2-y1
+                      if ambiguous or (whole and whole[0][0]>score+0.12):
+                          r['status']='retain_original_ambiguous'
+                      elif w*h>im.width*im.height*0.62:
+                          r['status']='retain_original_already_close'
+                      else:
+                          ch=max(w*1.6*580/480,h*1.8); cw=ch*480/580
+                          cx=(x1+x2)/2; cy=(y1+y2)/2+h*0.20
+                          rect=tuple(round(v) for v in (cx-cw/2,cy-ch/2,cx+cw/2,cy+ch/2))
+                          # Preserve source geometry; out-of-bounds areas are transparent.
+                          new=im.crop(rect).resize((480,580),Image.Resampling.LANCZOS)
+                          dest='candidates/'+job['path']+'.png'
+                          target=out/dest; target.parent.mkdir(parents=True,exist_ok=True)
+                          new.save(target)
+                          candidate=thumb(new)
+                          r.update(status='crop_candidate',output=dest,region=labels[label],score=round(score,4),crop=list(rect))
               except Exception as e: r['error']=str(e)
               return r,original,candidate
           unique={}
           for j in jobs: unique.setdefault(j['blob'],j)
-          with ThreadPoolExecutor(max_workers=4) as pool:
-              cached=dict(zip(unique,pool.map(crop,unique.values())))
+          cached={key:crop(job) for key,job in unique.items()}
           results=[]; cards=[]
           for j in jobs:
               r,a,b=cached[j['blob']]
               r={**r,**j}
               results.append(r)
               names=' / '.join(sorted({str(v['name']) for v in j['records']}))
-              images=''.join('<img src="'+v+'">' if v else '<span>미검출</span>' for v in (a,b))
+              images=''.join('<img src="'+v+'">' if v else '<span>원본 유지</span>' for v in (a,b))
               cards.append('<article><b>'+html.escape(names or j['path'])+'</b><small>'+html.escape(j['path']+' / '+r['status'])+'</small><div>'+images+'</div></article>')
           (out/'manifest.json').write_text(json.dumps({'official_approval':False,'size':[480,580],'rows':results},ensure_ascii=False,indent=2),encoding='utf-8')
           with (out/'review.csv').open('w',encoding='utf-8-sig',newline='') as f:
               writer=csv.writer(f);writer.writerow(['path','status','output'])
               writer.writerows((r['path'],r['status'],r.get('output','')) for r in results)
-          (out/'review.html').write_text('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><style>body{font:16px system-ui;margin:12px}article{border-bottom:1px solid #bbb;padding:12px 0}small{display:block;color:#777;overflow-wrap:anywhere}article div{display:flex;gap:8px;align-items:center}img{width:min(43vw,180px);height:218px;object-fit:contain;background:#ddd}span{padding:12px}</style><h1>V4 초상 후보</h1><p>왼쪽 원본 / 오른쪽 얼굴 크롭. 공식 승인 전 검수용.</p>'+''.join(cards),encoding='utf-8')
+          (out/'review.html').write_text('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><style>body{font:16px system-ui;margin:12px}article{border-bottom:1px solid #bbb;padding:12px 0}small{display:block;color:#777;overflow-wrap:anywhere}article div{display:flex;gap:8px;align-items:center}img{width:min(43vw,180px);height:218px;object-fit:contain;background:#ddd}span{padding:12px}</style><h1>V4 초상 후보</h1><p>왼쪽 원본 / 오른쪽 편집 후보. 공식 승인 전 검수용.</p>'+''.join(cards),encoding='utf-8')
           from collections import Counter
           counts=Counter(r['status'] for r in results)
           summary='## V4 portrait candidates\n\n'+str(dict(counts))+'\n\nOriginals unchanged. Download the artifact to view review.html.\n'
