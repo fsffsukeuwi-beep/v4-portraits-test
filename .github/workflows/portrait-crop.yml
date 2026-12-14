@@ -1,0 +1,129 @@
+name: V4 portrait crop candidates
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Maximum images (0 = all)'
+        default: '3'
+        required: true
+      only:
+        description: 'Exact paths, comma separated; clear for all indexed paths'
+        default: 'cdn/048.png,cdn/049.png,cdn/029.png'
+        required: false
+permissions:
+  contents: read
+jobs:
+  crop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'Pillow>=10,<13' 'numpy>=1.26,<3' 'opencv-python-headless>=4.8,<5'
+      - name: Crop indexed originals (review only)
+        env:
+          LIMIT: ${{ inputs.limit }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          python - <<'PY'
+          import os, json, hashlib, csv, html, base64, io, urllib.request
+          from pathlib import Path, PurePosixPath
+          from concurrent.futures import ThreadPoolExecutor
+          import threading
+          from PIL import Image, ImageOps
+          import cv2, numpy as np
+          root=Path.cwd().resolve()
+          out=Path(os.environ['RUNNER_TEMP'])/'portrait-output'
+          out.mkdir()
+          detector=out.parent/'animeface.xml'
+          url='https://raw.githubusercontent.com/nagadomi/lbpcascade_animeface/master/lbpcascade_animeface.xml'
+          urllib.request.urlretrieve(url, detector)
+          if cv2.CascadeClassifier(str(detector)).empty():
+              raise RuntimeError('Anime detector unavailable or invalid')
+          cv2.setNumThreads(1)
+          tls=threading.local()
+          data=json.loads((root/'portrait-path-index.json').read_text(encoding='utf-8-sig'))
+          wanted={p.strip() for p in os.environ.get('ONLY','').split(',') if p.strip()}
+          limit=int(os.environ.get('LIMIT','3'))
+          if limit<0: raise ValueError('Negative limit')
+          jobs={}
+          for row in data['rows']:
+              r=dict(zip(data['columns'],row)) if isinstance(row,list) else row
+              rel=r.get('path')
+              if not rel or r.get('tree_check')!='present': continue
+              p=PurePosixPath(rel)
+              if p.is_absolute() or '..' in p.parts or '\\' in rel: continue
+              if p.suffix.lower() not in {'.png','.jpg','.jpeg','.webp','.gif','.bmp','.tiff'}: continue
+              if wanted and rel not in wanted: continue
+              j=jobs.setdefault(rel,{'path':rel,'records':[],'blob':r.get('git_blob_sha') or rel})
+              j['records'].append({k:r.get(k,'') for k in ('name','id','group','source_status')})
+          if wanted-set(jobs): raise ValueError('Unmatched paths: '+str(wanted-set(jobs)))
+          jobs=list(jobs.values())
+          if limit: jobs=jobs[:limit]
+          if not jobs: raise ValueError('No matching images')
+          def thumb(im):
+              im=im.copy(); im.thumbnail((180,218),Image.Resampling.LANCZOS)
+              b=io.BytesIO(); im.save(b,format='PNG')
+              return 'data:image/png;base64,'+base64.b64encode(b.getvalue()).decode()
+          def crop(job):
+              r={**job,'status':'error','official_approval':False}
+              original=candidate=''
+              try:
+                  p=(root/job['path']).resolve()
+                  if not p.is_relative_to(root): raise ValueError('Unsafe path')
+                  r['source_sha256']=hashlib.sha256(p.read_bytes()).hexdigest()
+                  with Image.open(p) as src: im=ImageOps.exif_transpose(src).convert('RGBA')
+                  original=thumb(im)
+                  if not hasattr(tls,'model'): tls.model=cv2.CascadeClassifier(str(detector))
+                  scale=min(1,1200/max(im.size))
+                  small=im.resize(tuple(max(1,round(v*scale)) for v in im.size))
+                  bg=Image.new('RGBA',small.size,(220,220,220,255)); bg.alpha_composite(small)
+                  gray=cv2.equalizeHist(cv2.cvtColor(np.asarray(bg.convert('RGB')),cv2.COLOR_RGB2GRAY))
+                  boxes=tls.model.detectMultiScale(gray,scaleFactor=1.1,minNeighbors=4,minSize=(18,18))
+                  if len(boxes)==0:
+                      r['status']='no_face'
+                  else:
+                      x,y,w,h=map(lambda v:round(v/scale),max(boxes,key=lambda b:int(b[2])*int(b[3])))
+                      ch=max(w*2.05*580/480,h*2.30); cw=ch*480/580
+                      cx=x+w/2; cy=y+h*.67
+                      rect=tuple(round(v) for v in (cx-cw/2,cy-ch/2,cx+cw/2,cy+ch/2))
+                      new=im.crop(rect).resize((480,580),Image.Resampling.LANCZOS)
+                      dest='candidates/'+job['path']+'.png'
+                      target=out/dest; target.parent.mkdir(parents=True,exist_ok=True)
+                      new.save(target)
+                      candidate=thumb(new)
+                      r.update(status='multiple_faces' if len(boxes)>1 else 'crop_candidate',output=dest,face=[x,y,w,h],crop=list(rect),source_size=list(im.size))
+              except Exception as e: r['error']=str(e)
+              return r,original,candidate
+          unique={}
+          for j in jobs: unique.setdefault(j['blob'],j)
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              cached=dict(zip(unique,pool.map(crop,unique.values())))
+          results=[]; cards=[]
+          for j in jobs:
+              r,a,b=cached[j['blob']]
+              r={**r,**j}
+              results.append(r)
+              names=' / '.join(sorted({str(v['name']) for v in j['records']}))
+              images=''.join('<img src="'+v+'">' if v else '<span>미검출</span>' for v in (a,b))
+              cards.append('<article><b>'+html.escape(names or j['path'])+'</b><small>'+html.escape(j['path']+' / '+r['status'])+'</small><div>'+images+'</div></article>')
+          (out/'manifest.json').write_text(json.dumps({'official_approval':False,'size':[480,580],'rows':results},ensure_ascii=False,indent=2),encoding='utf-8')
+          with (out/'review.csv').open('w',encoding='utf-8-sig',newline='') as f:
+              writer=csv.writer(f);writer.writerow(['path','status','output'])
+              writer.writerows((r['path'],r['status'],r.get('output','')) for r in results)
+          (out/'review.html').write_text('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><style>body{font:16px system-ui;margin:12px}article{border-bottom:1px solid #bbb;padding:12px 0}small{display:block;color:#777;overflow-wrap:anywhere}article div{display:flex;gap:8px;align-items:center}img{width:min(43vw,180px);height:218px;object-fit:contain;background:#ddd}span{padding:12px}</style><h1>V4 초상 후보</h1><p>왼쪽 원본 / 오른쪽 얼굴 크롭. 공식 승인 전 검수용.</p>'+''.join(cards),encoding='utf-8')
+          from collections import Counter
+          counts=Counter(r['status'] for r in results)
+          summary='## V4 portrait candidates\n\n'+str(dict(counts))+'\n\nOriginals unchanged. Download the artifact to view review.html.\n'
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(summary)
+          print(summary)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v4-portrait-candidates
+          path: ${{ runner.temp }}/portrait-output/
+          retention-days: 7
