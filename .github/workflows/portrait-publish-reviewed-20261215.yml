@@ -1,0 +1,109 @@
+name: Publish reviewed V4 portrait crops 20261215
+on:
+  push:
+    paths:
+      - '.github/workflows/portrait-publish-reviewed-20261215.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: v4-portrait-publish-reviewed-20261215
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Recover exact reviewed artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/v4-reviewed-zips"
+          for id in 16775026324 16772509130 16773899825 16774847600 16774229672 16772329956 16777046367 16777645359 16777395821 16775233182 16775168469 16774979335 16790915630; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/v4-reviewed-zips/$id.zip"
+            unzip -tq "$RUNNER_TEMP/v4-reviewed-zips/$id.zip"
+          done
+      - name: Validate reviewed pairs and publish lossless crops only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import collections, glob, hashlib, json, os, pathlib, struct, subprocess, tempfile, zipfile
+          from concurrent.futures import ThreadPoolExecutor
+          repo = pathlib.Path.cwd()
+          selected = set(map(int, '1,2,5,7,9,10,12,14,18,19,20,21,24,25,28,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,58,59,61,65,66,67,68,69,70,71,73,74,75,77,82,83,85,86,87,88,89,90,92,93,95,96,97,98,100,101,102,103,104,105,106,107,108,109,110,111,113,118,119,120,125,127,128,130,132,134,135,137,138,139,142,143,144,145,150,153,154,155,162,163,165,174,177,181,188,190,196,199,200,202,204,205,209,210,214,219,221,222,224,225,226,229,231,232,233,234,235,241,242,243,244,245,246,247,249,250,252,253,264,265,266,267,268,269,270,271,293,294,298,300,303,304,309,310,311,314,316,369,372,374,375,376,379,381,382,383,384,386,387,389,390,391,392,393,394,396,397,398,399,400,402,403,404,405,406,407,408,409,410,411,412,413,416,420,421,422,423,424,425,427,428,429,431,434,437,438,440,441,442,443,445,446,447,448,449,451,452,453,456,459,460,463,464,465,467,468,470,473,474'.split(',')))
+          sha256=lambda b:hashlib.sha256(b).hexdigest()
+          blobsha=lambda b:hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+          archives={}
+          rows=[]
+          for file in glob.glob(os.environ['RUNNER_TEMP']+'/v4-reviewed-zips/*.zip'):
+              z=zipfile.ZipFile(file); archives[file]=z
+              manifest=json.loads(z.read('manifest.json'))
+              assert manifest['size']==[480,580] and manifest['official_approval']==False
+              for row in manifest['rows']: rows.append((row,z))
+          rows.sort(key=lambda t:t[0]['path'])
+          assert len(rows)==833 and len({r['path'] for r,z in rows})==833
+          assert sha256('\n'.join(r['path']+'\t'+r['source_sha256']+'\t'+r['status'] for r,z in rows).encode())=='ac5c156a374a33d9098b1d9266110b79efd1a52176ea7f1194b48e6836f3aadf'
+          candidates=[(r,z) for r,z in rows if r['status']=='crop_candidate']
+          assert len(candidates)==478 and len(selected)==234
+          approved=[]
+          for i,(r,z) in enumerate(candidates,1):
+              if i not in selected: continue
+              path=r['path']
+              assert path not in ('cdn/030.png','cdn/038.jpg')
+              assert not pathlib.Path(path).is_absolute() and '..' not in pathlib.Path(path).parts
+              source=(repo/path).read_bytes()
+              assert sha256(source)==r['source_sha256'] and blobsha(source)==r['blob'], ('changed original',path)
+              data=z.read(r['output'])
+              assert data[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',data[16:24])==(480,580)
+              record={'source_path':path,'source_sha256':r['source_sha256'],'source_git_blob_sha':r['blob'],'records':r['records'],'crop_sha256':sha256(data),'crop_git_blob_sha':blobsha(data),'crop_path':'crops/'+sha256(path.encode())[:24]+'.png','size':[480,580],'review':'visual_pair_reviewed','source_original_preserved':True}
+              approved.append((record,data))
+          assert sha256('\n'.join(r['source_path']+'\t'+r['source_sha256']+'\t'+r['crop_sha256'] for r,b in approved).encode())=='49f476babcbebe05b3a4f7d6b0e21b172aea0a45639580c17c7b4134a1aba9fb'
+          def git(cwd,*args, capture=False):
+              return subprocess.check_output(['git','-C',str(cwd),*args],text=True).strip() if capture else subprocess.run(['git','-C',str(cwd),*args],check=True)
+          def publish(part):
+              label,items=part
+              branch='portrait-crops-20261215-'+label
+              folder=pathlib.Path(tempfile.mkdtemp(prefix='v4-crops-'))
+              assert sum(len(b) for r,b in items)<45_000_000
+              for r,b in items:
+                  dest=folder/r['crop_path']; dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              (folder/'manifest.json').write_text(json.dumps({'schema':1,'rows':[r for r,b in items]},ensure_ascii=False,indent=2),encoding='utf-8')
+              git(folder,'init','-b',branch)
+              git(folder,'config','user.name','github-actions[bot]')
+              git(folder,'config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
+              git(folder,'add','.')
+              git(folder,'commit','-m','Publish visually reviewed V4 portrait crops '+label)
+              commit=git(folder,'rev-parse','HEAD',capture=True)
+              for r,b in items:
+                  assert git(folder,'rev-parse','HEAD:'+r['crop_path'],capture=True)==r['crop_git_blob_sha']
+              remote='https://x-access-token:'+os.environ['GH_TOKEN']+'@github.com/'+os.environ['GITHUB_REPOSITORY']+'.git'
+              git(folder,'remote','add','origin',remote)
+              # Do not overwrite an existing branch or any original asset.
+              git(folder,'push','origin','HEAD:refs/heads/'+branch)
+              assert git(folder,'ls-remote','origin','refs/heads/'+branch,capture=True).split()[0]==commit
+              return branch,commit
+          batches=[('a',approved[:117]),('b',approved[117:])]
+          published=[publish(part) for part in batches]
+          index=[]
+          for (label,items),(branch,commit) in zip(batches,published):
+              for r,b in items:
+                  index.append({**r,'delivery_branch':branch,'delivery_commit':commit,'display_url':'https://cdn.jsdelivr.net/gh/'+os.environ['GITHUB_REPOSITORY']+'@'+commit+'/'+r['crop_path']})
+          assert len(index)==234 and len({r['source_path'] for r in index})==234
+          index_doc={'schema':1,'scope':'Display overlay only; use only when current canon already selects the matching original path and blob. Never activates excluded characters or replaces another variant. Original lookup unchanged.','source_jobs':[49323648272,49348985883],'reviewed_total':833,'candidates':478,'visually_accepted':263,'source_verified_selected':234,'unchanged':599,'rows':index}
+          path=repo/'portrait-crop-display-index.json'
+          assert not path.exists(), 'existing index; reconcile manually'
+          path.write_text(json.dumps(index_doc,ensure_ascii=False,indent=2),encoding='utf-8')
+          git(repo,'config','user.name','github-actions[bot]')
+          git(repo,'config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
+          git(repo,'add',path.name)
+          git(repo,'commit','-m','Register 234 reviewed lossless V4 display crops; preserve all originals')
+          git(repo,'push','origin','HEAD:main')
+          print('VERIFIED 234 source and crop SHA-256 / git blob hashes, 2 published branches, 599 originals retained')
+          print(json.dumps({'branches':published,'index_commit':git(repo,'rev-parse','HEAD',capture=True)},ensure_ascii=False))
+          PY
