@@ -29,7 +29,9 @@ jobs:
           python-version: '3.11'
       - run: |
           python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-          python -m pip install 'Pillow>=10,<13' 'transformers==4.55.4' safetensors
+          python -m pip install 'Pillow>=10,<13' 'transformers==4.55.4' safetensors 'scipy>=1.11,<2'
+          python -m pip check
+          python -c "import scipy; print('SciPy', scipy.__version__)"
       - name: Crop indexed originals (review only)
         env:
           LIMIT: ${{ inputs.limit }}
@@ -66,6 +68,8 @@ jobs:
                   if w<12 or h<12: continue
                   found.append((float(score),int(label),(x1,y1,x2,y2)))
               return sorted(found,reverse=True)
+          # Exercise the complete inference pipeline before entering the batch.
+          detect(Image.new('RGBA',(128,128),(230,230,230,255)))
           def overlap(a,b):
               x=max(0,min(a[2],b[2])-max(a[0],b[0])); y=max(0,min(a[3],b[3])-max(a[1],b[1]))
               aa=(a[2]-a[0])*(a[3]-a[1]); bb=(b[2]-b[0])*(b[3]-b[1])
@@ -132,7 +136,9 @@ jobs:
                           new.save(target)
                           candidate=thumb(new)
                           r.update(status='crop_candidate',output=dest,region=labels[label],score=round(score,4),crop=list(rect))
-              except Exception as e: r['error']=str(e)
+              except Exception as e:
+                  r['error']=str(e)
+                  print(f"ERROR {job['path']}: {type(e).__name__}: {e}",flush=True)
               return r,original,candidate
           unique={}
           for j in jobs: unique.setdefault(j['blob'],j)
