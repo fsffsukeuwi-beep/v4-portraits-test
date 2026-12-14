@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "id": "FRI261215-02",
+      "name": "팔슈",
+      "group": "대륙마법협회 / 장송의 프리렌",
+      "path": "new-20261215-fri-csm/FRI261215-02.jpg",
+      "git_blob_sha": "a6614163be81a801d180ff35df8d8f5f0937999d",
+      "sha256": "9d843436ec7fb41966eb2744c0620298879eb8380fa47f4f01899cede87dc832",
+      "status": "user_supplied_original_as_is",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-csm/FRI261215-02.jpg"
+    },
+    {
+      "id": "CSM261215-01",
+      "name": "프린시",
+      "group": "공안 / 체인소 맨",
+      "path": "new-20261215-fri-csm/CSM261215-01.png",
+      "git_blob_sha": "c3cb6fa2d27ded9e803f02d2b9c8f2d72b1712da",
+      "sha256": "6e79ac06a062b22b57695344001d40bb6f6cf75d6e48c64a99a336489db05514",
+      "status": "user_supplied_original_as_is",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-csm/CSM261215-01.png"
+    },
+    {
+      "id": "CSM261215-02",
+      "name": "아라이 히로카즈",
+      "group": "공안 / 체인소 맨",
+      "path": "new-20261215-fri-csm/CSM261215-02.png",
+      "git_blob_sha": "61216c0dbb6e5aaf6906d6847950ac84dd97a632",
+      "sha256": "da10a727f37028292006a26bc5ca9204d0c5de6fdc04ae827eeb7ebbae27fd3f",
+      "status": "user_supplied_original_as_is",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-csm/CSM261215-02.png"
+    }
+  ],
+  "note": "Uploaded originals preserved byte-for-byte; no crop or generated image. CDN rendering not verified."
+}

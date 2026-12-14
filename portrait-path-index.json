@@ -24,13 +24,13 @@
     "recorded_url"
   ],
   "stats": {
-    "records": 1123,
-    "present": 1055,
+    "records": 1126,
+    "present": 1058,
     "unlinked": 68,
     "not_on_main": 0,
     "hash_conflict": 0,
-    "image_files": 1060,
-    "distinct_indexed_paths": 817,
+    "image_files": 1063,
+    "distinct_indexed_paths": 820,
     "other_image_paths": 0,
     "aliases": 243,
     "classified_alternatives": 32,
@@ -12390,6 +12390,39 @@
       "user_supplied_original_art_crop_or_contain_approved",
       "present",
       "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-nazarick/NAZ261215-09.png"
+    ],
+    [
+      "new-20261215-fri-csm/manifest.json",
+      "FRI261215-02",
+      "팔슈",
+      "대륙마법협회 / 장송의 프리렌",
+      "new-20261215-fri-csm/FRI261215-02.jpg",
+      "a6614163be81a801d180ff35df8d8f5f0937999d",
+      "user_supplied_original_as_is",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-csm/FRI261215-02.jpg"
+    ],
+    [
+      "new-20261215-fri-csm/manifest.json",
+      "CSM261215-01",
+      "프린시",
+      "공안 / 체인소 맨",
+      "new-20261215-fri-csm/CSM261215-01.png",
+      "c3cb6fa2d27ded9e803f02d2b9c8f2d72b1712da",
+      "user_supplied_original_as_is",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-csm/CSM261215-01.png"
+    ],
+    [
+      "new-20261215-fri-csm/manifest.json",
+      "CSM261215-02",
+      "아라이 히로카즈",
+      "공안 / 체인소 맨",
+      "new-20261215-fri-csm/CSM261215-02.png",
+      "61216c0dbb6e5aaf6906d6847950ac84dd97a632",
+      "user_supplied_original_as_is",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-csm/CSM261215-02.png"
     ]
   ],
   "other_image_paths": [],
