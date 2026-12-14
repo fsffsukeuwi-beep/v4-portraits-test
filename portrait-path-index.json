@@ -24,13 +24,13 @@
     "recorded_url"
   ],
   "stats": {
-    "records": 1135,
-    "present": 1067,
+    "records": 1140,
+    "present": 1072,
     "unlinked": 68,
     "not_on_main": 0,
     "hash_conflict": 0,
-    "image_files": 1072,
-    "distinct_indexed_paths": 829,
+    "image_files": 1077,
+    "distinct_indexed_paths": 834,
     "other_image_paths": 0,
     "aliases": 243,
     "classified_alternatives": 32,
@@ -12522,6 +12522,61 @@
       "user_supplied_original_as_is",
       "present",
       "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk/JJK261215-04.webp"
+    ],
+    [
+      "new-20261215-fri-auto/manifest.json",
+      "FRI261215-01",
+      "메토데",
+      "대륙마법협회 / 장송의 프리렌",
+      "new-20261215-fri-auto/FRI261215-01.jpg",
+      "90732db3d9284c236f67f35bf70f3c1158ada43c",
+      "official_original_single_face_visual_reviewed",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-auto/FRI261215-01.jpg"
+    ],
+    [
+      "new-20261215-fri-auto/manifest.json",
+      "FRI261215-03",
+      "뎅켄",
+      "대륙마법협회 / 장송의 프리렌",
+      "new-20261215-fri-auto/FRI261215-03.jpg",
+      "cc45709f3f578aa2076694c5fcfe372aa9887cb0",
+      "official_original_single_face_visual_reviewed",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-auto/FRI261215-03.jpg"
+    ],
+    [
+      "new-20261215-fri-auto/manifest.json",
+      "FRI261215-04",
+      "위벨",
+      "대륙마법협회 / 장송의 프리렌",
+      "new-20261215-fri-auto/FRI261215-04.jpg",
+      "c34a449bf18ec491e4b9f294584d6e2b28063b8c",
+      "official_original_single_face_visual_reviewed",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-auto/FRI261215-04.jpg"
+    ],
+    [
+      "new-20261215-fri-auto/manifest.json",
+      "FRI261215-05",
+      "란트",
+      "대륙마법협회 / 장송의 프리렌",
+      "new-20261215-fri-auto/FRI261215-05.jpg",
+      "40df66a2017fa3210afcf5c9f40ed9f9e01671b5",
+      "official_original_single_face_visual_reviewed",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-auto/FRI261215-05.jpg"
+    ],
+    [
+      "new-20261215-fri-auto/manifest.json",
+      "FRI261215-06",
+      "비어벨",
+      "대륙마법협회 / 장송의 프리렌",
+      "new-20261215-fri-auto/FRI261215-06.jpg",
+      "c460355fc94bff4b627482fc335c484cd01ae0b2",
+      "official_original_single_face_visual_reviewed",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-auto/FRI261215-06.jpg"
     ]
   ],
   "other_image_paths": [],

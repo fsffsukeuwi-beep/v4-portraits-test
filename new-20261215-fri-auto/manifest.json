@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "id": "FRI261215-01",
+      "name": "메토데",
+      "group": "대륙마법협회 / 장송의 프리렌",
+      "path": "new-20261215-fri-auto/FRI261215-01.jpg",
+      "git_blob_sha": "90732db3d9284c236f67f35bf70f3c1158ada43c",
+      "sha256": "b6f4ee4804ad336ecd45c3b3134ca9d162c8d746f3667bdf91a88d6a547dfe00",
+      "source": "https://frieren-anime.jp/wp-content/uploads/2024/02/chara16_face1.jpg",
+      "status": "official_original_single_face_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-auto/FRI261215-01.jpg"
+    },
+    {
+      "id": "FRI261215-03",
+      "name": "뎅켄",
+      "group": "대륙마법협회 / 장송의 프리렌",
+      "path": "new-20261215-fri-auto/FRI261215-03.jpg",
+      "git_blob_sha": "cc45709f3f578aa2076694c5fcfe372aa9887cb0",
+      "sha256": "18120c48a4cbf1f121b71aeab79224cf079c5a165a54d25f2e6ceb405a444c30",
+      "source": "https://frieren-anime.jp/wp-content/uploads/2024/01/chara05_face1.jpg",
+      "status": "official_original_single_face_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-auto/FRI261215-03.jpg"
+    },
+    {
+      "id": "FRI261215-04",
+      "name": "위벨",
+      "group": "대륙마법협회 / 장송의 프리렌",
+      "path": "new-20261215-fri-auto/FRI261215-04.jpg",
+      "git_blob_sha": "c34a449bf18ec491e4b9f294584d6e2b28063b8c",
+      "sha256": "b98dd6028197880810bc561480f93613b8598c5c8cadf038ae332b4acfafd1bc",
+      "source": "https://frieren-anime.jp/wp-content/uploads/2024/01/chara04_face3.jpg",
+      "status": "official_original_single_face_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-auto/FRI261215-04.jpg"
+    },
+    {
+      "id": "FRI261215-05",
+      "name": "란트",
+      "group": "대륙마법협회 / 장송의 프리렌",
+      "path": "new-20261215-fri-auto/FRI261215-05.jpg",
+      "git_blob_sha": "40df66a2017fa3210afcf5c9f40ed9f9e01671b5",
+      "sha256": "3c44a8f2868b9a02e688c7d65a63d7cc8e6b00a99a1c9317fb91300848805a21",
+      "source": "https://frieren-anime.jp/wp-content/uploads/2024/01/chara06_face2.jpg",
+      "status": "official_original_single_face_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-auto/FRI261215-05.jpg"
+    },
+    {
+      "id": "FRI261215-06",
+      "name": "비어벨",
+      "group": "대륙마법협회 / 장송의 프리렌",
+      "path": "new-20261215-fri-auto/FRI261215-06.jpg",
+      "git_blob_sha": "c460355fc94bff4b627482fc335c484cd01ae0b2",
+      "sha256": "a977e474f9ef449a15780bd05fdaffd84eb33420da8d98e4e02374f0553a3fd1",
+      "source": "https://frieren-anime.jp/wp-content/uploads/2024/01/chara03_face2.jpg",
+      "status": "official_original_single_face_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-fri-auto/FRI261215-06.jpg"
+    }
+  ],
+  "note": "Official anime single-face original bytes, visually checked. No generation or cropping; CDN render unverified."
+}
