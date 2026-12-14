@@ -1,0 +1,154 @@
+[
+  {
+    "id": "FRI261215-01",
+    "name": "메토데",
+    "title": "Methode",
+    "wiki": "frieren",
+    "official": "https://frieren-anime.jp/character/chara_group1/1-25/",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "FRI261215-03",
+    "name": "뎅켄",
+    "title": "Denken",
+    "wiki": "frieren",
+    "official": "https://frieren-anime.jp/character/chara_group1/1-15/",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "FRI261215-04",
+    "name": "위벨",
+    "title": "Übel",
+    "wiki": "frieren",
+    "official": "https://frieren-anime.jp/character/chara_group1/1-14/",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "FRI261215-05",
+    "name": "란트",
+    "title": "Land",
+    "wiki": "frieren",
+    "official": "https://frieren-anime.jp/character/chara_group1/1-16/",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "FRI261215-06",
+    "name": "비어벨",
+    "title": "Wirbel",
+    "wiki": "frieren",
+    "official": "https://frieren-anime.jp/character/chara_group1/1-13/",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-07",
+    "name": "하카리 킨지",
+    "title": "Kinji Hakari",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-08",
+    "name": "호시 키라라",
+    "title": "Kirara Hoshi",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-09",
+    "name": "가쿠간지 요시노부",
+    "title": "Yoshinobu Gakuganji",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-10",
+    "name": "이오리 우타히메",
+    "title": "Utahime Iori",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-11",
+    "name": "토도 아오이",
+    "title": "Aoi Todo",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-12",
+    "name": "카모 노리토시",
+    "title": "Noritoshi Kamo",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-13",
+    "name": "메카마루",
+    "title": "Kokichi Muta",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "mechanical puppet preferred; verify separately"
+  },
+  {
+    "id": "JJK261215-14",
+    "name": "미와 카스미",
+    "title": "Kasumi Miwa",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-15",
+    "name": "젠인 마이",
+    "title": "Mai Zenin",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-16",
+    "name": "니시미야 모모",
+    "title": "Momo Nishimiya",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-17",
+    "name": "츠쿠모 유키",
+    "title": "Yuki Tsukumo",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-18",
+    "name": "메이메이",
+    "title": "Mei Mei",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-19",
+    "name": "우이우이",
+    "title": "Ui Ui",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  },
+  {
+    "id": "JJK261215-20",
+    "name": "이노 타쿠마",
+    "title": "Takuma Ino",
+    "wiki": "jujutsu-kaisen",
+    "official": "",
+    "variant": "verify adopted version"
+  }
+]
