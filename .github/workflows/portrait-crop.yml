@@ -23,6 +23,11 @@ jobs:
   crop:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        shard: ${{ fromJSON(github.event_name == 'push' && '[0,1,2,3,4,5,6,7,8,9,10,11]' || '[0]') }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,9 +46,11 @@ jobs:
           key: owlv2-base-patch16-ensemble-hub-v1
       - name: Crop indexed originals (review only)
         env:
-          LIMIT: ${{ github.event_name == 'push' && '12' || inputs.limit }}
-          ONLY: ${{ github.event_name == 'push' && 'cdn/029.png,cdn/048.png,cdn/049.png,cdn/076.png,cdn/084.jpg,cdn/093.png,cdn/144.webp,cdn/003.png,cdn/006.png,cdn/012.png,cdn/080.png,cdn/146.png' || inputs.only }}
+          LIMIT: ${{ github.event_name == 'push' && '0' || inputs.limit }}
+          ONLY: ${{ inputs.only }}
           OFFSET: ${{ github.event_name == 'push' && '0' || inputs.offset }}
+          BATCH_MODE: ${{ github.event_name == 'push' && '1' || '0' }}
+          SHARD: ${{ matrix.shard }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           HF_HUB_DISABLE_TELEMETRY: '1'
         run: |
@@ -133,8 +140,13 @@ jobs:
               if wanted and rel not in wanted: continue
               j=jobs.setdefault(rel,{'path':rel,'records':[],'blob':r.get('git_blob_sha') or rel})
               j['records'].append({k:r.get(k,'') for k in ('name','id','group','source_status')})
+          if os.environ.get('BATCH_MODE')=='1':
+              for path in ('cdn/030.png','cdn/038.jpg'):
+                  jobs.pop(path,None)
           if wanted-set(jobs): raise ValueError('Unmatched paths: '+str(wanted-set(jobs)))
           jobs=list(jobs.values())
+          if os.environ.get('BATCH_MODE')=='1':
+              jobs=jobs[int(os.environ['SHARD'])::12]
           offset=int(os.environ.get('OFFSET','0'))
           if offset<0: raise ValueError('Negative offset')
           jobs=jobs[offset:]
@@ -209,6 +221,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v4-portrait-candidates
+          name: v4-portrait-candidates-${{ matrix.shard }}
           path: ${{ runner.temp }}/portrait-output/
           retention-days: 7
