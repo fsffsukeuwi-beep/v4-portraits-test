@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "id": "JJK261215-07",
+      "name": "하카리 킨지",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-07.png",
+      "git_blob_sha": "cc567936a511fb739b85bdff07f9651fe56c5d81",
+      "sha256": "1b2553e353211dc040eeccc299f2e80a1f5b07ef1517e6fc37c2efaee6e26d2e",
+      "source": "https://jujutsukaisen.jp/images/chara_shimetsu/chara_detail11.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-07.png"
+    },
+    {
+      "id": "JJK261215-08",
+      "name": "호시 키라라",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-08.png",
+      "git_blob_sha": "dd1dbfc53c6eaef30209e41bdf6e5860a91bfd64",
+      "sha256": "e653d2977bcd4ecf3445cdb3708693005c7191f8ab8425048a089fb32e66dd6b",
+      "source": "https://jujutsukaisen.jp/images/chara_shimetsu/chara_detail12.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-08.png"
+    },
+    {
+      "id": "JJK261215-09",
+      "name": "가쿠간지 요시노부",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-09.png",
+      "git_blob_sha": "f801c5e38f12909a3c0534fdcdf9d13b829ab536",
+      "sha256": "3e193d6356aab4f196706b4152f433c5b3d88e6491bb9617adf52afd5d31a2eb",
+      "source": "https://jujutsukaisen.jp/images/chara_category2/chara_detail9.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-09.png"
+    },
+    {
+      "id": "JJK261215-10",
+      "name": "이오리 우타히메",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-10.png",
+      "git_blob_sha": "37bcc1264ff40590c572dbaadb21855250117314",
+      "sha256": "a5761369b99d6e021c35875df8132286000ea4132b62e9e5643bab0727c656e6",
+      "source": "https://jujutsukaisen.jp/images/chara_category2/chara_detail8.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-10.png"
+    },
+    {
+      "id": "JJK261215-11",
+      "name": "토도 아오이",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-11.png",
+      "git_blob_sha": "80ac1d67e1fe7b900f0471fb43c305b6b41286dd",
+      "sha256": "d2c2548fba1ec47ce4d4b51355a37bb3c3dc3f5d338b0256b8c80b4e3ae1d897",
+      "source": "https://jujutsukaisen.jp/images/chara_category2/chara_detail1.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-11.png"
+    },
+    {
+      "id": "JJK261215-12",
+      "name": "카모 노리토시",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-12.png",
+      "git_blob_sha": "60963e623ec1d34f5c5dd78cc9c29c48bdc4b578",
+      "sha256": "6db86ab8e791b5f72ef86bf573bd13b488d2bf410865f5e6266f4025350cee55",
+      "source": "https://jujutsukaisen.jp/images/chara_category2/chara_detail2.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-12.png"
+    },
+    {
+      "id": "JJK261215-13",
+      "name": "메카마루",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-13.png",
+      "git_blob_sha": "815216f54c37075aa40620e3b15dfc72db75c9ec",
+      "sha256": "543d6213355313fb72b4a327ee5c511130771e745ce0e75831b85af056f0870f",
+      "source": "https://jujutsukaisen.jp/images/chara_category2/chara_detail6.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-13.png"
+    },
+    {
+      "id": "JJK261215-14",
+      "name": "미와 카스미",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-14.png",
+      "git_blob_sha": "c196ce6bcdbc08da4022ca7d1a3a835126876599",
+      "sha256": "16f3d97ad57c1b5c8ead5cd5a38946422fa3aa55b526c0d276649cb16c046918",
+      "source": "https://jujutsukaisen.jp/images/chara_category2/chara_detail5.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-14.png"
+    },
+    {
+      "id": "JJK261215-15",
+      "name": "젠인 마이",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-15.png",
+      "git_blob_sha": "788105196432cb4c2b51296dafb508e0325e436c",
+      "sha256": "6a1be79fa20085c6631dddc977360ec55906efab33fa6cb5b12738e3a58e7d79",
+      "source": "https://jujutsukaisen.jp/images/chara_category2/chara_detail4.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-15.png"
+    },
+    {
+      "id": "JJK261215-16",
+      "name": "니시미야 모모",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-16.png",
+      "git_blob_sha": "cf34a6019429dc2ccab7ed4335ee747df957eb36",
+      "sha256": "0a8f33c538b36e440ae2472826feacdc2f98eba928f1a62612354dd12d991889",
+      "source": "https://jujutsukaisen.jp/images/chara_category2/chara_detail3.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-16.png"
+    },
+    {
+      "id": "JJK261215-17",
+      "name": "츠쿠모 유키",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-17.png",
+      "git_blob_sha": "7c129140db6e5171f44a24bae0f755765cc061b3",
+      "sha256": "da9c709ff49b5b6ce743d408bec163c7081193987b03fefb4b53a69d43cbb16b",
+      "source": "https://jujutsukaisen.jp/images/chara_category3/chara_detail6.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-17.png"
+    },
+    {
+      "id": "JJK261215-18",
+      "name": "메이메이",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-18.png",
+      "git_blob_sha": "05fb27231fe07b7190342184e3eb44e1a45ad2ff",
+      "sha256": "96fd77e9feafa6a80c7106e004c4607bcd701742dcc06e3b693ee86be02db255",
+      "source": "https://jujutsukaisen.jp/images/chara_category3/chara_detail3.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-18.png"
+    },
+    {
+      "id": "JJK261215-19",
+      "name": "우이우이",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-19.png",
+      "git_blob_sha": "acbc0da74ac1abb5f2cea9a960d60cce99135f1b",
+      "sha256": "337245f68850fff865e03a2db1401f64b79dcfe30258cf772a8ad9bca30dc519",
+      "source": "https://jujutsukaisen.jp/images/chara_category3/chara_detail4.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-19.png"
+    },
+    {
+      "id": "JJK261215-20",
+      "name": "이노 타쿠마",
+      "group": "주술계 / 주술회전",
+      "path": "new-20261215-jjk-auto/JJK261215-20.png",
+      "git_blob_sha": "e481f584ff394a57418dfbe0582dcd58c76c5a06",
+      "sha256": "16d86c28f3c2ed8e764ca1d834145c949cf31c4b8315ad47d5c522abd17f6d30",
+      "source": "https://jujutsukaisen.jp/images/chara_category3/chara_detail2.png",
+      "status": "official_original_single_fullbody_visual_reviewed",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-20.png"
+    }
+  ],
+  "note": "Official single-character artwork. Source bytes unchanged; visually reviewed contact sheet and exact SHA256. Mechamaru puppet form. CDN and chat display not verified."
+}
