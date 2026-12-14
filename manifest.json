@@ -1,0 +1,2747 @@
+{
+  "schema": 1,
+  "rows": [
+    {
+      "source_path": "107_티키_믹.jpeg",
+      "source_sha256": "6527f1a2bf937b355a300e74a8be89a5bba62b278456691fcc0df65a78bfbdde",
+      "source_git_blob_sha": "f0121ee85cabfafa2000903d0d04bf38ec9fe0bb",
+      "records": [
+        {
+          "name": "티키 믹",
+          "id": "107",
+          "group": "",
+          "source_status": "approved_replacement"
+        }
+      ],
+      "crop_sha256": "0ecfe2ffd90d231482c5e912f9d361ac53c42de1d1e759ecd53a89b45242a2e8",
+      "crop_git_blob_sha": "35ebc36f60969d6add4ce658d967603e289d66bd",
+      "crop_path": "crops/4d9495968e5a8f4187f50e9b.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "248_옥황_노년_형태.jpg",
+      "source_sha256": "9f9619f295b5bf94420b2ca6f6043356bce9376484d0b09bea39e7c322f992a1",
+      "source_git_blob_sha": "d4402d8c66b440c7902623e91e293b9618d2bbc3",
+      "records": [
+        {
+          "name": "옥황 노년 형태",
+          "id": "248",
+          "group": "",
+          "source_status": "approved_replacement"
+        },
+        {
+          "name": "옥황",
+          "id": "통합072",
+          "group": "녹스",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "da2c42afab44c852214134c783586aefb4c2e612268f033ed7bd1b5f3018d377",
+      "crop_git_blob_sha": "c94ad620139c3889afe29bd08ad71adc6afba34c",
+      "crop_path": "crops/97be34d619e2b7d413ae3bc6.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/012.png",
+      "source_sha256": "410c6896ebb7d41cd4f8c12ccacf3103884559a857a9c7e069ca86ab87e631ad",
+      "source_git_blob_sha": "7ac3d2dbcfa5331016de4ba20af06c8c4cfbb49b",
+      "records": [
+        {
+          "name": "판도라즈 액터",
+          "id": "012",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "0c70aaf4294b1dbe4867129ca7920d7dc1d6f63a5b747f27b7faa23eb0e50811",
+      "crop_git_blob_sha": "50a1495584d6fedd79b7c49e2985e2fe27b46ee8",
+      "crop_path": "crops/9e80f6394d9511d904c353bf.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/015.webp",
+      "source_sha256": "aefc910958a16b7b79f5ee4d74e098de623b502524244fecc3840db24af54944",
+      "source_git_blob_sha": "5d36340871163f1e79d6a4cf434c0dfbdff8a9f2",
+      "records": [
+        {
+          "name": "페스토냐 쇼트케이크 완코",
+          "id": "015",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "46e02e2af29220e78f8d81ec8640d4ee2babb91731b5cc3690ecc60519e8b6a8",
+      "crop_git_blob_sha": "d4aba78559308eb0fcfa974370fb5875af7e0e11",
+      "crop_path": "crops/10e5f03f82b47e4a6e61a0bc.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/018.jpg",
+      "source_sha256": "fc8a530693b7d0ae38445df13b1516d44e3d0288bbde66923e652514cb21a2ba",
+      "source_git_blob_sha": "e105ec33cce2356caf7c5f668976c08a6f06d2ed",
+      "records": [
+        {
+          "name": "카피타노",
+          "id": "018",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "0d80ff946ca9f3e8bdc9140b8a011ad896b4b5a1096d3c34784255e5aa4dfeee",
+      "crop_git_blob_sha": "a506b4d212e2c8e01e401ad8b2d20284aa3f6815",
+      "crop_path": "crops/189a426635958eabf38c82d2.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/019.webp",
+      "source_sha256": "bf25d3a4e4a80de13b120341e920a583e83c9f2593d1eeb5490353bd865fd4c4",
+      "source_git_blob_sha": "9508126e4ff92477c09eedf44b20f998ac13c02f",
+      "records": [
+        {
+          "name": "도토레",
+          "id": "019",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "c5b472eb00925db966f679014059f22c06bf0b0c5065fb786e557096660478c8",
+      "crop_git_blob_sha": "d49f6c45365cfb056dd5cf64414b661f9be975b8",
+      "crop_path": "crops/0d3043555f4f3554abfbe35d.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/021.jpg",
+      "source_sha256": "d72da798606c5bf96c5a83de95af7f72fc4f38f324bba6967df3149f38be2f30",
+      "source_git_blob_sha": "a651da4e2ed4600e2b3e4f0066d2174437320be2",
+      "records": [
+        {
+          "name": "아를레키노",
+          "id": "021",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "d1ccb3d07a0699d8fcdcd0521273e871a9e0cee6fb93b1a3c766ae6140455ed0",
+      "crop_git_blob_sha": "da6ce02a8c2d30743c79e78182f4434bb607b0e0",
+      "crop_path": "crops/b789dda009a997b473e8e40e.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/025.jpg",
+      "source_sha256": "22e227a4f3428446797cd718c09f0ccbfcb8bc03b4c80ade103419ff6be1d6a1",
+      "source_git_blob_sha": "09e0a31b952dbc93b190ba325dc4075e487c3599",
+      "records": [
+        {
+          "name": "타르탈리아",
+          "id": "025",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "623829931e4d48627b7e7d6450f8055d99da0722c55038bccee8334c4806007a",
+      "crop_git_blob_sha": "016f6cd7a1156e42c08765147c451eaf52c78741",
+      "crop_path": "crops/47302ecd829410f5f99f64d4.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/029.png",
+      "source_sha256": "fbe25c94e0cd58de774ffc3cd636372a6a255dcfca9bd7b7b9358c9c78d836fd",
+      "source_git_blob_sha": "83b084c61879258360b78307e3ed9633ef1f3d23",
+      "records": [
+        {
+          "name": "카즈",
+          "id": "029",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "bacf48536f2baf7fb4f5aa22f00988619352e20ef9a9db9cf1cd58e4d839ee26",
+      "crop_git_blob_sha": "1ad3a88c06d076775f82fb1efe88c533f088815b",
+      "crop_path": "crops/d1f2c97c8ab3a6706cc5d1f6.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/031.png",
+      "source_sha256": "d401558b0e2ca22acc9b39170c912f5725a510e07b1b960890ac094e0e3f157e",
+      "source_git_blob_sha": "0ee5f011aa819c8e7abfdd55735a582ec79ed3ad",
+      "records": [
+        {
+          "name": "에시디시",
+          "id": "031",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "dd18beadff3775b90104d2faac20115569e3a177ccfb92121ccc0cf1c8955fb6",
+      "crop_git_blob_sha": "9bb0cc0c0ce06311f32a5312338d044e505cde7e",
+      "crop_path": "crops/446d1f35cb57c4542e04207f.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/032.jpg",
+      "source_sha256": "7e7038b215c54f533f2c0b52b359eedacd704134d9b96e819bdbe050dfe0f44a",
+      "source_git_blob_sha": "35d9ebd8a4829488dbac70cfedf0715322541cc8",
+      "records": [
+        {
+          "name": "산타나",
+          "id": "032",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "9177818a1fe06d4263013d09857afa82fda8e95b74e66173aacf34729165a9a6",
+      "crop_git_blob_sha": "c19d749c8ebfe4d0e21d6f2b81b34468c7d01a6a",
+      "crop_path": "crops/6f05b00f89d33f5cc2a76dde.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/033.png",
+      "source_sha256": "7a5ab2deaa082dbc92ba00927b3d8f7629c043bd830d9e7140c75268d06c3341",
+      "source_git_blob_sha": "4c76bdfd365e81da70adcb16f8cd35a59ae292d3",
+      "records": [
+        {
+          "name": "타냐 데그레챠프",
+          "id": "033",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "e7269b1434e14759be6b8161154b5fccf92849f27fb0c2575c1044c7ef3164fb",
+      "crop_git_blob_sha": "cba2cfba348bd0f531883348c82b6e5cb1f77677",
+      "crop_path": "crops/6aab97865df8efd5e5588658.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/037.jpg",
+      "source_sha256": "6c0febcecfe658c6413beb447492620b87988b8beb9ead5858710458adda9ceb",
+      "source_git_blob_sha": "2df6ffa0f4a935ce21eb2c44072f7bc3bfaaa68e",
+      "records": [
+        {
+          "name": "립 반 윙클",
+          "id": "037",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "61c4342482df1d15fc44ffca218905624906d258af6bd92dd79fd86cdbbe836f",
+      "crop_git_blob_sha": "aa7d5bfd36e4da306befad9d0b3a302289aa9f65",
+      "crop_path": "crops/cd5d572497455e60660c1470.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/039.jpg",
+      "source_sha256": "d01c7ce76abd8a8b5f090e9c3aeee080e1a41852eaaf0cd9b572719e86dc25c3",
+      "source_git_blob_sha": "a89b6ce306a9bc8e234cfd143c91f7f67ca99c74",
+      "records": [
+        {
+          "name": "투발카인 알함브라",
+          "id": "039",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "3809a8aab27aaff5761a00a4f43358fcb0d5ab8bfa2d9df5f24d7959eccd1f32",
+      "crop_git_blob_sha": "6d8d29e323b8143f4cec3d245719bae6e23f6fdb",
+      "crop_path": "crops/2142db4076f308fef1be7552.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/045.jpg",
+      "source_sha256": "0f80c4303296aeb84d166086b727f94f7ae5651f957ddf2cc732bd65cd4832f5",
+      "source_git_blob_sha": "ae96212946c70be09ca00d3276f50c2c16ca4aee",
+      "records": [
+        {
+          "name": "알렉산더 안데르센",
+          "id": "045",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "f72b7f0cfd2e94df45b5ec042348ab7dcfe6f155aaf127301f36c848678cae6e",
+      "crop_git_blob_sha": "5c484a214ec081ea07a6d95fb6d786f1c6beb33d",
+      "crop_path": "crops/86fe8a2534537be8d07a4541.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/048.png",
+      "source_sha256": "342285ba0d61c746a7e9b2bd2df2df73bffffdd625290a0fdbaf4f4c841affc9",
+      "source_git_blob_sha": "f3fe436a0b1c7ced189e03776e485f9f8c1fd013",
+      "records": [
+        {
+          "name": "죠르노 죠바나",
+          "id": "048",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "53adcaa777f205aa4b894b0b71f7c62c66f0c409be8def32a1acb0d81b9fed44",
+      "crop_git_blob_sha": "f8e392a9c3ee0b04804eb83f1410a16eba5244da",
+      "crop_path": "crops/13baa07b8e228974dfa3f282.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/049.png",
+      "source_sha256": "499394c7153c7bed24a31c696726d7b07401a1bcdb0ab6f7d95d428e1dd61efc",
+      "source_git_blob_sha": "f5819019783f661f790a9d2a715b072cd6253029",
+      "records": [
+        {
+          "name": "브루노 부차라티",
+          "id": "049",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "f30c7941dc4d6a9dc3c34e0fd504fe27ac297ea9fd73a2c69aba13b283931608",
+      "crop_git_blob_sha": "931962fb2ab2b5a8666aa63b48999cd9bec187e7",
+      "crop_path": "crops/add547c4e24b1a9c3a300244.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/050.png",
+      "source_sha256": "2935b1c548d76f162303262797d4f139809fed3ac8f40ec6c1bbe01c929b7746",
+      "source_git_blob_sha": "e0fa0d859982df9cf6f282b1ad170e0ef88a1873",
+      "records": [
+        {
+          "name": "레오네 아바키오",
+          "id": "050",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "c9aa70dd0606ca0ecb1f32efed3616a98f325c7299b137ad4cbb75bcdc0516be",
+      "crop_git_blob_sha": "23e95493823e9ff23faec18884eecf46044d37e3",
+      "crop_path": "crops/36b7b8792c78fa1679420e35.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/051.png",
+      "source_sha256": "850050640d4f13a13b07302086f4ebe01dd7816da5770d36319c6ade03133c4f",
+      "source_git_blob_sha": "ed8caa58a39f1402b9f6cc9c763e165f4c176de5",
+      "records": [
+        {
+          "name": "귀도 미스타",
+          "id": "051",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "86e528b6eb2ff2e5d2a7437e55d2f7d52e21c4fcf8b93eb4ee98ad208a28908c",
+      "crop_git_blob_sha": "fe875dd176969b3f11add67d8ed14fb646ff8c4d",
+      "crop_path": "crops/eb49629bf6c5e7bd043db1e6.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/052.png",
+      "source_sha256": "cf1a74a5f9bd1b3e24403676a95ea01ab66dd76c6d179a8f54a4aaf4a888edba",
+      "source_git_blob_sha": "b0f0ba622e8a99ed92d312d561c8b035dc20df35",
+      "records": [
+        {
+          "name": "나란차 길가",
+          "id": "052",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "f5d1daac78a9fde4338208df2de963bbe8af87fc142433c11913c10c61011eeb",
+      "crop_git_blob_sha": "d0daaa91bae3ebe8fa3d61e0296058321ec37533",
+      "crop_path": "crops/493f3964ea65994cda92f8d9.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/053.png",
+      "source_sha256": "2635295ee2f6ed8967c779bb7a9200fd8ed318e20ac3aa91d91b1cf1c84aa98c",
+      "source_git_blob_sha": "172f202440e98284e1956c0cbbc5cfaacfebbaed",
+      "records": [
+        {
+          "name": "판나코타 푸고",
+          "id": "053",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "a73da28e68b4b778a846bfc7accf0287f0858253b99483cf95687704b246e331",
+      "crop_git_blob_sha": "71ff9201aebb57c7f5c7042bac0930e62eaf356a",
+      "crop_path": "crops/fcc473af0aad79ff0c392504.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/054.png",
+      "source_sha256": "e10d920826299df36f144333ec5e634d7d90548efc7d6d031b17f05d630711e0",
+      "source_git_blob_sha": "b626ff11c590479237e082eda505475bf72c3348",
+      "records": [
+        {
+          "name": "트리시 우나",
+          "id": "054",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "6a186ad09969fb7cf2bb61f14cd817e7711557deab3d32ed39e3e30cd6e8b1bd",
+      "crop_git_blob_sha": "e9a82f964b4d856c9e911bc2fba78ea45243f3f5",
+      "crop_path": "crops/a2f39f2d0fe35d4958f1d5cc.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/056.png",
+      "source_sha256": "3ce0ddbb989d5eb32679daffd9749182d82592bfa7e8abbdf3525d9241cbf606",
+      "source_git_blob_sha": "ebeacd8d126ef80d486891f4a66aabb2b30e4bfc",
+      "records": [
+        {
+          "name": "비네거 도피오",
+          "id": "056",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "c219e7bc7a0eadcb8c6535c6a6e7e5372912a590d3e735b343e71d2244e63ba5",
+      "crop_git_blob_sha": "0e860d2820fb1b81f65cc612f1840691a0d03f4c",
+      "crop_path": "crops/c01f428092f0d4594bb39e65.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/057.png",
+      "source_sha256": "00a3250a21bae74df19fb8836f1cd1a5d8439bef20a86e0a5c643f3ba0fc908e",
+      "source_git_blob_sha": "eccedbb11c57bfc9ab2f22f97c3e70260a3dd7d4",
+      "records": [
+        {
+          "name": "리조토 네로",
+          "id": "057",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "e80cedfdf0e53fa0f8b792972e7a554dd36130471a16389107b89efb71867964",
+      "crop_git_blob_sha": "cc45990c88f812cfcd822f2e2771ce485b66fb3c",
+      "crop_path": "crops/e1cb2565ee85d25e430cca50.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/058.png",
+      "source_sha256": "a300dfffe6533a7b7159a3ea4596b2083dabc6e3eb7408c4febcd6caebb3d6e9",
+      "source_git_blob_sha": "120a2ce7bdc91a0d035c0312e6e74ab1ad61280b",
+      "records": [
+        {
+          "name": "포르마조",
+          "id": "058",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "f8d660450769eae12276fd450cdcc289af9f27eaaf5f8dfc6fc6b53467bb16fa",
+      "crop_git_blob_sha": "71a4604f45acc5e9f006c27a5024ad5ad443dd0d",
+      "crop_path": "crops/c1c11b1196fdff9b220242ce.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/059.png",
+      "source_sha256": "3133843b03ddbff7c0dd0c140dafeb6e3bbeefddd303f415f0d2dfdc320941fd",
+      "source_git_blob_sha": "33ffd0a45af807d255f99820157c033aa7c957b7",
+      "records": [
+        {
+          "name": "일루소",
+          "id": "059",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "9bd8e6fcfd3bfe2cbaa5a3974bf55a6952dab339bb4243f5d2c78eaa8366feb0",
+      "crop_git_blob_sha": "dd3368fa4a7e2dfb7bf98c90ac3aad0b5ea7320e",
+      "crop_path": "crops/8c1a910b94ba689cd9124ecf.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/060.png",
+      "source_sha256": "84f5d512463adab23a63a7428506b0da43696202f08ae844b9aea6e4c0e881ac",
+      "source_git_blob_sha": "ae4490025951c25b89fd280dc7710b5b185c8e76",
+      "records": [
+        {
+          "name": "프로슈토",
+          "id": "060",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "990cbf7465e63eb28de7d68a64f3628f02164191ebfc960b5f5796611d60505c",
+      "crop_git_blob_sha": "2363fbab76cde03c96acf989d81bff96083d9a37",
+      "crop_path": "crops/0dddacc987db11befb4d0d30.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/061.png",
+      "source_sha256": "2aae57f63c832b7a9f9382f9613f392454dd10bca2fba69c4f0e9d9a6277e970",
+      "source_git_blob_sha": "584f04ecd68c98cfba4af57330a48647bfb56bab",
+      "records": [
+        {
+          "name": "페시",
+          "id": "061",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "525dbc963e8e8927bee4b87205b288ccaa5fa1d8ef6b78088e6949295dbf6940",
+      "crop_git_blob_sha": "54dd49b58565c965cfeb8b6cbe7b8b6f0caf9df9",
+      "crop_path": "crops/9adffc07817182654aca1e75.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/062.png",
+      "source_sha256": "29236c7f0e26c0a1a203e8853180782e96ea97715c5add8a994854744917d079",
+      "source_git_blob_sha": "41173a3d651a14747cd59962b04fbb6be7138c95",
+      "records": [
+        {
+          "name": "멜로네",
+          "id": "062",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "2b3359cfc508064f09e80e2b89f82fcfa9cfaab0beabc5ef9a58c3c5ac1d33d6",
+      "crop_git_blob_sha": "a9afe83d612a3589c3b0be0d8f40bdc29bbe30da",
+      "crop_path": "crops/ce223f1a426b6b89544f031b.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/063.png",
+      "source_sha256": "41ca2b514d9c557d7bc1b29bc3ae2ad75c380aa2f6fcffdd2cc807ab30aa7da5",
+      "source_git_blob_sha": "6f83f3677ce693e78ed00c0cbe402dfbaee2e40d",
+      "records": [
+        {
+          "name": "기아초",
+          "id": "063",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "b5b76c68886561b0c29c9d727213e767cc0988e005e0089ca51e7bbd5bcc6774",
+      "crop_git_blob_sha": "1b45ac9dba74297b519f279b45ddf17406c697df",
+      "crop_path": "crops/ed8588f703c69535e096c4fe.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/066.png",
+      "source_sha256": "9af98ed8e2d7e6572669bcd29f7d4a9da245435495397a0d27aa765d917471b5",
+      "source_git_blob_sha": "edb35f6c7f0650642c9e0233a7a5fcadeead0937",
+      "records": [
+        {
+          "name": "카르네",
+          "id": "066",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "22dd8fb15e4cccbd7ce4de1ceaccdde9dee262f58a7106413855d449748661bb",
+      "crop_git_blob_sha": "955494f6cc81458e1d27fc7046b853c54110926c",
+      "crop_path": "crops/bfcfdc99d2967ed0ea688e3c.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/067.png",
+      "source_sha256": "643d6a0b4c14ccb0cc51f1d7f5fef581f08de2e09725087a32b78e40bd41d5da",
+      "source_git_blob_sha": "df2b74f76595bd7836bdb24efb96fcc3c0df7e96",
+      "records": [
+        {
+          "name": "초콜라타",
+          "id": "067",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "430f57c91090472bb7e964b231f6a14f65a7c5788366fcf53040b6120c54ebec",
+      "crop_git_blob_sha": "a2d4ce3030d1047e7738e69c712c36e7e90d8126",
+      "crop_path": "crops/a269a3aaff52b22594f50381.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/068.png",
+      "source_sha256": "352d2431659a0a54a07dc34cdd225a93a0816e5a70e90a707e4f66355dd8b1e5",
+      "source_git_blob_sha": "d379e7f01a4e4a38f6a1891b1f2e85e45a73deaa",
+      "records": [
+        {
+          "name": "세코",
+          "id": "068",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "e8be7531b0ead09d8a9d16080a96bda0e33eff369a78d2928c4165616fdbc556",
+      "crop_git_blob_sha": "e1b3ec654b292b9d55373d3be13e3d88c2b10cb8",
+      "crop_path": "crops/c2abd800b0caf6f83f742a8b.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/069.png",
+      "source_sha256": "0e19a225a74326b07a19deb73a62c3f53a36df1bf1b1b48fd35aea097855473e",
+      "source_git_blob_sha": "55acf3d5adf1759a9ef9f292d98b247df1fb0b12",
+      "records": [
+        {
+          "name": "히가시카타 죠스케",
+          "id": "069",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "6916a65cb8e3934cb35b9881159da7c730e0aeadb037402aa4f78cbbd7fa55e5",
+      "crop_git_blob_sha": "972299f87ffc0a7cf1235df75af4f8c67298b950",
+      "crop_path": "crops/8cbb7b91da44a5066f1c5ce5.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/070.png",
+      "source_sha256": "0f318de6d5e35f8f3c96da9d2417d4395468818256fafaea4a6a1b0091b293d4",
+      "source_git_blob_sha": "1ba9bb3dbb3853efde5d9ae72577a78c7dab8b5c",
+      "records": [
+        {
+          "name": "히로세 코이치",
+          "id": "070",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "92ead9af6e5d4af7f9713efe6910978a44c6e2ce8416a9f9acafc75512d00a54",
+      "crop_git_blob_sha": "42538c5c8e9eae9d48548d0fdcb731ca3fbd63fd",
+      "crop_path": "crops/a87a4cf3f89e306756c69858.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/071.png",
+      "source_sha256": "4ccfb18c654d37f6273547eff0bb65387c83a232faf90b1991723b008794b697",
+      "source_git_blob_sha": "2609bf409bc11e5fcab999735204317d964d1d49",
+      "records": [
+        {
+          "name": "니지무라 오쿠야스",
+          "id": "071",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "f5e5b08c02e29daff98ba4d07d9af3675b7894022f6e434fffca41bd42ab59d1",
+      "crop_git_blob_sha": "bc6166946418fdb107d6c583a480740130a34083",
+      "crop_path": "crops/c61eee8111216741e160abfe.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/072.png",
+      "source_sha256": "030a26c2436bfc034d11c4dfa7e00230f84672ee88500d8caac1591d4e7a35ac",
+      "source_git_blob_sha": "c57a20b2e81b77da8f1cc4ca8d5daca3479185c8",
+      "records": [
+        {
+          "name": "키시베 로한",
+          "id": "072",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "fbbcf13ab67e77919dce15b620c55fa24e672b698e8bfe6a5aa2a430f56cde0f",
+      "crop_git_blob_sha": "f4480c49a8cab7d4087fec91372c36347d5258bb",
+      "crop_path": "crops/517bfc05c3c323cb439023a8.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/074.png",
+      "source_sha256": "49798dc4365901321966d9fc219e5f7607d79fd12c9359b0eacc30cd0826ac8e",
+      "source_git_blob_sha": "d6b7241eca6462081485ffb890ef1595bca61ec4",
+      "records": [
+        {
+          "name": "키라 요시히로",
+          "id": "074",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "0f23a1bac3d7554fccc10905ff90304e2de06bd7acd1216cdf6063447b33525b",
+      "crop_git_blob_sha": "97b82f577729ef00e2cb3f4bfa338a9e326095fc",
+      "crop_path": "crops/1ae3f721b358069d646b79d8.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/076.png",
+      "source_sha256": "16a0485dc825572de7fcdbd289b976728ed052a85cc1ea2f354a233209e18d5c",
+      "source_git_blob_sha": "1a351d4676e636f45cf2aaec4a7e669b087fee21",
+      "records": [
+        {
+          "name": "DIO",
+          "id": "076",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "293e1858a7463c359e7b033c644bbd3f8202490a2546247d2eabc228907b9e5d",
+      "crop_git_blob_sha": "0632dd410db28e2d02a6dde8ac03da37ca16b712",
+      "crop_path": "crops/47f5808955fecdea17b1e785.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/077.jpg",
+      "source_sha256": "98bdf14c1a74b40ccb8519b96df882324947d5af979fc8d91570e8c7a014dd5c",
+      "source_git_blob_sha": "4e37a2e8012aad907356bb15d11225418dc329f9",
+      "records": [
+        {
+          "name": "은두르",
+          "id": "077",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "6aa5f51270a213dd3a86cd251a42f5ab51b28295ca5c2fbb93cdf36c0f206ce9",
+      "crop_git_blob_sha": "b9b9f85f991b500dcdca3bb40d437dcc98ff540d",
+      "crop_path": "crops/b80a1f023df7358a5ba838ca.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/078.jpg",
+      "source_sha256": "a392c6a8bb470e62ef8ce14423c9a5fcea8316f257a408472b93fee5d45c40a6",
+      "source_git_blob_sha": "a1cb291346101cb8aa2c51b285196c5a21d11738",
+      "records": [
+        {
+          "name": "오잉고",
+          "id": "078",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "35fda5f1e7e691aefe8139446097decca8a61bc9e1f40990f74c0da1b78bda71",
+      "crop_git_blob_sha": "9bc097819bf29356c02253f2a39cbb43efb54944",
+      "crop_path": "crops/cb23e40d7539e62c4e6621e0.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/081.jpg",
+      "source_sha256": "b8fde90c0d4ebc09ad9ef4399a652146285661594b2e9b325005d03c91c8a01e",
+      "source_git_blob_sha": "24cdc10ce0fb396707984bc1f43d82c88aaaec3a",
+      "records": [
+        {
+          "name": "머라이어",
+          "id": "081",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "43fa813d377b652a88168d6897a6f7e3414199a673b5dbcdbb4bb9110a47ccba",
+      "crop_git_blob_sha": "7ad19f631b5cbce2b3239fcd759108c34840698b",
+      "crop_path": "crops/d61611df945dca3cf5e77e02.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/082.png",
+      "source_sha256": "f284e3cdaf3f02394b698df5be9ca2429997f4a4a4f65ea58e88ef7928a13dd1",
+      "source_git_blob_sha": "612c63fa4b0bde9d8d05092091b5ef7eb8ab0e8c",
+      "records": [
+        {
+          "name": "알레시",
+          "id": "082",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "알레시",
+          "id": "",
+          "group": "죠죠의 기묘한 모험",
+          "source_status": "documented_identity"
+        }
+      ],
+      "crop_sha256": "a305119ad168fa54bba2c5bd5736a68667eb5f2db93feabbd8479fcaa0ef561c",
+      "crop_git_blob_sha": "42ab97b7bacc20fc790122fd182af368e595fe6d",
+      "crop_path": "crops/19e8fc01019ddea5ef70aed1.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/084.jpg",
+      "source_sha256": "2da3aaf8032c4a3f9de54835eb8be92ca94187136e0d0d8a4f9ccad5c89ae94e",
+      "source_git_blob_sha": "2c7a71884adb9b2aa08ff75a387f43d3b36fb8ee",
+      "records": [
+        {
+          "name": "펫 숍",
+          "id": "084",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "펫 숍",
+          "id": "",
+          "group": "죠죠의 기묘한 모험",
+          "source_status": "approved_correction"
+        }
+      ],
+      "crop_sha256": "41e29f4e9df5e933692ab73e622135dd67de6f50e456d1b8c19dfbafad411dec",
+      "crop_git_blob_sha": "aeb5ac1077d00b0c98c05e168fe8632615602001",
+      "crop_path": "crops/610dee23af6f2182ea57ef10.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/088.png",
+      "source_sha256": "3a54cb7ff2135617f99ac92230110e1e623b97471bcd8eae3707ef0f609635af",
+      "source_git_blob_sha": "183c9ede8f04a9d68dc08e901c314a7a85d8be8e",
+      "records": [
+        {
+          "name": "바닐라 아이스",
+          "id": "088",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "01f6dfb20e49d285def5cc233755f00b7f88104717ec1cedde0e2a69b1f36a2d",
+      "crop_git_blob_sha": "67fde0baf5394d57d64bf16010d16869403aa23d",
+      "crop_path": "crops/d8b947179d3014590f3a46d0.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/089.png",
+      "source_sha256": "b997541f5bd4460d9e1c0687692271e3d5aac07844d87135600cec8e00878a50",
+      "source_git_blob_sha": "b8be572bd74d8cf0fb90bb5fd726a057da444732",
+      "records": [
+        {
+          "name": "죠셉 죠스타",
+          "id": "089",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "cd153734e9758bfbaed95f757aa50374184f37d2ef67cd31e004add983a49ef3",
+      "crop_git_blob_sha": "d958d986cbdfe7f5ece732c0264f9f1e9007ffc0",
+      "crop_path": "crops/497fac4e852a6170321602c4.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/091.png",
+      "source_sha256": "81f9fc1ed6abdb83442392054f928486d4cdb79a9ba72819a90466d99776ee4f",
+      "source_git_blob_sha": "6b7b166cfd9b5a47851590e56484408a523c22b6",
+      "records": [
+        {
+          "name": "카쿄인 노리아키",
+          "id": "091",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "d2f3ce4d799e2854f8f13968c648a399bd6cbc025358fc263de97c284374ffab",
+      "crop_git_blob_sha": "8662a8b3ff34c3b046a055f545b135a142c1b5b2",
+      "crop_path": "crops/b7d65195b2094212a8238eef.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/092.png",
+      "source_sha256": "89b6261488b889b096efa76c90633d6bcaa45bbfb98528324836b4fe0033d177",
+      "source_git_blob_sha": "b78420d5aacb0439f6086ebafd3cb29ac1e56269",
+      "records": [
+        {
+          "name": "장 피에르 폴나레프",
+          "id": "092",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "82a921ee1d70ed6761550bcde90d7709e6d2dbb61f6d5fdaf1279cfc2228a16e",
+      "crop_git_blob_sha": "9cab212e3fd50f78983108867dac2a56bf9f92c9",
+      "crop_path": "crops/2a75d28ebfae56683eb349e9.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/093.png",
+      "source_sha256": "01109acda0dc49e649503de26824ce889f60fd1c5a2113d851f9aa15c121b9d1",
+      "source_git_blob_sha": "5bf3ae2d5c7ad9d50ff67063f867ca593588b3ae",
+      "records": [
+        {
+          "name": "이기",
+          "id": "093",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "e468e4f3504c58318c85da74f75c544d1cc9d7c1341e091f4cfce05a68220b0d",
+      "crop_git_blob_sha": "28028fba32c765fb546f82752dc15215830feb6b",
+      "crop_path": "crops/59871b7141b8f19abcd09810.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/094.png",
+      "source_sha256": "4752e321645d79cc01a3dde717320bd4f5085351849f81dda0d43b0ac2a7ea24",
+      "source_git_blob_sha": "a2ce18358d3b676d7ae21e0c86af833d1b868aba",
+      "records": [
+        {
+          "name": "고죠 사토루",
+          "id": "094",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "064dc0111c2f6b77cac47a02eff2433d939091a36683509869cecc28ed80b724",
+      "crop_git_blob_sha": "21c84dc699228f43699559f987ee3c4f6f5b2e77",
+      "crop_path": "crops/471de53fb7165506d37b88df.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/096.png",
+      "source_sha256": "390da5548bee6bb1a4cd3916a4adfa26fb158e7132a4ec9303f6dbacb301b511",
+      "source_git_blob_sha": "3d85bb3c1f8c5fb91e1f9b6fd9ff444a06a05f6b",
+      "records": [
+        {
+          "name": "료멘 스쿠나",
+          "id": "096",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "aeb87a136731e661ddbd7764aecec535fe04a14f6c3fb7dcb2524dad7e34d030",
+      "crop_git_blob_sha": "012ee74d25fac23a2dfd671c9687ce109bcfd42b",
+      "crop_path": "crops/ae81c2f395fbe96bd0c4babc.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/098.png",
+      "source_sha256": "a38b9a8e4341896381a8f77dbe0032d5df0c123e70d753aad4defc1ae4cc2517",
+      "source_git_blob_sha": "b5808ab7b24b8b2a097bba7bfeeb9c68345bc5af",
+      "records": [
+        {
+          "name": "죠고",
+          "id": "098",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "505c405e7161b37b9e7fe606cd331aa9ce05a9c3e44586acb0b282f9d49c6511",
+      "crop_git_blob_sha": "3aa82d26229b14becc5073bbcd1c0e6a49f1c9e1",
+      "crop_path": "crops/c3e715cb2e70a9da62668812.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/099.png",
+      "source_sha256": "f6c10c79a13192be4e363e3829273cc567caf90840ec966c1f7977dee5a1d9e5",
+      "source_git_blob_sha": "da8c73bc22d22268810e5d4b0b057cf6a15982d4",
+      "records": [
+        {
+          "name": "하나미",
+          "id": "099",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "8c034de0f4543001690454e4dcc0731bad5eb51472efb0675f953369f8bf0ccb",
+      "crop_git_blob_sha": "c195f4804baf291d1524b4097dc4e5a89cb943ca",
+      "crop_path": "crops/7ab78398b96c1bf1f5ee4783.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/101.png",
+      "source_sha256": "b41394bf60be033cf948ebd3315ccb184d282220c15ce10c4740bd7d2173c3b1",
+      "source_git_blob_sha": "e5c96dcc1e8654f8f99514a6bb8699137d60cb6c",
+      "records": [
+        {
+          "name": "마히토",
+          "id": "101",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "23c4fa11503f22707523e8aacc27b6ed91a5fee5d6c281d51b865f0b29432be2",
+      "crop_git_blob_sha": "d3d89316910afee1f955041650e14a23dbd038d1",
+      "crop_path": "crops/bafca77687838b84c33e3012.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/103.png",
+      "source_sha256": "5d7497a789c9f31791cf6e71067ee5e65c5df69bca4c08f41f9e5cb1e97a608c",
+      "source_git_blob_sha": "4ec35e92e82bcd69fa0cf89b48dbda062f1216ba",
+      "records": [
+        {
+          "name": "덴지",
+          "id": "103",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "f8ddb70c91de10181b9b529fb478c55cb7fb0d3e10c02ef3a42bd5903cbf8b68",
+      "crop_git_blob_sha": "87d8aef767dcf0cdaa54aaea36f8f9e28279875d",
+      "crop_path": "crops/6d00065bc6ce4c352ef665c9.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/112.jpg",
+      "source_sha256": "cc19f12fc0f205adcce19914ce576d12b183a379b3ee58e3afe0a1ac9b9c5a10",
+      "source_git_blob_sha": "5311f59485a160587fcf2cf6d87af81011e1db83",
+      "records": [
+        {
+          "name": "탄퀄",
+          "id": "112",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "f6b847d2ba8209a575f3d1ac84f39e5cee3fb4dae7afed87062c51486e573721",
+      "crop_git_blob_sha": "5793c6a35c3bec66055b85f2bf58c2848618e7cc",
+      "crop_path": "crops/ed1933215d392bcf69b6a6c1.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/114.jpg",
+      "source_sha256": "9bddae22d96d062cd8d6b67dfffd4e31c173659cc1c075d97fea43a4c558d39f",
+      "source_git_blob_sha": "daab67dd38a1b95d06fa119a655884ee298c5b2c",
+      "records": [
+        {
+          "name": "쓰롯 디 언클린",
+          "id": "114",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "59e5d0687440eb85494a3c6b180d2ad4f80a7d2a416fb83de850ba2109a67c7b",
+      "crop_git_blob_sha": "97418e226ff4a60a20765ecfa4f09ffa1c5569b5",
+      "crop_path": "crops/d0f37ea40d6b2490fc957b7c.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/121.jpg",
+      "source_sha256": "17b2fc1bb6e8516fded77347a477bb8402140b2b0da180f40942aa209f835cfd",
+      "source_git_blob_sha": "0bfe408431ecf6635e141087937d041512f4d070",
+      "records": [
+        {
+          "name": "사카즈키",
+          "id": "121",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "658f04614043166ee1519a07be034030ba4f864a1092bee22091a9db48055e71",
+      "crop_git_blob_sha": "84e8e5a3881f3284eb042b3d1356b7eb76818c3d",
+      "crop_path": "crops/fc0def29b4fd777f3005ad61.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/123.webp",
+      "source_sha256": "71b2497a4e4cf04fadfdc2827ecbbda3fb143532dd828292344658f5ebc7a554",
+      "source_git_blob_sha": "d73f1aebf3c3e28eab3694abc1cb11088c6ed44c",
+      "records": [
+        {
+          "name": "보르살리노",
+          "id": "123",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "b0102f00398e5f46e5e8f1c9a3d6e7f1eaa7a106af6de830861af2c4b3ceb1b3",
+      "crop_git_blob_sha": "efb412a756b52c0ff0310b1b3c089ab1d3a2ea97",
+      "crop_path": "crops/9fa8e4e8278efcbeeac220ce.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/124.png",
+      "source_sha256": "737fa34d8867fa31911cc5395b218a1e0b36bd96ec23542e042b4c273638d94a",
+      "source_git_blob_sha": "db4d01cc8400fd9779266c377ba45696ba838bd0",
+      "records": [
+        {
+          "name": "그리피스",
+          "id": "124",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "e89ed9e80c9db5ba7d6f253fb084863ee1dbdfcbae64fdca537a90e60f6641ff",
+      "crop_git_blob_sha": "8bf3580ca3f9d16014835b346cb260387569272b",
+      "crop_path": "crops/be30ee82a7e3f554f3a72bef.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/126.jpg",
+      "source_sha256": "02f7d43719da0f87c9efdac687937d3da9a09a28e55ae2d978419ee7e550834f",
+      "source_git_blob_sha": "c226345421bdcc0da6c11a858d037eb35982bb51",
+      "records": [
+        {
+          "name": "그룬벨드",
+          "id": "126",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "9b1f5e0f6b6d7ab1e9df9bddb289c2312d718fe25a75f64f90d0040eaba1be22",
+      "crop_git_blob_sha": "a12f6d02db144f26b38af77ddb1619da121f3ad7",
+      "crop_path": "crops/62a5ab727a5494eaad62fde0.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/127.webp",
+      "source_sha256": "74b59eaf55ea31ad16635f1a89ea25de6a41ee24d18f095c17bad33732845737",
+      "source_git_blob_sha": "0ff8006320cbe67cf0d849e12bee2f5bc726e812",
+      "records": [
+        {
+          "name": "로크스",
+          "id": "127",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "6d56322c84857b7fadfe2119456c2ab1b3a4d9183dce3115de9d484ab689152f",
+      "crop_git_blob_sha": "9f63dd7a81d7873352d9eef9dac6a1d037e967ff",
+      "crop_path": "crops/10c6a9a487116313464f1014.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/128.jpg",
+      "source_sha256": "2b4f5bcc3da0da2a141804ea261c6fd1ecfd400096208487d84a168546ae5f30",
+      "source_git_blob_sha": "c30054505e34e8a176bcb815b432d2b6c5003631",
+      "records": [
+        {
+          "name": "어빈",
+          "id": "128",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "57661ce6d0da2d4cf4899fd9da7493f98e6783d1b811ad312c5f17536613b651",
+      "crop_git_blob_sha": "258e039da6c09736e75362b34b110182bcb8eaed",
+      "crop_path": "crops/3d7a6b1e698d66f481376cc9.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/132.jpg",
+      "source_sha256": "9c1128c6f805631bdb6593f242780ca225e0a9186c1da53c764f6ab1a2eb29c4",
+      "source_git_blob_sha": "81e5b02223686565d1d4e4f2c4aaaf8a1f3063fd",
+      "records": [
+        {
+          "name": "마샬 D. 티치",
+          "id": "132",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "2a79698279027ec170faaa8b2d11321c8b1b47d660ad1ac5eb02fdefc89c7b7c",
+      "crop_git_blob_sha": "de497516f20663adbd90ddf126c35983a184dc07",
+      "crop_path": "crops/565f34cda51c59c2c0b3721e.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/133.webp",
+      "source_sha256": "f184b667c107b54429117c4e08c52af1154c142e836ec3e755b2eeb446c4dfc9",
+      "source_git_blob_sha": "9d1948ae1a4251fe94ae4bcbc57fa032b0a5acb1",
+      "records": [
+        {
+          "name": "시류",
+          "id": "133",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "0280fbd7f23d4577bab151ae0683b1ca7c3ebaebe3524d9664c8793b10b73ced",
+      "crop_git_blob_sha": "f5831381a396e63df8f3ce0004d061fd50c5054a",
+      "crop_path": "crops/85d32663f86605b9f2f624fa.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/136.jpg",
+      "source_sha256": "b8875283c2808a6938096daff09ddb7b12d53dc609e85c5b31b64199a5d930af",
+      "source_git_blob_sha": "c0dbdd057af5b1053cc32f1256bc0e4a1e1c51a8",
+      "records": [
+        {
+          "name": "도크 Q",
+          "id": "136",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "9b42a02f90600bf318889ed26a9a58fcb5435cd8dc3b391fd035bf90f0c93854",
+      "crop_git_blob_sha": "d94280646fa5399b23e10889a4a100bad5b132fd",
+      "crop_path": "crops/99ba361f187683eaf887b969.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/138.webp",
+      "source_sha256": "2d09d97cfc42bab125c317e5a849ea11b0f309d14f92c99c556d9c6ef4278e87",
+      "source_git_blob_sha": "fe107d8895ff4854164ada0557237002e6403b58",
+      "records": [
+        {
+          "name": "아발로 피사로",
+          "id": "138",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "920ed43591a0c5dbcf116850a57a55cb2c3e68c3de3c864b086c7070a893ac45",
+      "crop_git_blob_sha": "141616575c6962bb6b4c77018f486cb3e9af40be",
+      "crop_path": "crops/10626e4eade98ad82176db76.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/143.jpg",
+      "source_sha256": "52d73c0b3ae12485aa362739c5ae5829d90021728e31c4ec4e4c436a41b1baae",
+      "source_git_blob_sha": "d59c78f41218e7f84979391a394b313f62f7addd",
+      "records": [
+        {
+          "name": "가짜 캡틴 데닐",
+          "id": "143",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "25fe156bb9b15793424290cbc0c6e6bf297a586e78963497b3690c6dcc2b910f",
+      "crop_git_blob_sha": "da5bf1fcdebd045720214efc4c4a2c23e9ddaca4",
+      "crop_path": "crops/eef5f284941b9d274aa7a6f1.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/144.webp",
+      "source_sha256": "433645f94884fcd83c3726128fc53bd7f5502f67ef6f72b3b7c4a1bb7979a276",
+      "source_git_blob_sha": "e23ae54149117cafc7ec01277fc09380682b4913",
+      "records": [
+        {
+          "name": "본도르드",
+          "id": "144",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "4f996cda330530a3fe55e66b80316eef1be930c152251adbf26b2740faf3fd39",
+      "crop_git_blob_sha": "138243fc1e5a6c926e8936face72c667d8387cf3",
+      "crop_path": "crops/1fbb89d1273f1d54376fc0c0.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/146.png",
+      "source_sha256": "2249f12da335db88d38a631f6e30661209c94152cad516f16ffd90490c0fdb6d",
+      "source_git_blob_sha": "c2ca45db7fc48869b38daa89df11af2d4beeeb74",
+      "records": [
+        {
+          "name": "레그",
+          "id": "146",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "574fffbce9f2858faf83cbef66a2714631488d6a29480094bb3eeb962c3ddffb",
+      "crop_git_blob_sha": "90d16dc699afd7959b89de0ab875d6fa75aacdc1",
+      "crop_path": "crops/39be1caa778ca394ab8e86bc.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/147.jpg",
+      "source_sha256": "0f2a74b85d92769b7e978b8d0745107c66ee70f06e95b3ab59ac1fd791f09769",
+      "source_git_blob_sha": "01398d9939688aa7b240f2a38a34b3f74f61867f",
+      "records": [
+        {
+          "name": "라이온 엘 존슨 공식 미니어처",
+          "id": "147",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "17fbb48aa8bca799f332ca7fc221f6fcfb7a2b642af764e2fd573a5cb2a358c6",
+      "crop_git_blob_sha": "a7b89722de8298c8834558752065cf9c2fc28fda",
+      "crop_path": "crops/1f4a505dc4c1785af467543f.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/148.jpg",
+      "source_sha256": "e202533ed851aa37e47bcf03a2a76baab8335fb3b4d6a0e873db5ef70e23eda9",
+      "source_git_blob_sha": "7b135d23eeb48bdd27ed942d870cdc4df9b671f5",
+      "records": [
+        {
+          "name": "아즈라엘",
+          "id": "148",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "6ebc9f9942938f03857c7f3eed9fce3ab2622a3bb4a45dc203e5b5492a371f93",
+      "crop_git_blob_sha": "c3f055af8e41731b3f0d507f60b9b2f99a4a2dc6",
+      "crop_path": "crops/b8cf935e5c39aae0754ee767.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/149.jpg",
+      "source_sha256": "7e339db951c63ca85f1101ff5b0d27c63b4f879cf31a840b0f5b9bae5c5c331b",
+      "source_git_blob_sha": "7be09f0368cd55034f3070d4ffc6b02b8ddc663c",
+      "records": [
+        {
+          "name": "벨리알 공식 미니어처",
+          "id": "149",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "017253c1d645f51509bfe14e4da1c17057c4f7758296b3c1398fee8726102dc3",
+      "crop_git_blob_sha": "fbb45c7e8a3ad577d73a5d0dbb50a5fa54ce1ce7",
+      "crop_path": "crops/0a80b8f79f5f3236b04734df.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/150.jpg",
+      "source_sha256": "e080aa0d54e28ee802c2d62b74c61074495c636be564b8b4f85b23000fd2aef4",
+      "source_git_blob_sha": "4898b3cce1a805df624ed1ff603b71006e3058ac",
+      "records": [
+        {
+          "name": "사마엘",
+          "id": "150",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "0e54033db3d3bee87dd6219e7448abf75b112f93e038814b069a23ff38ed762f",
+      "crop_git_blob_sha": "9c90d3a0bacc60e53fc9b9cf1ba3a3fc4968b728",
+      "crop_path": "crops/1edf4265bfc6b78582ebb566.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/151.png",
+      "source_sha256": "1a4aacf9a98473d00d7ab63c11d30123209fb9e3f9233ac556afa6e9797d94ad",
+      "source_git_blob_sha": "f9541a5a1d271e839c2055efb9bcbeffd89bb4c6",
+      "records": [
+        {
+          "name": "에제키엘 공식 미니어처",
+          "id": "151",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "3b58fc50cd1663317568628c900f4893a537648018be742dc34a0f97a4b1e83a",
+      "crop_git_blob_sha": "c47241afb3bb2a099fbe226ae64466ab2891d097",
+      "crop_path": "crops/7cee687b4988720b640895ec.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/152.webp",
+      "source_sha256": "142925fe9f5d6380b1aa633d30908e630d5dd52741e928a0c70392a3422ff849",
+      "source_git_blob_sha": "04cc50c803649e2a988b4baabc8b7f69107f49ba",
+      "records": [
+        {
+          "name": "아스모다이",
+          "id": "152",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "f46d71303a148a1170d3be36e9f2f1f85a0c866ad8f299962f42cd3918fe6925",
+      "crop_git_blob_sha": "364b076ca23508d62105be24d52d4abb72d084fc",
+      "crop_path": "crops/b023b89d7d6682308d31cf10.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/154.png",
+      "source_sha256": "ba95ecce71c27ce430797f358cbeefe93c96a630304a23632075d76818473a32",
+      "source_git_blob_sha": "382b8c7e137f1002867ed8433b166b091936e9e9",
+      "records": [
+        {
+          "name": "퍼니 발렌타인",
+          "id": "154",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "18a7fb6e32242af25dcc70fb2e31e5754dfaa422ebc5afab726580a49ef36406",
+      "crop_git_blob_sha": "a7ef0a122f46808f16db9be6ca47a3773beff195",
+      "crop_path": "crops/39de10551b5571de083c5a09.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/155.jpg",
+      "source_sha256": "506f6517392cad13dba668ef30622e311521c4c370bf1fb54ba81ed2c41ab428",
+      "source_git_blob_sha": "62bde410be1a2de331a3cafd48ec59ddc3f7810b",
+      "records": [
+        {
+          "name": "느비예트",
+          "id": "155",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "dd786b1d79ca232c0eed6db342199fc83fd9b1b55dc21d06f2da1683724ab152",
+      "crop_git_blob_sha": "3165ebe55c9f8c0edbb28d7b6d0f2e27f6869bb1",
+      "crop_path": "crops/2920644b102849e5e4445798.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/157.png",
+      "source_sha256": "7232f355d9c50b6eec48458aca272d82af6e39b1a3e1e3d2e6f996a6bbbdafeb",
+      "source_git_blob_sha": "496c13ca17006dcb88c71cf988d3fbb7899020e0",
+      "records": [
+        {
+          "name": "스기모토 레이미",
+          "id": "157",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "ce924c8860a7d7674bfb343559c35fc6f45a08100c18dc83c207ae8f4787d689",
+      "crop_git_blob_sha": "fc6e37e52aca799eeb09f982c7d8d14b7742c914",
+      "crop_path": "crops/39bb64f0d5700bfb9d830c1c.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/159.png",
+      "source_sha256": "7999d29eea48cf4eca6ef90558e9542431d004d9f962ed961ee4ce3739841438",
+      "source_git_blob_sha": "4749ab5ee750c14732217e27cf5a6668abe416dd",
+      "records": [
+        {
+          "name": "엔리코 맥스웰",
+          "id": "159",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "8cbcead602e8ff34ffce9a40bff470616c8f7b1add571f1c1890b5024a13941a",
+      "crop_git_blob_sha": "a58816cd11da96c7c99e7acc4405a01d5d00451b",
+      "crop_path": "crops/11b9a097f97efb9f56aaeadd.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/160.webp",
+      "source_sha256": "f97def7121d7d21885d64218e31fddedabab5091cc0760c08c1aacb293907f21",
+      "source_git_blob_sha": "2ce6b30cba9ce8a243bcd08d64a8622eacf01b79",
+      "records": [
+        {
+          "name": "소령",
+          "id": "160",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "fccb21ed12463636fe9176a480b766fb3005fa6712359958dd9103ba69f2562d",
+      "crop_git_blob_sha": "23c3f81f6b7f962ebda0c62a5de222fa65030a6f",
+      "crop_path": "crops/7faaea430e0b10d508fb2df7.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/162.webp",
+      "source_sha256": "8b7d3557351ac93b307c5865d174d72d159fb9eea300d2d54104f9c1983a94cd",
+      "source_git_blob_sha": "11b5527e990d92369437dcb2eeacc2ab2cae22c0",
+      "records": [
+        {
+          "name": "인테그라 헬싱",
+          "id": "162",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        }
+      ],
+      "crop_sha256": "d9d7bf13046d014fb46d7bd83d95c3ce535800b128676a30d0a0dc1476ebce77",
+      "crop_git_blob_sha": "02224cdfc2a755fb4f8c6795a7ac75e520f86307",
+      "crop_path": "crops/03bb0d924e1e6ff5105b96b6.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/184.webp",
+      "source_sha256": "7b99fdd84e1b9ff7ac68f05803397f44b44cc048cfa39b8affb862ed45c58840",
+      "source_git_blob_sha": "b8456b5c1ee26e48056f2bdc602075d57c59537e",
+      "records": [
+        {
+          "name": "로 포 비아 요라요",
+          "id": "184",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "로 포 비아 요라요",
+          "id": "통합020",
+          "group": "자하드 직속",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "06ea2d96a7035d7299c4cfa9134a610ca0cd1ae77a6ca5f9e957585a011e0c97",
+      "crop_git_blob_sha": "e95ddb698c99ffd21fc5c5c50c37a6681b2fa1cd",
+      "crop_path": "crops/111626d2638660662edf6e05.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/189.png",
+      "source_sha256": "6b806630447df655ae6678743ec4023be971774735e695cb064d559875b37ca5",
+      "source_git_blob_sha": "86856486f516abab7d7f6bb615dbffaf7195a9d5",
+      "records": [
+        {
+          "name": "쿤 에드안 가주판 게임",
+          "id": "189",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "쿤 에드안",
+          "id": "통합023",
+          "group": "자하드 직속",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "4f53019e220287cf2c87d87d8ec7378325415413bbe4a21a4482cbb419415d4b",
+      "crop_git_blob_sha": "6e93f056a47e418d018b25727749553d04126d8b",
+      "crop_path": "crops/a64d8d9a1858bad08dfb89c8.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/190.png",
+      "source_sha256": "cc0c67b81a881f75f58188cefef84db59010b42a60bf0184e200a2cd0aacb038",
+      "source_git_blob_sha": "447f587b74757577422fbb32d8e0c657a74092a2",
+      "records": [
+        {
+          "name": "포 비더 구스트앙",
+          "id": "190",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "포 비더 구스트앙",
+          "id": "통합041",
+          "group": "포 비더 가문",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "1d9e782557c25fde89a5671a92529db8f67575f51cbd4ae6613b87afbb5a3d91",
+      "crop_git_blob_sha": "ec883719dca632c94532a2d77ec300a2c3307ddc",
+      "crop_path": "crops/509fa1ebef33be9d09a55670.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/199.png",
+      "source_sha256": "9500e3a135c0174e8b2ac3bc05396a36c732f84fed3611947c2b50ef023ff282",
+      "source_git_blob_sha": "48c4714f57b41106684938fa7f60402dfcddc93b",
+      "records": [
+        {
+          "name": "뒤마",
+          "id": "199",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "뒤마",
+          "id": "통합042",
+          "group": "포 비더 가문",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "ce8e4fc3d989d3b07c4cb6d97ba062efb31877fe16cd13396e9d21ab0da89251",
+      "crop_git_blob_sha": "efff0c9104e078e3222daa100a4b751e5cd7b85f",
+      "crop_path": "crops/005000ecc3b17b886a6ebd88.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/202.webp",
+      "source_sha256": "282c0a6e2e8dc5e4f5dc418eacb6a1deec08cd079f9fc85d12bacb61114d17c1",
+      "source_git_blob_sha": "152c45f66fae810cc30a288ec30b841a9dd115a9",
+      "records": [
+        {
+          "name": "페르세우스",
+          "id": "202",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "페르세우스",
+          "id": "통합034",
+          "group": "로 포 비아 가문",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "a1fb56bd84c40e1b54f34e344106bc46804bdcceb1dfc9fa267abb65304837ca",
+      "crop_git_blob_sha": "7a8a6d04ee5167edb65391181b6f67c3efc1a4e7",
+      "crop_path": "crops/5c4bf3914fa8a612817e768d.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/203.webp",
+      "source_sha256": "9eb8bc5f86882ec1b70e9691d89eaaa82dd0707cf6847cff0f7ced57824d02f6",
+      "source_git_blob_sha": "f85993e4c0118d4da69d8d21f04003216775ad45",
+      "records": [
+        {
+          "name": "도코코",
+          "id": "203",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "도코코",
+          "id": "통합035",
+          "group": "로 포 비아 가문",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "88e495771239039e2dc781dfecc2959bb93e838f1721c05dc8ff06c24a96e1a1",
+      "crop_git_blob_sha": "dcf36963e0c378d8daa78ff00e0f7efb1f7fbd94",
+      "crop_path": "crops/eba2566a74164d9b9d49cbb1.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/208.png",
+      "source_sha256": "c67effd10bd19b8c22b3ec8bce9051d57588f752c928497513b27f75b064eddd",
+      "source_git_blob_sha": "6eb0ac2fa3b16d0ba0a7bb92ce6d4adfa0771de4",
+      "records": [
+        {
+          "name": "포 비더 티아라",
+          "id": "208",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "포 비더 티아라",
+          "id": "통합043",
+          "group": "포 비더 가문",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "827afd5ede14523e7bd611c5983c6e5d6b0e0085e9842635495bf7036d491d7b",
+      "crop_git_blob_sha": "c35bff2333be580bd6645f52312b84af50f77f87",
+      "crop_path": "crops/293da83db7e3e6c5e99c2397.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/211.webp",
+      "source_sha256": "1445b93f968ef53a504a4f8f120ad8e91f6cafd6ca17525371f0c210ce6a528d",
+      "source_git_blob_sha": "a022e0685499b4cd003db8b0e284d195029091c7",
+      "records": [
+        {
+          "name": "시카리우스",
+          "id": "211",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "시카리우스",
+          "id": "통합040",
+          "group": "로 포 비아 가문",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "3a65c6a39d609056369c5002eb7af55e7d18e39e86ece74345f9bb5070fca982",
+      "crop_git_blob_sha": "6dcf24d4b3c67d19ba0276567ba90ab513182908",
+      "crop_path": "crops/6d48cdfd977542966eb4f25e.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/220.png",
+      "source_sha256": "4b035003f1fd10f56d3a6d831d8da1d7b4f471a1aa615fd9affa469b32ffa895",
+      "source_git_blob_sha": "27e459e02b7fa8b19be985985d29ea65ac7fd206",
+      "records": [
+        {
+          "name": "카라카",
+          "id": "220",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "카라카",
+          "id": "통합269",
+          "group": "FUG 및 협력",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "00523866a1d6eb6c65b6274dab5fd64cbfe0e9eea66c72efd29ab345a53f9767",
+      "crop_git_blob_sha": "376afea2002fb348b5a4a5627fb5585e3bbae11e",
+      "crop_path": "crops/b6cb673e51f1cc2236175326.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/221.webp",
+      "source_sha256": "eab6ed8fc5d8ff317e6541c317a50207081c64ae7305001efad124a51f982a7a",
+      "source_git_blob_sha": "fee02076be487aee7c5dc32b25eb87f76bc6cb86",
+      "records": [
+        {
+          "name": "베이로드 야마",
+          "id": "221",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "베이로드 야마",
+          "id": "통합270",
+          "group": "FUG 및 협력",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "a82eac9dffaffa179e8bb5c3389955a75bc4b12afe024ba6b11651f5a7125f06",
+      "crop_git_blob_sha": "e361c6445ae9680f8c818ea66929b57b4a327760",
+      "crop_path": "crops/ffd43c68702be638ab9e70d7.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/225.png",
+      "source_sha256": "00311aa3ed44ff3481759e4eccc92249e59de82013cd4b1042660a6059c0c585",
+      "source_git_blob_sha": "58f9e951f685ea5653ab9e67a12440aac38615ac",
+      "records": [
+        {
+          "name": "하진성",
+          "id": "225",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "하진성",
+          "id": "통합274",
+          "group": "FUG 및 협력",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "76f6a45b58ae6bfa9ec4e08230cce74d0253b2703a4cde9a5e4c695aaadcb4e3",
+      "crop_git_blob_sha": "487732dfed31b45fcbdf92f54a596684f0b10812",
+      "crop_path": "crops/c8ebf509986003cde87dc28e.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/226.png",
+      "source_sha256": "8533b0970edcb4246b4775d7edb8d865472224dcf97c9fde60e120fb90ba1df6",
+      "source_git_blob_sha": "f27aad2c379a00ea0d6a6c62a5b04465152f29f6",
+      "records": [
+        {
+          "name": "유한성",
+          "id": "226",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "유한성",
+          "id": "통합275",
+          "group": "FUG 및 협력",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "65db9fcd5db5f72b3f01a3b83e17deec34f662d58541b7d5d4e20186bf781464",
+      "crop_git_blob_sha": "cf2224201842de65ef12eae74fde9ff8ba247bdb",
+      "crop_path": "crops/d6ec60e5be4a256179b29fb4.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/227.png",
+      "source_sha256": "e60777235d951b56fe85caf8418ab38acae789fa5bd6f0c7a604c877778cb639",
+      "source_git_blob_sha": "5c156110c7aeb99d4eae404766b745502f627295",
+      "records": [
+        {
+          "name": "아우구스구스",
+          "id": "227",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "아우구스구스",
+          "id": "통합276",
+          "group": "FUG 및 협력",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "58cfe6c1c95fec6d4619b85b5c3a44a5462db02612b4056d0a32c3b8a36ef287",
+      "crop_git_blob_sha": "557e147a13d48cac0b5b591127930b9b39e86220",
+      "crop_path": "crops/af6ddfa71584f1e5da60bc7f.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/238.png",
+      "source_sha256": "93ec9c227904fd41be68d51ff9747afef2f407906c82ef15ac2e54b60e912e7a",
+      "source_git_blob_sha": "c960d27df51e1e68733b5234c3440efc7d083761",
+      "records": [
+        {
+          "name": "시아시아",
+          "id": "238",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "시아시아",
+          "id": "통합284",
+          "group": "FUG 및 협력",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "7f0d264b8851a0f17a510dc1da13bb2b8973d5401625addefb6cdb1d802a3623",
+      "crop_git_blob_sha": "1425fbbbd1bf317676dfb984ae84b6c81003c6b8",
+      "crop_path": "crops/934ba4cb76123cf8ed07d5a9.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/240.png",
+      "source_sha256": "285b4e082d46c1b8a78a8d804b36424ef06cac279a3fe6994b18cf6eb8cdbacb",
+      "source_git_blob_sha": "19af37608e0b2e4dde41b78de429aa277c88859a",
+      "records": [
+        {
+          "name": "미카엘",
+          "id": "240",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "미카엘",
+          "id": "통합286",
+          "group": "FUG 및 협력",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "f6e0040b3cd330307fa3601d55002c392640fd5f1016a5d06b688ab7bcce958a",
+      "crop_git_blob_sha": "918d21cf14343e7ca1f9e10860902badedbbd02c",
+      "crop_path": "crops/0676c926c29b584e71f732bd.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/241.png",
+      "source_sha256": "19944265e7bff10aa789c238fcd8f4b98631ca3bfc01fc3488e39a73daa6ebff",
+      "source_git_blob_sha": "b309ecefa6b22279ab08869de3ffe01b728c1b9c",
+      "records": [
+        {
+          "name": "리플레조",
+          "id": "241",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "리플레조",
+          "id": "통합287",
+          "group": "FUG 및 협력",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "2bc6b43925a9b6a48ce5da622d0b73e902b45d46cd8d2174057bdcccff35445e",
+      "crop_git_blob_sha": "92ee197d2dcab0a563f700adc485986d576c72bc",
+      "crop_path": "crops/3f91d447d59889f1f3dc03f9.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "cdn/242.png",
+      "source_sha256": "f186aa700b742c5c37f29220732d8bf53942d1337c149ffb2e1f993d8bcdbf2e",
+      "source_git_blob_sha": "05263a58b34e035c7d96a45b421bf7d9a0f50091",
+      "records": [
+        {
+          "name": "바르가브",
+          "id": "242",
+          "group": "",
+          "source_status": "legacy_name_hash_match_check_variant"
+        },
+        {
+          "name": "바르가브",
+          "id": "통합288",
+          "group": "FUG 및 협력",
+          "source_status": "legacy"
+        }
+      ],
+      "crop_sha256": "529a67444c31ebf1bb58ab3046599a20cd7b975354c280467719659ccec97290",
+      "crop_git_blob_sha": "45a836ad93923b8806580ec84d06afdfbe92c27b",
+      "crop_path": "crops/e9d1ca8bad744ca5185c0349.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "images/Jotaro_SC_Key_Visual_Render.png",
+      "source_sha256": "152053bb5387b13318fa8c87ecc11b47e51f3843f316459f658db48e7a6b23ee",
+      "source_git_blob_sha": "1fbb37562779297a88614fb995fce2ac6ec46a3a",
+      "records": [
+        {
+          "name": "쿠죠 죠타로",
+          "id": "",
+          "group": "죠죠의 기묘한 모험",
+          "source_status": "documented_approved_original"
+        }
+      ],
+      "crop_sha256": "f02d00ee54543cdab7284513f186c3f107bd0848062aa9c1c5a6a331fb22cee0",
+      "crop_git_blob_sha": "8e19df8c77bf22ab1858b70b7b3ba56110243fee",
+      "crop_path": "crops/f5639370bcf6b049422627c3.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/imported/044_d954fa7803.png",
+      "source_sha256": "d954fa7803ab0850f6c8c363d8d679575ac79551bc2f2637f05fde76f33d8662",
+      "source_git_blob_sha": "415e17d924ef8c1389455748f6627fb89d8212c8",
+      "records": [
+        {
+          "name": "크랜스",
+          "id": "통합064",
+          "group": "노블레스 유니온",
+          "source_status": "legacy_csv"
+        },
+        {
+          "name": "크랜스",
+          "id": "44",
+          "group": "노블레스 유니온",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "d7c0a32a8e40ba2e1c60d2589fd148168ddad13df8dfd6a45d60bb078854b7c2",
+      "crop_git_blob_sha": "18041076e2db076c2e2690087125efe92f711ad4",
+      "crop_path": "crops/eaf47c824820cc29d88a3e84.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/imported/045_224facbbfc.png",
+      "source_sha256": "224facbbfc1a6c77312fcf53566b69752bf76f1dad9d11ddc45a7a05c3df1d33",
+      "source_git_blob_sha": "95b47b7813126f427371e6777188c760f755712a",
+      "records": [
+        {
+          "name": "샤크",
+          "id": "통합068",
+          "group": "노블레스 유니온",
+          "source_status": "legacy_csv"
+        },
+        {
+          "name": "샤크",
+          "id": "45",
+          "group": "노블레스 유니온",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "3af3ea1a57599260f339ba24153d1f1f52498a5a6a1a08309bb9ea53cc8e0823",
+      "crop_git_blob_sha": "9964da746b93c79f2d73e4082ab9f11b82e1664c",
+      "crop_path": "crops/fcc8da1b2a13fceef317578f.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/imported/046_371850d749.png",
+      "source_sha256": "371850d749a7dbcbd1093d828687c3794dc88241a49f4b9d94693878711d8828",
+      "source_git_blob_sha": "3dc8a4853ea19abd65da08c36d9fc87d366ef6de",
+      "records": [
+        {
+          "name": "해머",
+          "id": "통합071",
+          "group": "노블레스 유니온",
+          "source_status": "legacy_csv"
+        },
+        {
+          "name": "해머",
+          "id": "46",
+          "group": "노블레스 유니온",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "d02684526e3b4ceadbf17b7bb8b72f7a057928a17506c65cbfd674fb88537451",
+      "crop_git_blob_sha": "2480384a59fdd3995cb4b944f3cba8e730668081",
+      "crop_path": "crops/47d3761cc28e755e0f3ecf0d.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/imported/106_5d5e03d93f.png",
+      "source_sha256": "5d5e03d93f82be100f7990054cf1a5bd1b2cfa46bda13647bded13b4bbe44227",
+      "source_git_blob_sha": "d5de04b1994ee023fd16ea8540cc7ecd8e6ae9dd",
+      "records": [
+        {
+          "name": "토마스 안드레",
+          "id": "106",
+          "group": "나 혼자만 레벨업",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "3d69d7ccdeab9e5cfa62aea04802fc77b535bb7c9f85e7f132160aa27f1add8d",
+      "crop_git_blob_sha": "c4c3904d91e7c81c454b14c1b3a0ce87671eaf18",
+      "crop_path": "crops/90322f89b6a416cf584a308c.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/imported/111_0a15c973b6.jpg",
+      "source_sha256": "0a15c973b61b33ba539864dda193f2f764718f62838c23ee7797ee6a64a79128",
+      "source_git_blob_sha": "2b78e35445535f48cc210fd621a94b155ebb79b3",
+      "records": [
+        {
+          "name": "안타레스",
+          "id": "통합238",
+          "group": "나 혼자만 레벨업",
+          "source_status": "legacy_csv"
+        },
+        {
+          "name": "안타레스",
+          "id": "111",
+          "group": "나 혼자만 레벨업",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "a7b426a33cafc4ccb39e9e803ec493a52fa00cdf3e41ea0f7e239f12f3ea08ba",
+      "crop_git_blob_sha": "6a862ee126f84152c7d86d017a9b527b87edcb49",
+      "crop_path": "crops/59448eac691376dd6f592ced.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/imported/136_b0771e4be5.jpg",
+      "source_sha256": "b0771e4be5991723cb26a7915dd1e5d0bf6aa58003c4c6b1ca3cb7b7e3b56af8",
+      "source_git_blob_sha": "86e5ca2135953dbf8f195d0e75dd9f60c786ff3d",
+      "records": [
+        {
+          "name": "피아로",
+          "id": "136",
+          "group": "템빨",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "e234048141e3a7b5924aba719e3f7a28dda5583abe60ea9b2a8d78802c9b6bf4",
+      "crop_git_blob_sha": "307e5ac76371ced7e58aaac1292f4d67f930bd00",
+      "crop_path": "crops/0032bc1bdf0feb1715e4198a.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/wiki/004_fb902f8adc.webp",
+      "source_sha256": "fb902f8adc4e9b3d1cc4a1d596ffd29d0783c4f4fc27e6effa0f72e31373b2ac",
+      "source_git_blob_sha": "fc0d430943d6f4bc843fef231a2ad803924658d4",
+      "records": [
+        {
+          "name": "시온 자일",
+          "id": "4",
+          "group": "나이트런 기사단",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "b971e5bcdd02818bf213d05da6b45955c4317f9b68ac00beacd483700041d490",
+      "crop_git_blob_sha": "3ec5750dfdaae7b608198d1c2f5f646616b90f3f",
+      "crop_path": "crops/29aa41055c2c7fa9df30d2ec.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/wiki/009_1c4054b4ee.webp",
+      "source_sha256": "1c4054b4eeb4dc4960ff52c4a5691f055ff22baf9142153112fbdcf2c421114a",
+      "source_git_blob_sha": "58afa528d94dd4bebea34357c6fa4af178c5716d",
+      "records": [
+        {
+          "name": "다니엘 레온하르트",
+          "id": "9",
+          "group": "나이트런 기사단",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "4a814e3396705baefcca94b857ec025074a46009d436bd1c68cbb8405e2a12f9",
+      "crop_git_blob_sha": "4a8c97133fc20553839485cf5e20bd0de92a76cb",
+      "crop_path": "crops/7a0588819f85032fc1729346.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/wiki/018_3bc86228e9.webp",
+      "source_sha256": "3bc86228e93ec3e7c363ffab441cd7b494fb4a58e2a37291176bd4cd4596f81a",
+      "source_git_blob_sha": "7bd44d8503234c02b9270ab4cc49c3ebd369e06a",
+      "records": [
+        {
+          "name": "페이저 레온하르트",
+          "id": "18",
+          "group": "나이트런 기사단",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "01a2637dc2cf7cc288da4f44c89f6ba5f661d3eb65609fd9321d11c98d33c74a",
+      "crop_git_blob_sha": "382357b65c3eaf59b9b3066fcd6bbccc2bfc1d8c",
+      "crop_path": "crops/08b5f20efab5956080a58eda.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/wiki/041_08a47ca67e.webp",
+      "source_sha256": "08a47ca67e8336291583aad5c67276c20c32fa6985367beddd6a1d08c6883d02",
+      "source_git_blob_sha": "cb8f1dce331b8ba8bf3de69b41e4fb763a4c1eb6",
+      "records": [
+        {
+          "name": "마리",
+          "id": "통합067",
+          "group": "노블레스 유니온",
+          "source_status": "legacy_csv"
+        },
+        {
+          "name": "마리",
+          "id": "41",
+          "group": "노블레스 유니온",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "6c4eca757fab862de643a61e90d7e41162b767ccd0f70d5dc2eb5fcd55f1a445",
+      "crop_git_blob_sha": "91a3c57728c552fa01b64b746e0319431d842d7d",
+      "crop_path": "crops/15fe3b239393c179267508ed.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/wiki/052_572cf105df.webp",
+      "source_sha256": "572cf105df77757ef9131694e9bbb98d9c7d5dd2d7acdfaf907b7c07c2fcfed8",
+      "source_git_blob_sha": "6bd18d1d6f30e7b2e579a3ace3933a099df763f5",
+      "records": [
+        {
+          "name": "풀문",
+          "id": "통합195",
+          "group": "히어로 클랜",
+          "source_status": "legacy_csv"
+        },
+        {
+          "name": "풀문",
+          "id": "52",
+          "group": "히어로 킬러 클랜",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "5c042f2fe0cabe36dee07a8117da9dde6e1f404540bf9fee676d877865fac6a1",
+      "crop_git_blob_sha": "da9b1f34d84dbc0f0f7d3960daba20260be445db",
+      "crop_path": "crops/7c3c5e430d71de9bd6f4a939.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/wiki/075_b2d12e2c7c.webp",
+      "source_sha256": "b2d12e2c7cfe6bea2f2b192955cdd8fcb421622e2831fee213b82ac95d9ab47b",
+      "source_git_blob_sha": "c6dac7df3ae691860d09b7b41b3821b7fed0fa4e",
+      "records": [
+        {
+          "name": "이너스",
+          "id": "통합090",
+          "group": "프레임",
+          "source_status": "legacy_csv"
+        },
+        {
+          "name": "이너스",
+          "id": "75",
+          "group": "일렉시드 프레임",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "111daa3ca6236c958345c93f08b7ee6da23616429803c0803b1abab9d9acf127",
+      "crop_git_blob_sha": "cf3f81d132dd226b49425dfc3a4556444d50c0e6",
+      "crop_path": "crops/77b1716e4af5b654770f0bb2.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/wiki/101_97c8906e65.webp",
+      "source_sha256": "97c8906e655f21a5e90980a4cff616c75e41185dd2e5d228b84d94d521e16db4",
+      "source_git_blob_sha": "27a7c4757f5ce7f8d34adcdaf3906b55ee81a613",
+      "records": [
+        {
+          "name": "장하영",
+          "id": "101",
+          "group": "전지적 독자 시점",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "5f828e22c25969534277b22e2c50b29c4b78a5f14cbaca70b8b579fbf0d46b0c",
+      "crop_git_blob_sha": "a4fae70f0b7d1f98b8c014ab447bc1ededc0d7fe",
+      "crop_path": "crops/639c183a32d9ff9bee0a5628.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/wiki/107_1247c10fe4.webp",
+      "source_sha256": "1247c10fe4451bae1b66a3fd3538297a98429394403e420b09587eb80fb98f4c",
+      "source_git_blob_sha": "a6ae71fef8ef8e1985dcbfbf8833116a85270c0b",
+      "records": [
+        {
+          "name": "류즈캉",
+          "id": "107",
+          "group": "나 혼자만 레벨업",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "ff4fd6ddc124d3d8d3f55ee9baabd4c4cdee3e0c5b46389dd78afdbf96c4b95c",
+      "crop_git_blob_sha": "9ff5bd8e3669e74219106f9a0aaeade9e3b0a739",
+      "crop_path": "crops/d310dd6f61cc3a5077e524c0.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/wiki/112_a6e05e1d8e.webp",
+      "source_sha256": "a6e05e1d8e2c89bdc754074c03cc6ebd12bf577f40eb330bd788ad564b6f1c3f",
+      "source_git_blob_sha": "b69a86f160f0012b2fdf1fbbbc6a6bb111a2770e",
+      "records": [
+        {
+          "name": "레기아",
+          "id": "통합239",
+          "group": "나 혼자만 레벨업",
+          "source_status": "legacy_csv"
+        },
+        {
+          "name": "레기아",
+          "id": "112",
+          "group": "나 혼자만 레벨업",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "7db649314642f3a34ddb8a7cd4bedac6ab164bca202406395901c37c55bbd3ee",
+      "crop_git_blob_sha": "395b3599ced9b8acc2b659beddbfd76d8f54082a",
+      "crop_path": "crops/8ce56155d10edbae48e85741.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/wiki/127_8dc8d382ad.webp",
+      "source_sha256": "8dc8d382ad9ce858fa88c2302f8bf1b5a7641e852b74d97c35bba18007172b85",
+      "source_git_blob_sha": "1a3fc8729a91acfc31202a7f51e753f4ddcbc692",
+      "records": [
+        {
+          "name": "진가령",
+          "id": "127",
+          "group": "고수",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "3b43d5c7ec6bf65999c83149b68615bc1a42b84dac136d67d24c2d937a458a44",
+      "crop_git_blob_sha": "a489d16b69e0de76fb34eef3f306e875ad1cd6f5",
+      "crop_path": "crops/7b6bb064a9060d995d3a9c27.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    },
+    {
+      "source_path": "new-149/assets/wiki/128_e596e2dbd2.webp",
+      "source_sha256": "e596e2dbd2aa9a9edc0edcf339c47ac00dfb96786c4f62736156f25f478b5446",
+      "source_git_blob_sha": "14f804b82fee2af6e26e9eda68860e8d3f83b517",
+      "records": [
+        {
+          "name": "파천신군",
+          "id": "128",
+          "group": "고수",
+          "source_status": "확보"
+        }
+      ],
+      "crop_sha256": "dc3952d6404d2d0c7d6612e701ad4db2831dac194a74ff701db2b26a5da9d120",
+      "crop_git_blob_sha": "be5c305033b3505723d4373539f40f2f95134cb3",
+      "crop_path": "crops/bafeec77775c4e6e6ccb3e98.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true
+    }
+  ]
+}
