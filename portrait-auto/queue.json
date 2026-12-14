@@ -44,111 +44,125 @@
     "name": "하카리 킨지",
     "title": "Kinji Hakari",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/",
+    "variant": "verify adopted version",
+    "official_alt": "秤金次"
   },
   {
     "id": "JJK261215-08",
     "name": "호시 키라라",
     "title": "Kirara Hoshi",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/",
+    "variant": "verify adopted version",
+    "official_alt": "星綺羅羅"
   },
   {
     "id": "JJK261215-09",
     "name": "가쿠간지 요시노부",
     "title": "Yoshinobu Gakuganji",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/category2.php",
+    "variant": "verify adopted version",
+    "official_alt": "楽巌寺嘉伸"
   },
   {
     "id": "JJK261215-10",
     "name": "이오리 우타히메",
     "title": "Utahime Iori",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/category2.php",
+    "variant": "verify adopted version",
+    "official_alt": "庵歌姫"
   },
   {
     "id": "JJK261215-11",
     "name": "토도 아오이",
     "title": "Aoi Todo",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/category2.php",
+    "variant": "verify adopted version",
+    "official_alt": "東堂葵"
   },
   {
     "id": "JJK261215-12",
     "name": "카모 노리토시",
     "title": "Noritoshi Kamo",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/category2.php",
+    "variant": "verify adopted version",
+    "official_alt": "加茂憲紀"
   },
   {
     "id": "JJK261215-13",
     "name": "메카마루",
     "title": "Kokichi Muta",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "mechanical puppet preferred; verify separately"
+    "official": "https://jujutsukaisen.jp/character/category2.php",
+    "variant": "mechanical puppet preferred; verify separately",
+    "official_alt": "究極メカ丸"
   },
   {
     "id": "JJK261215-14",
     "name": "미와 카스미",
     "title": "Kasumi Miwa",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/category2.php",
+    "variant": "verify adopted version",
+    "official_alt": "三輪霞"
   },
   {
     "id": "JJK261215-15",
     "name": "젠인 마이",
     "title": "Mai Zenin",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/category2.php",
+    "variant": "verify adopted version",
+    "official_alt": "禪院真依"
   },
   {
     "id": "JJK261215-16",
     "name": "니시미야 모모",
     "title": "Momo Nishimiya",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/category2.php",
+    "variant": "verify adopted version",
+    "official_alt": "西宮桃"
   },
   {
     "id": "JJK261215-17",
     "name": "츠쿠모 유키",
     "title": "Yuki Tsukumo",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/category3.php",
+    "variant": "verify adopted version",
+    "official_alt": "九十九由基"
   },
   {
     "id": "JJK261215-18",
     "name": "메이메이",
     "title": "Mei Mei",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/category3.php",
+    "variant": "verify adopted version",
+    "official_alt": "冥冥"
   },
   {
     "id": "JJK261215-19",
     "name": "우이우이",
     "title": "Ui Ui",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/category3.php",
+    "variant": "verify adopted version",
+    "official_alt": "憂憂"
   },
   {
     "id": "JJK261215-20",
     "name": "이노 타쿠마",
     "title": "Takuma Ino",
     "wiki": "jujutsu-kaisen",
-    "official": "",
-    "variant": "verify adopted version"
+    "official": "https://jujutsukaisen.jp/character/category3.php",
+    "variant": "verify adopted version",
+    "official_alt": "猪野琢真"
   }
 ]

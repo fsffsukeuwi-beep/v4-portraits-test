@@ -37,12 +37,15 @@ def get_candidates(rec):
             body,source=get(url)
             soup=BeautifulSoup(body,"html.parser")
             selectors=(
-                ["main img","[class*='chara'] img","[class*='character'] img"] if typ=="official" else
+                (["img[alt]"] if rec.get("official_alt") else ["main img","[class*='chara'] img","[class*='character'] img"]) if typ=="official" else
                 ["aside.portable-infobox figure a.image","aside.portable-infobox figure img","aside.portable-infobox img.pi-image-thumbnail"]
             )
             seen=set()
             for selector in selectors:
                 for tag in soup.select(selector):
+                    if typ=="official" and rec.get("official_alt"):
+                        norm=lambda s: re.sub(r"\s+","",s).replace("禅","禪")
+                        if norm(tag.get("alt","")) != norm(rec["official_alt"]): continue
                     val=tag.get("href") if tag.name=="a" else tag.get("data-src") or tag.get("src")
                     if not val or val.startswith("data:"): continue
                     image_url=urljoin(source,val)
