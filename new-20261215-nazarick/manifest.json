@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "scope": "five approved face crops; original sheets retained outside the portrait registry",
+  "items": [
+    {
+      "id": "NAZ261215-01",
+      "name": "유리 알파",
+      "group": "나자릭·플레아데스 / 오버로드",
+      "path": "new-20261215-nazarick/NAZ261215-01.png",
+      "git_blob_sha": "42b33f1cacbed5971dfda09b6f299d9ac238651f",
+      "source_sha256": "6e1e8735b7341526c090abadd423893bc0804b2f1c76f4d5824f498a0a59c8ec",
+      "source": "user_supplied_anime_character_sheet",
+      "width": 480,
+      "height": 580,
+      "processing": "front face and shoulders crop, resampled; no AI regeneration",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-nazarick/NAZ261215-01.png"
+    },
+    {
+      "id": "NAZ261215-02",
+      "name": "루푸스레기나 베타",
+      "group": "나자릭·플레아데스 / 오버로드",
+      "path": "new-20261215-nazarick/NAZ261215-02.png",
+      "git_blob_sha": "637fecd325494c7ce85fd8c8954b7ef27106d581",
+      "source_sha256": "18698f6898ba35a7c83f5b979db5885aa1017cac88eacfa97efb5d6af8beaabc",
+      "source": "user_supplied_anime_character_sheet",
+      "width": 480,
+      "height": 580,
+      "processing": "front face and shoulders crop, resampled; no AI regeneration",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-nazarick/NAZ261215-02.png"
+    },
+    {
+      "id": "NAZ261215-03",
+      "name": "나베랄 감마",
+      "group": "나자릭·플레아데스 / 오버로드",
+      "path": "new-20261215-nazarick/NAZ261215-03.png",
+      "git_blob_sha": "611d50cce29403f834bc1f79f071ef3b776302fb",
+      "source_sha256": "e4630630b8ed7c8090fcc63d0b8aa7eb5ba105fbfaee90755b3ffa24801b478d",
+      "source": "user_supplied_anime_character_sheet",
+      "width": 480,
+      "height": 580,
+      "processing": "front face and shoulders crop, resampled; no AI regeneration",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-nazarick/NAZ261215-03.png"
+    },
+    {
+      "id": "NAZ261215-04",
+      "name": "시즈 델타",
+      "group": "나자릭·플레아데스 / 오버로드",
+      "path": "new-20261215-nazarick/NAZ261215-04.png",
+      "git_blob_sha": "f8e44f2123ad86b398a677c96c4b58dc000d8963",
+      "source_sha256": "8bd20761567b2c325b3e97e81a19917a799bb193252c9ddafbe5ccbef1c83402",
+      "source": "user_supplied_anime_character_sheet",
+      "width": 480,
+      "height": 580,
+      "processing": "front face and shoulders crop, resampled; no AI regeneration",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-nazarick/NAZ261215-04.png"
+    },
+    {
+      "id": "NAZ261215-05",
+      "name": "솔루션 엡실론",
+      "group": "나자릭·플레아데스 / 오버로드",
+      "path": "new-20261215-nazarick/NAZ261215-05.png",
+      "git_blob_sha": "fc36f6ad1d1a42d365120928405501350d961eb4",
+      "source_sha256": "aa9f47825b317e846c6c65913959fa7140e96016a684899b69bcf8658d3936dd",
+      "source": "user_supplied_anime_character_sheet",
+      "width": 480,
+      "height": 580,
+      "processing": "front face and shoulders crop, resampled; no AI regeneration",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-nazarick/NAZ261215-05.png"
+    }
+  ]
+}
