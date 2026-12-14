@@ -9,7 +9,8 @@
     "Use existing recorded URL where applicable, otherwise construct from verified path only following approved display method. Main branch may exceed CDN package limit; do not claim live render. Other paths are inventory only.",
     "Path aliases use identical Git blobs, not new approvals; alternative and historical paths cannot replace current approved originals. Separate branches and US delivery-branch audit are indexed separately. Never infer identity from a matching name alone, especially across works. Live CDN checks apply to the individual portraits verified.",
     "2026-12-11 incremental Phantom Blood supplement: two user-supplied original images; stats incremented only for these entries, tree_commit remains original full-audit baseline.",
-    "2026-12-15 incremental Nazarick five user-supplied anime-sheet face crops; previous audited baseline retained, new blobs matched to local files; live CDN display not yet verified."
+    "2026-12-15 incremental Nazarick five user-supplied anime-sheet face crops; previous audited baseline retained, new blobs matched to local files; live CDN display not yet verified.",
+    "2026-12-15 Nazarick supplemental three user-supplied original portraits; nonhuman full silhouettes preserved; CDN display not yet verified."
   ],
   "columns": [
     "source",
@@ -23,13 +24,13 @@
     "recorded_url"
   ],
   "stats": {
-    "records": 1120,
-    "present": 1052,
+    "records": 1123,
+    "present": 1055,
     "unlinked": 68,
     "not_on_main": 0,
     "hash_conflict": 0,
-    "image_files": 1057,
-    "distinct_indexed_paths": 814,
+    "image_files": 1060,
+    "distinct_indexed_paths": 817,
     "other_image_paths": 0,
     "aliases": 243,
     "classified_alternatives": 32,
@@ -12356,6 +12357,39 @@
       "user_supplied_original_art_face_crop_approved",
       "present",
       "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-nazarick/NAZ261215-05.png"
+    ],
+    [
+      "new-20261215-nazarick/manifest.json",
+      "NAZ261215-06",
+      "엔토마 바실리사 제타",
+      "나자릭·플레아데스 / 오버로드",
+      "new-20261215-nazarick/NAZ261215-06.png",
+      "9ab498fb671f81321bfbfa614ad420a9beeff4b0",
+      "user_supplied_original_art_crop_or_contain_approved",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-nazarick/NAZ261215-06.png"
+    ],
+    [
+      "new-20261215-nazarick/manifest.json",
+      "NAZ261215-08",
+      "뉴로니스트 페인킬",
+      "나자릭 제5계층 / 오버로드",
+      "new-20261215-nazarick/NAZ261215-08.png",
+      "dc8c06010bb892e70c40f3f1ff4157c356779fdb",
+      "user_supplied_original_art_crop_or_contain_approved",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-nazarick/NAZ261215-08.png"
+    ],
+    [
+      "new-20261215-nazarick/manifest.json",
+      "NAZ261215-09",
+      "분노의 마장",
+      "나자릭 제7계층 / 오버로드",
+      "new-20261215-nazarick/NAZ261215-09.png",
+      "9f321078bde5f671b78782cae13a4b45fa2dfddc",
+      "user_supplied_original_art_crop_or_contain_approved",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-nazarick/NAZ261215-09.png"
     ]
   ],
   "other_image_paths": [],
