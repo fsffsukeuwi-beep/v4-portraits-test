@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "tree_commit": "26bc39449f79dae328f529b299dc9bb4225d46cb",
+  "tree_commit": "94347fbb618f7e18172f9ce57cf03d788ee53e91",
   "scope": "Unified lookup over existing public repository records and blob paths. Not an active roster or automatic portrait approval.",
   "rules": [
     "Use exact name plus work/group and current canon. Do not assume numeric ID equals CDN path. Preserve source status and variants. Multiple matches require disambiguation.",
@@ -25,13 +25,13 @@
     "recorded_url"
   ],
   "stats": {
-    "records": 1154,
-    "present": 1086,
+    "records": 1156,
+    "present": 1088,
     "unlinked": 68,
     "not_on_main": 0,
     "hash_conflict": 0,
-    "image_files": 1091,
-    "distinct_indexed_paths": 848,
+    "image_files": 1093,
+    "distinct_indexed_paths": 850,
     "other_image_paths": 0,
     "aliases": 243,
     "classified_alternatives": 32,
@@ -12732,6 +12732,28 @@
       "official_original_single_fullbody_visual_reviewed",
       "present",
       "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@main/new-20261215-jjk-auto/JJK261215-20.png"
+    ],
+    [
+      "recovered_2026-12-04_approved",
+      "D261204-01",
+      "엔야 가일",
+      "DIO 일당 / 죠죠 3부",
+      "new-20261216-jojo-recovered/D261204-01-Enya.webp",
+      "634244f2987f64131fbeb3e1cfdfb501966c75da",
+      "canon_approved_existing_portrait_face_crop",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@94347fbb618f7e18172f9ce57cf03d788ee53e91/new-20261216-jojo-recovered/D261204-01-Enya.webp"
+    ],
+    [
+      "recovered_2026-12-04_approved",
+      "D261204-05",
+      "타커스",
+      "DIO 일당 / 죠죠 1부",
+      "new-20261216-jojo-recovered/D261204-05-Tarkus.webp",
+      "26784a43fb41b44cf747298fef37f9b09e5bd1de",
+      "canon_approved_existing_portrait_face_crop",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@94347fbb618f7e18172f9ce57cf03d788ee53e91/new-20261216-jojo-recovered/D261204-05-Tarkus.webp"
     ]
   ],
   "other_image_paths": [],
@@ -17913,5 +17935,6 @@
       "same_as_main": true,
       "previous_cdn_verified": true
     }
-  ]
+  ],
+  "recovery_note_20261216": "D261204-01 Enya and D261204-05 Tarkus: original approved anime images recovered from 2026-12-04 17-file set; face-focused derivative re-encoded as WebP for 120x145 cards; original bytes preserved separately in personal Library. CDN pinned to verified publishing commit. Device display not yet independently tested."
 }
