@@ -10,7 +10,8 @@
     "Path aliases use identical Git blobs, not new approvals; alternative and historical paths cannot replace current approved originals. Separate branches and US delivery-branch audit are indexed separately. Never infer identity from a matching name alone, especially across works. Live CDN checks apply to the individual portraits verified.",
     "2026-12-11 incremental Phantom Blood supplement: two user-supplied original images; stats incremented only for these entries, tree_commit remains original full-audit baseline.",
     "2026-12-15 incremental Nazarick five user-supplied anime-sheet face crops; previous audited baseline retained, new blobs matched to local files; live CDN display not yet verified.",
-    "2026-12-15 Nazarick supplemental three user-supplied original portraits; nonhuman full silhouettes preserved; CDN display not yet verified."
+    "2026-12-15 Nazarick supplemental three user-supplied original portraits; nonhuman full silhouettes preserved; CDN display not yet verified.",
+    "2026-12-15 LDO 13 user-supplied original JPEGs: exact commit and blob verified, separate delivery branch; reserve Rea excluded from active portrait index. Use documented URL and current canon; HTTP/Android unverified."
   ],
   "columns": [
     "source",
@@ -35,7 +36,7 @@
     "aliases": 243,
     "classified_alternatives": 32,
     "exceptions": 11,
-    "branch_records": 42
+    "branch_records": 55
   },
   "rows": [
     [
@@ -16439,6 +16440,162 @@
       "path": "V4_Terumi.webp",
       "sha": "a929f8517dd0580b16e1f8d6dc96354afc7752b6",
       "status": "stored_branch_original_check_latest_approval_and_roster"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-01",
+      "name": "라인하르트 하이드리히",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-01.jpeg",
+      "sha": "1a5f638a12ae5bceab4182ab6a211aabf5837201",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-01.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-02",
+      "name": "투발카인",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-02.jpeg",
+      "sha": "ce334ede1aff54ebe1bea4bb45a154303c69dbd7",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-02.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-03",
+      "name": "발레리아 트리파",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-03.jpeg",
+      "sha": "63654d2329002cf856b259fc84fc2791ff76d139",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-03.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-04",
+      "name": "빌헬름 에렌부르그",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-04.jpeg",
+      "sha": "631617332295b2a4ea2012e1d7438b9df4e18c6e",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-04.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-05",
+      "name": "사쿠라이 케이",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-05.jpeg",
+      "sha": "a8f523c0ea5daebb40a9233e63735c7b38a1139b",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-05.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-06",
+      "name": "이자크",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-06.jpeg",
+      "sha": "ad5695daafadf896c3e5815e7c6ea3076e218c5e",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-06.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-07",
+      "name": "괴츠 폰 베를리힝엔",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-07.jpeg",
+      "sha": "901a0430fbe1df4fc53fd3b270db9728dfcccb74",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-07.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-08",
+      "name": "루살카 슈베게린",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-08.jpeg",
+      "sha": "aabc6c246d1de8442397ea1085022d310c3b55f4",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-08.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-09",
+      "name": "엘레오노레 폰 비텐부르크",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-09.jpeg",
+      "sha": "a8625e95709e52bc03ae2cd5e509e2d4bd747644",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-09.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-10",
+      "name": "로트 슈피네",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-10.jpeg",
+      "sha": "2e45705d099e791f3917d19f9b1e6efb00ce7966",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-10.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-11",
+      "name": "리자 브렌너",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-11.jpeg",
+      "sha": "e443ff51dcc63707d4dd80f46b877ea72428d2fa",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-11.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-12",
+      "name": "볼프강 슈라이버",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-12.jpeg",
+      "sha": "d9ff9e679a83a0aa0b882f127e5a977a80c4f8d6",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-12.jpeg"
+    },
+    {
+      "ref": "ldo-portraits-20261215",
+      "commit": "d24ffa876a968051ddbdd294addc9955e54c4e9a",
+      "id": "LDO261215-13",
+      "name": "메르쿠리우스",
+      "group": "성창 13기사단 / Dies irae",
+      "path": "ldo-originals/LDO261215-13.jpeg",
+      "sha": "f44766c87fcfd2d5b66a8827fb071f7fa0165c3c",
+      "sha_matches": true,
+      "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-13.jpeg"
     }
   ],
   "us146_branch_audit": [
