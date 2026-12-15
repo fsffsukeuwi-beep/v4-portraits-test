@@ -3,12 +3,13 @@
   "scope": "Display overlay only; use only when current canon already selects the matching original path and blob. Never activates excluded characters or replaces another variant. Original lookup unchanged.",
   "source_jobs": [
     49323648272,
-    49348985883
+    49348985883,
+    "2026-12-16 original archive recovery"
   ],
-  "reviewed_total": 833,
-  "candidates": 478,
-  "visually_accepted": 263,
-  "source_verified_selected": 234,
+  "reviewed_total": 835,
+  "candidates": 480,
+  "visually_accepted": 265,
+  "source_verified_selected": 236,
   "unchanged": 599,
   "rows": [
     {
@@ -6142,6 +6143,56 @@
       "delivery_branch": "portrait-crops-20261215-b",
       "delivery_commit": "93ec402dbdb719190c60a702c32bff0daa1775f3",
       "display_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@93ec402dbdb719190c60a702c32bff0daa1775f3/crops/fabf12c7b8c2ddb2a31ac270.png"
+    },
+    {
+      "source_path": "new-20261216-jojo-recovered/original/D261204-01.png",
+      "source_sha256": "1e652e2b3fa5fb0fcafaefb44d921713ae777a9bdb5fe0a97c27c301a3f4ba2e",
+      "source_git_blob_sha": "97ac33153bb332bd6fbe5fb2a0198e2e17994f71",
+      "records": [
+        {
+          "name": "엔야 가일",
+          "id": "D261204-01",
+          "group": "DIO 일당",
+          "source_status": "canon_approved_recovered_original"
+        }
+      ],
+      "crop_sha256": "c6ea2b6162a36cfad4e05fb142f6ea6d469f9e2065964c2a57a1d5f4d3f515b9",
+      "crop_git_blob_sha": "daf5f5d062b01dfc0ede96cbbde4bbd52c71f71a",
+      "crop_path": "new-20261216-jojo-recovered/crops/D261204-01.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true,
+      "delivery_branch": "main",
+      "delivery_commit": "2806fb09cef9b6d21e88defcf81f83fa1177b997",
+      "display_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@2806fb09cef9b6d21e88defcf81f83fa1177b997/new-20261216-jojo-recovered/crops/D261204-01.png"
+    },
+    {
+      "source_path": "new-20261216-jojo-recovered/original/D261204-05.png",
+      "source_sha256": "26c37e85e52aa70f69afbc53c187347dbceb734b81488490cc44b3475a6d64b7",
+      "source_git_blob_sha": "7ced9930702bcd7a97e3a6af7b8e56278b24a392",
+      "records": [
+        {
+          "name": "타커스",
+          "id": "D261204-05",
+          "group": "DIO 일당",
+          "source_status": "canon_approved_recovered_original"
+        }
+      ],
+      "crop_sha256": "03866e6887770164ab361d414bb1ee6ee003a34daf751287a55d063b3c229114",
+      "crop_git_blob_sha": "92dc91fb55343543774ba679e14a978c4d31b6a7",
+      "crop_path": "new-20261216-jojo-recovered/crops/D261204-05.png",
+      "size": [
+        480,
+        580
+      ],
+      "review": "visual_pair_reviewed",
+      "source_original_preserved": true,
+      "delivery_branch": "main",
+      "delivery_commit": "2806fb09cef9b6d21e88defcf81f83fa1177b997",
+      "display_url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@2806fb09cef9b6d21e88defcf81f83fa1177b997/new-20261216-jojo-recovered/crops/D261204-05.png"
     }
   ]
 }
