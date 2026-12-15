@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "tree_commit": "94347fbb618f7e18172f9ce57cf03d788ee53e91",
+  "tree_commit": "2806fb09cef9b6d21e88defcf81f83fa1177b997",
   "scope": "Unified lookup over existing public repository records and blob paths. Not an active roster or automatic portrait approval.",
   "rules": [
     "Use exact name plus work/group and current canon. Do not assume numeric ID equals CDN path. Preserve source status and variants. Multiple matches require disambiguation.",
@@ -30,7 +30,7 @@
     "unlinked": 68,
     "not_on_main": 0,
     "hash_conflict": 0,
-    "image_files": 1093,
+    "image_files": 1127,
     "distinct_indexed_paths": 850,
     "other_image_paths": 0,
     "aliases": 243,
@@ -12738,22 +12738,22 @@
       "D261204-01",
       "엔야 가일",
       "DIO 일당 / 죠죠 3부",
-      "new-20261216-jojo-recovered/D261204-01-Enya.webp",
-      "634244f2987f64131fbeb3e1cfdfb501966c75da",
-      "canon_approved_existing_portrait_face_crop",
+      "new-20261216-jojo-recovered/original/D261204-01.png",
+      "97ac33153bb332bd6fbe5fb2a0198e2e17994f71",
+      "canon_approved_recovered_original",
       "present",
-      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@94347fbb618f7e18172f9ce57cf03d788ee53e91/new-20261216-jojo-recovered/D261204-01-Enya.webp"
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@2806fb09cef9b6d21e88defcf81f83fa1177b997/new-20261216-jojo-recovered/original/D261204-01.png"
     ],
     [
       "recovered_2026-12-04_approved",
       "D261204-05",
       "타커스",
       "DIO 일당 / 죠죠 1부",
-      "new-20261216-jojo-recovered/D261204-05-Tarkus.webp",
-      "26784a43fb41b44cf747298fef37f9b09e5bd1de",
-      "canon_approved_existing_portrait_face_crop",
+      "new-20261216-jojo-recovered/original/D261204-05.png",
+      "7ced9930702bcd7a97e3a6af7b8e56278b24a392",
+      "canon_approved_recovered_original",
       "present",
-      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@94347fbb618f7e18172f9ce57cf03d788ee53e91/new-20261216-jojo-recovered/D261204-05-Tarkus.webp"
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@2806fb09cef9b6d21e88defcf81f83fa1177b997/new-20261216-jojo-recovered/original/D261204-05.png"
     ]
   ],
   "other_image_paths": [],
@@ -17936,5 +17936,5 @@
       "previous_cdn_verified": true
     }
   ],
-  "recovery_note_20261216": "D261204-01 Enya and D261204-05 Tarkus: original approved anime images recovered from 2026-12-04 17-file set; face-focused derivative re-encoded as WebP for 120x145 cards; original bytes preserved separately in personal Library. CDN pinned to verified publishing commit. Device display not yet independently tested."
+  "recovery_note_20261216": "Enya and Tarkus originals restored in exact PNG bytes (stored in original/); matching 480x580 PNG crops separately recorded in portrait-crop-display-index.json. 2026-12-04 approved image identity retained, face crops visually reviewed. Other JoJo image files are candidates only and not part of active portrait rows. CDN/Android actual rendering remains unverified."
 }
