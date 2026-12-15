@@ -52,10 +52,15 @@ jobs:
               assert len(resp.content)<10000000 and len(resp.content)>1024
               im=Image.open(io.BytesIO(resp.content));im.load()
               assert min(im.size)>=150
+              ext={"PNG":"png","JPEG":"jpg","WEBP":"webp"}.get(im.format)
+              assert ext,"unsupported format"
+              original_dir=out/"originals";original_dir.mkdir(exist_ok=True)
+              original_path=original_dir/f"{cid}.{ext}"
+              original_path.write_bytes(resp.content)
               im=ImageOps.exif_transpose(im).convert("RGBA")
               thumb=ImageOps.fit(im,(240,290),Image.Resampling.LANCZOS,centering=(0.5,0.42))
               dest=out/f"{cid}-face.webp";thumb.save(dest,"WEBP",quality=80,method=6)
-              result.update(status="review_required",image_path=str(dest),sha256=hashlib.sha256(dest.read_bytes()).hexdigest(),original_sha256=hashlib.sha256(resp.content).hexdigest(),original_size=list(im.size),resolved_url=resp.url)
+              result.update(status="review_required",image_path=str(dest),sha256=hashlib.sha256(dest.read_bytes()).hexdigest(),original_sha256=hashlib.sha256(resp.content).hexdigest(),original_size=list(im.size),resolved_url=resp.url,original_path=str(original_path))
             except Exception as exc:result["error"]=str(exc)[:180]
             report.append(result)
           (out/"manifest.json").write_text(json.dumps({"rows":report,"official_approval":False,"note":"Candidate only: do not add to official portrait index before visual and variant review."},ensure_ascii=False,indent=2),encoding="utf-8")
