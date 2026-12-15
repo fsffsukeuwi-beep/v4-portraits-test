@@ -1,0 +1,166 @@
+{
+  "rows": [
+    {
+      "id": "D261204-02",
+      "name": "J. 가일",
+      "source_url": "https://vignette.wikia.nocookie.net/jojo3rd/images/4/43/J%E3%83%BB%E3%82%AC%E3%82%A4%E3%83%AB.jpg/revision/latest?cb=20140617072721&path-prefix=ja",
+      "note": "normal-face replacement candidate",
+      "official_approval": false,
+      "status": "review_required",
+      "image_path": "new-20261216-jojo-candidates/D261204-02.webp",
+      "sha256": "4ff4ae3b05112b9aa6ce9e854b155abb5ab9604a25d1ee055602b1f5c5400b1d",
+      "original_sha256": "de8b86b9997fedea15b39c87a73f2533943b73dfab4512fe449c85dc48edf110",
+      "original_size": [
+        1920,
+        1080
+      ],
+      "resolved_url": "https://vignette.wikia.nocookie.net/jojo3rd/images/4/43/J%E3%83%BB%E3%82%AC%E3%82%A4%E3%83%AB.jpg/revision/latest?cb=20140617072721&path-prefix=ja"
+    },
+    {
+      "id": "D261204-04",
+      "name": "브루포드",
+      "source_url": "https://static.jojowiki.com/images/c/c9/latest/20200524053315/Bruford_Infobox_Anime.png",
+      "note": "non-defeated portrait candidate",
+      "official_approval": false,
+      "status": "review_required",
+      "image_path": "new-20261216-jojo-candidates/D261204-04.webp",
+      "sha256": "31df5116b1b2698e90f6d7f37c92e994c98780b2f1bf7267b9a416003b9475db",
+      "original_sha256": "6bcf1ef7c8503f9a7e6f8ec24018b29efb2c35980c113956914f5baa7f4300eb",
+      "original_size": [
+        720,
+        800
+      ],
+      "resolved_url": "https://static.jojowiki.com/images/c/c9/latest/20200524053315/Bruford_Infobox_Anime.png"
+    },
+    {
+      "id": "TAR261215-01",
+      "name": "저주의 데보",
+      "source_url": "https://static.jojowiki.com/images/thumb/a/a2/latest/20210513070916/Devo_Infobox_Anime.png/600px-Devo_Infobox_Anime.png",
+      "note": "anime character portrait candidate",
+      "official_approval": false,
+      "status": "review_required",
+      "image_path": "new-20261216-jojo-candidates/TAR261215-01.webp",
+      "sha256": "2035d816a116405f0abc56bef34ee45f1cf2d45ae5960f0be4a2ed135303c7f9",
+      "original_sha256": "ab780526f7afd1c73ba5ec2a69b37cbad0e1f83b87b0ae4148ee1ceaca0a2896",
+      "original_size": [
+        600,
+        789
+      ],
+      "resolved_url": "https://static.jojowiki.com/images/thumb/a/a2/latest/20210513070916/Devo_Infobox_Anime.png/600px-Devo_Infobox_Anime.png"
+    },
+    {
+      "id": "TAR261215-02",
+      "name": "러버 소울",
+      "source_url": "https://ami.animecharactersdatabase.com/uploads/chars/5688-70404854.jpg",
+      "note": "anime character portrait candidate",
+      "official_approval": false,
+      "status": "review_required",
+      "image_path": "new-20261216-jojo-candidates/TAR261215-02.webp",
+      "sha256": "718db8cd3397a288499b663b1d61597075fd6caa4a1f16ff94d392749fc9fe40",
+      "original_sha256": "d8a5592cccadba7cc2c4b50b781aa9b7828e5c19ad7ed2be7ef8d69284199602",
+      "original_size": [
+        823,
+        705
+      ],
+      "resolved_url": "https://ami.animecharactersdatabase.com/uploads/chars/5688-70404854.jpg"
+    },
+    {
+      "id": "TAR261215-03",
+      "name": "네나",
+      "source_url": "https://static.jojowiki.com/images/e/e8/latest/20200111190716/Nena_Disguise_Infobox_Anime.png",
+      "note": "disguise only, NOT true form, needs variant approval",
+      "official_approval": false,
+      "status": "review_required",
+      "image_path": "new-20261216-jojo-candidates/TAR261215-03.webp",
+      "sha256": "32592b1bf5d5f478784df0f9af41740aa7ff30368dc65c10bbccd90b95694b17",
+      "original_sha256": "c19442f07d4a936f49c9c2439bbd29e984c634e6f52a0208db163a752383577d",
+      "original_size": [
+        1044,
+        1080
+      ],
+      "resolved_url": "https://static.jojowiki.com/images/e/e8/latest/20200111190716/Nena_Disguise_Infobox_Anime.png"
+    },
+    {
+      "id": "TAR261215-04",
+      "name": "ZZ",
+      "source_url": "https://ami.animecharactersdatabase.com/uploads/chars/5688-1496168337.jpg",
+      "note": "defeat-scene candidate, replace if better found",
+      "official_approval": false,
+      "status": "review_required",
+      "image_path": "new-20261216-jojo-candidates/TAR261215-04.webp",
+      "sha256": "de6ca57a7856b549b3a65ab3f91fda7f2d3cced5c370fa0c0bb685887d8926ed",
+      "original_sha256": "3ca4ab636872d7b1d2a039e086066b4aca27d13d52dbd0c6c794dc3ebc0e928e",
+      "original_size": [
+        755,
+        686
+      ],
+      "resolved_url": "https://ami.animecharactersdatabase.com/uploads/chars/5688-1496168337.jpg"
+    },
+    {
+      "id": "TAR261215-05",
+      "name": "스틸리 댄",
+      "source_url": "https://static.jojowiki.com/images/archive/7/7d/20200111195535%21Steely_Dan_Infobox_Anime.png",
+      "note": "anime character portrait candidate",
+      "official_approval": false,
+      "status": "review_required",
+      "image_path": "new-20261216-jojo-candidates/TAR261215-05.webp",
+      "sha256": "30c53e6ac7aa979d5be0994f2b6e73e9732ba830f9bdae513a999ea62e7556ef",
+      "original_sha256": "eae5c28e661cea30b14f834035107599fe996836c6f498d3a907ea72a131d24d",
+      "original_size": [
+        947,
+        1080
+      ],
+      "resolved_url": "https://static.jojowiki.com/images/archive/7/7d/20200111195535%21Steely_Dan_Infobox_Anime.png"
+    },
+    {
+      "id": "TAR261215-06",
+      "name": "아라비아 팟츠",
+      "source_url": "https://static.jojowiki.com/images/3/3f/latest/20260203205615/Arabia_Fats_Infobox_Manga.png",
+      "note": "unconscious manga image, NOT a neutral portrait",
+      "official_approval": false,
+      "status": "review_required",
+      "image_path": "new-20261216-jojo-candidates/TAR261215-06.webp",
+      "sha256": "4cc413d10c9881b3d9ce3ddc1deec249963de669588e6185d009cf0f9a3ec661",
+      "original_sha256": "d6b229eaa7671a0564bb8ea0bfa10e9f1c16fc71ca8cffd3540657981b9349c8",
+      "original_size": [
+        736,
+        1012
+      ],
+      "resolved_url": "https://static.jojowiki.com/images/3/3f/latest/20260203205615/Arabia_Fats_Infobox_Manga.png"
+    },
+    {
+      "id": "TAR261215-07",
+      "name": "매니시 보이",
+      "source_url": "https://thicc-uwu.mywaifulist.moe/waifus/25810/d731d4bb0de19bbdb79c304b8bac336fdc008590bd967b3fea17b3902a04a745.png",
+      "note": "anime face candidate",
+      "official_approval": false,
+      "status": "review_required",
+      "image_path": "new-20261216-jojo-candidates/TAR261215-07.webp",
+      "sha256": "a5081538418a8279aa7ed152a72fb78f5443f561046ad864424319a46f3170db",
+      "original_sha256": "15b953eb8ca55ed673ba73f2affeaaf786768a3e3fe4e69cb4ee57c493e64b43",
+      "original_size": [
+        450,
+        408
+      ],
+      "resolved_url": "https://thicc-uwu.mywaifulist.moe/waifus/25810/d731d4bb0de19bbdb79c304b8bac336fdc008590bd967b3fea17b3902a04a745.png"
+    },
+    {
+      "id": "TAR261215-08",
+      "name": "카메오",
+      "source_url": "https://static.jojowiki.com/images/thumb/5/5c/latest/20250314054115/Cameo_Begging_Anime.PNG/1200px-Cameo_Begging_Anime.PNG",
+      "note": "anime full-body candidate",
+      "official_approval": false,
+      "status": "review_required",
+      "image_path": "new-20261216-jojo-candidates/TAR261215-08.webp",
+      "sha256": "b98b52047ac00157407bf83c92620b52e8c7223f7b200837ad8edae039a17ce5",
+      "original_sha256": "fd87517e3f9a062ef4ee5a1060b58ee663e4564bb11a9169576ea838a864e67f",
+      "original_size": [
+        1200,
+        672
+      ],
+      "resolved_url": "https://static.jojowiki.com/images/thumb/5/5c/latest/20250314054115/Cameo_Begging_Anime.PNG/1200px-Cameo_Begging_Anime.PNG"
+    }
+  ],
+  "official_approval": false,
+  "note": "Candidate only: do not add to official portrait index before visual and variant review."
+}
