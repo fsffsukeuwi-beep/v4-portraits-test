@@ -13,7 +13,8 @@
     "2026-12-15 Nazarick supplemental three user-supplied original portraits; nonhuman full silhouettes preserved; CDN display not yet verified.",
     "2026-12-15 LDO 13 user-supplied original JPEGs: exact commit and blob verified, separate delivery branch; reserve Rea excluded from active portrait index. Use documented URL and current canon; HTTP/Android unverified.",
     "2026-12-18 incremental Anaak Jahad portrait: user explicitly approved the supplied original and public repository registration; original file preserved on main and exact identical bytes published in a separate delivery branch. This is a portrait lookup entry only, not a roster or grade change; actual HTTP/Android rendering requires verification.",
-    "2026-12-19 incremental Tonio Trussardi portrait: user supplied and designated original preserved byte-for-byte on main and in dedicated delivery branch. Portrait entry only; not a combat roster or grade change; live CDN/Android rendering not yet verified."
+    "2026-12-19 incremental Tonio Trussardi portrait: user supplied and designated original preserved byte-for-byte on main and in dedicated delivery branch. Portrait entry only; not a combat roster or grade change; live CDN/Android rendering not yet verified.",
+    "2026-12-19 Ren display-route maintenance: existing exact registered original cdn/164.webp placed on dedicated small delivery tree; no image replacement. Recorded URL points to verified identical Git blob; device rendering not yet verified."
   ],
   "columns": [
     "source",
@@ -1799,7 +1800,7 @@
       "070e8d33699836c586da8c463d7864aaf4165bb0",
       "legacy_name_hash_match_check_variant",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@cb182eded923802915e9d58ffa2d21d1c90371fa/cdn/164.webp"
     ],
     [
       "legacy_named_blob",
@@ -2701,7 +2702,7 @@
       "070e8d33699836c586da8c463d7864aaf4165bb0",
       "legacy",
       "present",
-      ""
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@cb182eded923802915e9d58ffa2d21d1c90371fa/cdn/164.webp"
     ],
     [
       "portrait-audit-351.json",
