@@ -15,7 +15,10 @@
     "2026-12-18 incremental Anaak Jahad portrait: user explicitly approved the supplied original and public repository registration; original file preserved on main and exact identical bytes published in a separate delivery branch. This is a portrait lookup entry only, not a roster or grade change; actual HTTP/Android rendering requires verification.",
     "2026-12-19 incremental Tonio Trussardi portrait: user supplied and designated original preserved byte-for-byte on main and in dedicated delivery branch. Portrait entry only; not a combat roster or grade change; live CDN/Android rendering not yet verified.",
     "2026-12-19 Ren display-route maintenance: existing exact registered original cdn/164.webp placed on dedicated small delivery tree; no image replacement. Recorded URL points to verified identical Git blob; device rendering not yet verified.",
-    "2026-12-19 incremental Leaky-Eye Luca portrait: user-designated original preserved byte-for-byte on main and in dedicated delivery branch. No roster or grade change; device rendering not yet verified."
+    "2026-12-19 incremental Leaky-Eye Luca portrait: user-designated original preserved byte-for-byte on main and in dedicated delivery branch. No roster or grade change; device rendering not yet verified.",
+    "2026-12-19 폴포: official character original downloaded, visually identified and preserved byte-for-byte from https://jojo-portal.com/wp-content/themes/jojo-portal/4th/assets/images/common/character/26/img_chara.png; dedicated delivery tree; no roster or grade change; device display unverified.",
+    "2026-12-19 마리오 주케로: official character original downloaded, visually identified and preserved byte-for-byte from https://jojo-portal.com/wp-content/themes/jojo-portal/4th/assets/images/common/character/27/img_chara.png; dedicated delivery tree; no roster or grade change; device display unverified.",
+    "2026-12-19 살레: official character original downloaded, visually identified and preserved byte-for-byte from https://jojo-portal.com/wp-content/themes/jojo-portal/4th/assets/images/common/character/28/img_chara.png; dedicated delivery tree; no roster or grade change; device display unverified."
   ],
   "columns": [
     "source",
@@ -29,13 +32,13 @@
     "recorded_url"
   ],
   "stats": {
-    "records": 1159,
-    "present": 1091,
+    "records": 1162,
+    "present": 1094,
     "unlinked": 68,
     "not_on_main": 0,
     "hash_conflict": 0,
-    "image_files": 1130,
-    "distinct_indexed_paths": 853,
+    "image_files": 1133,
+    "distinct_indexed_paths": 856,
     "other_image_paths": 0,
     "aliases": 243,
     "classified_alternatives": 32,
@@ -12791,6 +12794,39 @@
       "user_approved_original_exact_blob_verified",
       "present",
       "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@5e75b25258fcc2db3701bc770574735d5e6e10ae/new-20261219-protagonists/leaky-eye-luca.webp"
+    ],
+    [
+      "official_jojo_portal_2026-12-19",
+      "PAS261214-04",
+      "폴포",
+      "파시오네",
+      "new-20261219-passione/polpo.png",
+      "ee7b66d0251129269365661a77de8ca10035c5a2",
+      "official_character_art_verified_exact_blob",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@f6a95614d711ac6c0f495054311c8c395f3e1fc4/new-20261219-passione/polpo.png"
+    ],
+    [
+      "official_jojo_portal_2026-12-19",
+      "PAS261214-02",
+      "마리오 주케로",
+      "파시오네",
+      "new-20261219-passione/mario-zucchero.png",
+      "6420cbc22f9290e14e9a7811267006dca893d0ab",
+      "official_character_art_verified_exact_blob",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@f6a95614d711ac6c0f495054311c8c395f3e1fc4/new-20261219-passione/mario-zucchero.png"
+    ],
+    [
+      "official_jojo_portal_2026-12-19",
+      "PAS261214-03",
+      "살레",
+      "파시오네",
+      "new-20261219-passione/sale.png",
+      "e49a6146ca5de12e02326f410956dbbe895541dd",
+      "official_character_art_verified_exact_blob",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@f6a95614d711ac6c0f495054311c8c395f3e1fc4/new-20261219-passione/sale.png"
     ]
   ],
   "other_image_paths": [],
