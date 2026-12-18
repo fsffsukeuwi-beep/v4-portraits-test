@@ -1,4 +1,5 @@
 name: V4 portrait crop candidates
+# 2026-12-19 full indexed review rerun, including all registered originals.
 on:
   push:
     branches: [main]
@@ -140,9 +141,7 @@ jobs:
               if wanted and rel not in wanted: continue
               j=jobs.setdefault(rel,{'path':rel,'records':[],'blob':r.get('git_blob_sha') or rel})
               j['records'].append({k:r.get(k,'') for k in ('name','id','group','source_status')})
-          if os.environ.get('BATCH_MODE')=='1':
-              for path in ('cdn/030.png','cdn/038.jpg'):
-                  jobs.pop(path,None)
+          # Full indexed reruns must include previously skipped portraits.
           if wanted-set(jobs): raise ValueError('Unmatched paths: '+str(wanted-set(jobs)))
           jobs=list(jobs.values())
           if os.environ.get('BATCH_MODE')=='1':
