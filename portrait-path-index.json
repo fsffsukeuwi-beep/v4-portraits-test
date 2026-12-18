@@ -14,7 +14,8 @@
     "2026-12-15 LDO 13 user-supplied original JPEGs: exact commit and blob verified, separate delivery branch; reserve Rea excluded from active portrait index. Use documented URL and current canon; HTTP/Android unverified.",
     "2026-12-18 incremental Anaak Jahad portrait: user explicitly approved the supplied original and public repository registration; original file preserved on main and exact identical bytes published in a separate delivery branch. This is a portrait lookup entry only, not a roster or grade change; actual HTTP/Android rendering requires verification.",
     "2026-12-19 incremental Tonio Trussardi portrait: user supplied and designated original preserved byte-for-byte on main and in dedicated delivery branch. Portrait entry only; not a combat roster or grade change; live CDN/Android rendering not yet verified.",
-    "2026-12-19 Ren display-route maintenance: existing exact registered original cdn/164.webp placed on dedicated small delivery tree; no image replacement. Recorded URL points to verified identical Git blob; device rendering not yet verified."
+    "2026-12-19 Ren display-route maintenance: existing exact registered original cdn/164.webp placed on dedicated small delivery tree; no image replacement. Recorded URL points to verified identical Git blob; device rendering not yet verified.",
+    "2026-12-19 incremental Leaky-Eye Luca portrait: user-designated original preserved byte-for-byte on main and in dedicated delivery branch. No roster or grade change; device rendering not yet verified."
   ],
   "columns": [
     "source",
@@ -28,13 +29,13 @@
     "recorded_url"
   ],
   "stats": {
-    "records": 1158,
-    "present": 1090,
+    "records": 1159,
+    "present": 1091,
     "unlinked": 68,
     "not_on_main": 0,
     "hash_conflict": 0,
-    "image_files": 1129,
-    "distinct_indexed_paths": 852,
+    "image_files": 1130,
+    "distinct_indexed_paths": 853,
     "other_image_paths": 0,
     "aliases": 243,
     "classified_alternatives": 32,
@@ -12779,6 +12780,17 @@
       "user_approved_original_exact_blob_verified",
       "present",
       "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@fe890f3a8a26a10e9e833bd104ca3e14ebe351a8/new-20261219-protagonists/tonio-trussardi.webp"
+    ],
+    [
+      "user_approved_2026-12-19",
+      "PAS261214-01",
+      "눈물의 루카",
+      "파시오네",
+      "new-20261219-protagonists/leaky-eye-luca.webp",
+      "5e189ab0165fbb25dcf68557fef336ca7b8f33b0",
+      "user_approved_original_exact_blob_verified",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@5e75b25258fcc2db3701bc770574735d5e6e10ae/new-20261219-protagonists/leaky-eye-luca.webp"
     ]
   ],
   "other_image_paths": [],
