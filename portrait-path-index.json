@@ -12,7 +12,8 @@
     "2026-12-15 incremental Nazarick five user-supplied anime-sheet face crops; previous audited baseline retained, new blobs matched to local files; live CDN display not yet verified.",
     "2026-12-15 Nazarick supplemental three user-supplied original portraits; nonhuman full silhouettes preserved; CDN display not yet verified.",
     "2026-12-15 LDO 13 user-supplied original JPEGs: exact commit and blob verified, separate delivery branch; reserve Rea excluded from active portrait index. Use documented URL and current canon; HTTP/Android unverified.",
-    "2026-12-18 incremental Anaak Jahad portrait: user explicitly approved the supplied original and public repository registration; original file preserved on main and exact identical bytes published in a separate delivery branch. This is a portrait lookup entry only, not a roster or grade change; actual HTTP/Android rendering requires verification."
+    "2026-12-18 incremental Anaak Jahad portrait: user explicitly approved the supplied original and public repository registration; original file preserved on main and exact identical bytes published in a separate delivery branch. This is a portrait lookup entry only, not a roster or grade change; actual HTTP/Android rendering requires verification.",
+    "2026-12-19 incremental Tonio Trussardi portrait: user supplied and designated original preserved byte-for-byte on main and in dedicated delivery branch. Portrait entry only; not a combat roster or grade change; live CDN/Android rendering not yet verified."
   ],
   "columns": [
     "source",
@@ -26,13 +27,13 @@
     "recorded_url"
   ],
   "stats": {
-    "records": 1157,
-    "present": 1089,
+    "records": 1158,
+    "present": 1090,
     "unlinked": 68,
     "not_on_main": 0,
     "hash_conflict": 0,
-    "image_files": 1128,
-    "distinct_indexed_paths": 851,
+    "image_files": 1129,
+    "distinct_indexed_paths": 852,
     "other_image_paths": 0,
     "aliases": 243,
     "classified_alternatives": 32,
@@ -12766,6 +12767,17 @@
       "user_approved_original_exact_blob_verified",
       "present",
       "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@934d3183b0d57d752ddc6efb2918451be8d74f7b/new-20261218-protagonists/anaak-jahad.webp"
+    ],
+    [
+      "user_approved_2026-12-19",
+      "",
+      "토니오 트루사르디",
+      "죠죠의 기묘한 모험 4부 / 트루사르디 식당",
+      "new-20261219-protagonists/tonio-trussardi.webp",
+      "ed7c09c51a8b8881a6f722b051737954379a735b",
+      "user_approved_original_exact_blob_verified",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@fe890f3a8a26a10e9e833bd104ca3e14ebe351a8/new-20261219-protagonists/tonio-trussardi.webp"
     ]
   ],
   "other_image_paths": [],
