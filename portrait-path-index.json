@@ -11,7 +11,8 @@
     "2026-12-11 incremental Phantom Blood supplement: two user-supplied original images; stats incremented only for these entries, tree_commit remains original full-audit baseline.",
     "2026-12-15 incremental Nazarick five user-supplied anime-sheet face crops; previous audited baseline retained, new blobs matched to local files; live CDN display not yet verified.",
     "2026-12-15 Nazarick supplemental three user-supplied original portraits; nonhuman full silhouettes preserved; CDN display not yet verified.",
-    "2026-12-15 LDO 13 user-supplied original JPEGs: exact commit and blob verified, separate delivery branch; reserve Rea excluded from active portrait index. Use documented URL and current canon; HTTP/Android unverified."
+    "2026-12-15 LDO 13 user-supplied original JPEGs: exact commit and blob verified, separate delivery branch; reserve Rea excluded from active portrait index. Use documented URL and current canon; HTTP/Android unverified.",
+    "2026-12-18 incremental Anaak Jahad portrait: user explicitly approved the supplied original and public repository registration; original file preserved on main and exact identical bytes published in a separate delivery branch. This is a portrait lookup entry only, not a roster or grade change; actual HTTP/Android rendering requires verification."
   ],
   "columns": [
     "source",
@@ -25,18 +26,18 @@
     "recorded_url"
   ],
   "stats": {
-    "records": 1156,
-    "present": 1088,
+    "records": 1157,
+    "present": 1089,
     "unlinked": 68,
     "not_on_main": 0,
     "hash_conflict": 0,
-    "image_files": 1127,
-    "distinct_indexed_paths": 850,
+    "image_files": 1128,
+    "distinct_indexed_paths": 851,
     "other_image_paths": 0,
     "aliases": 243,
     "classified_alternatives": 32,
     "exceptions": 11,
-    "branch_records": 55
+    "branch_records": 56
   },
   "rows": [
     [
@@ -12754,6 +12755,17 @@
       "canon_approved_recovered_original",
       "present",
       "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@2806fb09cef9b6d21e88defcf81f83fa1177b997/new-20261216-jojo-recovered/original/D261204-05.png"
+    ],
+    [
+      "user_approved_2026-12-18",
+      "",
+      "아낙 자하드",
+      "신의 탑 / 선별인원",
+      "new-20261218-protagonists/anaak-jahad.webp",
+      "cc65740efbbf41cf666e57f60c50d1da0fa3e845",
+      "user_approved_original_exact_blob_verified",
+      "present",
+      "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@934d3183b0d57d752ddc6efb2918451be8d74f7b/new-20261218-protagonists/anaak-jahad.webp"
     ]
   ],
   "other_image_paths": [],
@@ -16618,6 +16630,18 @@
       "sha_matches": true,
       "status": "user supplied original; exact Git blob verified; HTTP and Android rendering unverified",
       "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@d24ffa876a968051ddbdd294addc9955e54c4e9a/ldo-originals/LDO261215-13.jpeg"
+    },
+    {
+      "ref": "portrait-anaak-jahad-20261218",
+      "commit": "934d3183b0d57d752ddc6efb2918451be8d74f7b",
+      "id": "",
+      "name": "아낙 자하드",
+      "group": "신의 탑 / 선별인원",
+      "path": "new-20261218-protagonists/anaak-jahad.webp",
+      "sha": "cc65740efbbf41cf666e57f60c50d1da0fa3e845",
+      "sha_matches": true,
+      "status": "user supplied and explicitly approved portrait; exact Git blob and bytes verified; HTTP and Android rendering unverified",
+      "url": "https://cdn.jsdelivr.net/gh/fsffsukeuwi-beep/v4-portraits-test@934d3183b0d57d752ddc6efb2918451be8d74f7b/new-20261218-protagonists/anaak-jahad.webp"
     }
   ],
   "us146_branch_audit": [
