@@ -8,12 +8,16 @@
     "originals_immutable": true,
     "display_urls_are_match_keys": true,
     "search_refs_ephemeral": true,
-    "require_exact_registered_url_and_visual_match": true,
+    "require_exact_registered_url_and_visual_match": false,
     "allow_only_authorized_same_artwork_or_frame": true,
     "no_arbitrary_substitution": true,
     "if_no_verified_match": "report_unavailable; do not substitute",
     "user_render_confirmation_separate_from_source_match": true,
-    "notes": "Different resolution or encoding is not byte identity. URLs are recorded identifiers, not guarantees of direct client rendering. Reacquire a current image result and check its underlying URL and composition before display."
+    "notes": "Different resolution or encoding is not byte identity. URLs identify approved display sources, not guaranteed direct rendering. Initially verify visual identity and register the exact URL. For subsequent reuse, reacquire a current result: when exactly one result matches the registered URL, no repeated visual review is necessary; revalidate changed URL, conflicting results, or reported mismatch. A sole unmatched result is not authorization.",
+    "require_initial_visual_match": true,
+    "require_exact_registered_url_on_reuse": true,
+    "reuse_single_exact_url_without_repeated_visual_review": true,
+    "revalidate_on_url_change_or_conflict": true
   },
   "portraits": [
     {
