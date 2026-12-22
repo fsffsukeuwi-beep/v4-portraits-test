@@ -66,6 +66,56 @@
         "confirmed_render_date": "2026-12-23",
         "render_note": "User confirmed visibility; actual returned URL not independently exposed. Preserve registered source URL; no arbitrary replacement."
       }
+    },
+    {
+      "id": "D261204-02",
+      "name": "J. 가일",
+      "approved_original": {
+        "path": "new-20261216-jojo-candidates/originals/D261204-02.webp",
+        "git_blob_sha": "1705669742efe32f952567e9cd80fc49bca6c06f",
+        "sha256": "de8b86b9997fedea15b39c87a73f2533943b73dfab4512fe449c85dc48edf110",
+        "width": 1920,
+        "height": 1080,
+        "approval_basis": "User confirmed all previously saved candidates approved on 2026-12-23; original candidate manifest left unchanged",
+        "stored_face_variant": {
+          "path": "new-20261216-jojo-candidates/D261204-02-face.webp",
+          "git_blob_sha": "c51f78a5e3c37bfc1f453f547d38d076ed6d3885",
+          "sha256": "8d7e5f5a47d3f420c9393af7d98c82c90316065b52301c88c8691e8b54f7e3d8"
+        }
+      },
+      "display": {
+        "image_url": "https://vignette.wikia.nocookie.net/jojo3rd/images/4/43/J%E3%83%BB%E3%82%AC%E3%82%A4%E3%83%AB.jpg/revision/latest?cb=20140617072721&path-prefix=ja",
+        "source_page": "https://jojo3rd.fandom.com/ja/wiki/%EF%BC%AA%E3%83%BB%E3%82%AC%E3%82%A4%E3%83%AB",
+        "search_query": "J・ガイル ジョジョ 3部 アニメ Jガイル 笑顔 木 空 ジョジョ3rd wiki",
+        "visual_match": "Exact registered source URL returned by current image search; same original anime scene (grinning outdoors, raised fist); display result bytes not compared",
+        "prior_chat_display": "not yet user confirmed"
+      },
+      "status": "verified_source; display_test_pending"
+    }
+  ],
+  "pending_display_verification": [
+    {
+      "id": "076",
+      "name": "DIO",
+      "approved_original": {
+        "path": "cdn/076.png",
+        "git_blob_sha": "1a351d4676e636f45cf2aaec4a7e669b087fee21"
+      },
+      "status": "source_match_pending",
+      "rejected_candidate": {
+        "image_url": "https://neoapo.com/images/character/2465/45fdb61cdeb457a6de41ef53a41c0806.png",
+        "reason": "same artwork but cropped at thighs; approved original full body"
+      }
+    },
+    {
+      "id": "171",
+      "name": "칼라반",
+      "approved_original": {
+        "path": "cdn/171.webp",
+        "git_blob_sha": "70e07251c88f7c3aa35f54f08c66fd1e4c01e315"
+      },
+      "status": "source_match_pending",
+      "reason": "search results differ from approved close-up; no substitution"
     }
   ]
 }
