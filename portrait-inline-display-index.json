@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-23",
+  "repository": "fsffsukeuwi-beep/v4-portraits-test",
+  "branch": "main",
+  "authoritative_original_path_index": "portrait-path-index.json",
+  "policy": {
+    "originals_immutable": true,
+    "display_urls_are_match_keys": true,
+    "search_refs_ephemeral": true,
+    "require_exact_registered_url_and_visual_match": true,
+    "allow_only_authorized_same_artwork_or_frame": true,
+    "no_arbitrary_substitution": true,
+    "if_no_verified_match": "report_unavailable; do not substitute",
+    "user_render_confirmation_separate_from_source_match": true,
+    "notes": "Different resolution or encoding is not byte identity. URLs are recorded identifiers, not guarantees of direct client rendering. Reacquire a current image result and check its underlying URL and composition before display."
+  },
+  "portraits": [
+    {
+      "id": "029",
+      "name": "카즈",
+      "approved_original": {
+        "path": "cdn/029.png",
+        "git_blob_sha": "83b084c61879258360b78307e3ed9633ef1f3d23",
+        "sha256": "fbe25c94e0cd58de774ffc3cd636372a6a255dcfca9bd7b7b9358c9c78d836fd",
+        "width": 800,
+        "height": 1027,
+        "github_pages_test_url": "https://fsffsukeuwi-beep.github.io/v4-portraits-test/cdn/029.png",
+        "original_source_page": "https://jojowiki.com/File%3AKars_Infobox_Manga.png"
+      },
+      "display": {
+        "image_url": "https://static.jojowiki.com/images/archive/8/88/20240224164606%21Kars_Infobox_Manga.png",
+        "source_page": "https://jojowiki.com/File%3AKars_Infobox_Manga.png",
+        "search_query": "JoJo Wiki Kars manga infobox colored Kars blade purple hair",
+        "visual_match": "same artwork; resolution and crop may differ; not byte-verified",
+        "prior_chat_display": "user_confirmed",
+        "direct_original_url_render": "browser_success; in-chat external HTML unsuccessful"
+      },
+      "observed_search_variants": [
+        {
+          "image_url": "https://static.jojowiki.com/images/thumb/8/88/latest/20240224164606/Kars_Infobox_Manga.png/800px-Kars_Infobox_Manga.png",
+          "source_page": "https://jojowiki.com/Kars",
+          "search_query": "JoJo Kars manga colored illustration purple hair brilliant bone blade hand raised purple wristbands",
+          "status": "same named source artwork and revision observed 2026-12-23; this URL variant not independently chat-confirmed; verify visual match before promoting"
+        }
+      ]
+    },
+    {
+      "id": "D261204-03",
+      "name": "홀 호스",
+      "approved_original": {
+        "path": "new-20261204/D261204-03.webp",
+        "git_blob_sha": "2e9b82ad35ae495e6f1e6d0d645cb6b7fb58a866",
+        "sha256": "f1040327e560a5f9ed35802db79308bfd15a990c3fdc108b2ea457ef3af03c35",
+        "width": 1536,
+        "height": 862
+      },
+      "display": {
+        "image_url": "https://wallpapers.com/images/hd/hol-horse-smiling-with-gun-anime-scene-99xi04z1hsyki201.jpg",
+        "source_page": "https://wallpapers.com/hol-horse?p=2",
+        "search_query": "Hol Horse anime smiling gun beside his face horse sunset orange sky JoJo Stardust Crusaders Hol Horse Emperor",
+        "visual_match": "same anime frame and composition verified previously; different resolution and encoding; not byte-identical",
+        "prior_chat_display": "emitted; explicit user visibility confirmation not recorded",
+        "latest_search": "exact URL re-observed 2026-12-23"
+      }
+    }
+  ]
+}
