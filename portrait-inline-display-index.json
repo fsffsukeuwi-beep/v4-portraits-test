@@ -60,8 +60,11 @@
         "source_page": "https://wallpapers.com/hol-horse?p=2",
         "search_query": "Hol Horse anime smiling gun beside his face horse sunset orange sky JoJo Stardust Crusaders Hol Horse Emperor",
         "visual_match": "same anime frame and composition verified previously; different resolution and encoding; not byte-identical",
-        "prior_chat_display": "emitted; explicit user visibility confirmation not recorded",
-        "latest_search": "exact URL re-observed 2026-12-23"
+        "prior_chat_display": "user_confirmed",
+        "latest_search": "exact URL re-observed 2026-12-23",
+        "confirmed_render_query": "wallpapers.com hol horse smiling with gun anime scene 99xi04z1hsyki201",
+        "confirmed_render_date": "2026-12-23",
+        "render_note": "User confirmed visibility; actual returned URL not independently exposed. Preserve registered source URL; no arbitrary replacement."
       }
     }
   ]
