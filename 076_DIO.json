@@ -1,0 +1,13 @@
+{
+  "id": "076",
+  "name": "DIO",
+  "path": "076_DIO.webp",
+  "sha256": "6d94b5afc3b01f07b4c2364f5f7bbea455236376decdfb57c9720a6b574f370e",
+  "source": "1000024506.webp",
+  "approved_on": "2026-12-26",
+  "previous": {
+    "path": "076_DIO.png",
+    "commit": "cce0f8a564bbfe8c8288800f8e75a18423b642d5",
+    "sha256": "16a0485dc825572de7fcdbd289b976728ed052a85cc1ea2f354a233209e18d5c"
+  }
+}
